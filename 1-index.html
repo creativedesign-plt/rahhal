@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="theme-color" content="#14301f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحّال — جازان كما لم ترَها</title>
+<link href="https://fonts.googleapis.com/css2?family=Readex&#43;Pro:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'NT Panorama Naskh';src:url('rh-font.woff2') format('woff2');font-weight:400;font-display:swap;}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --paper:#f6f9ee; --deep:#14532d; --leaf:#16a34a; --leaf-lt:#4ade80; --sun:#fbbf24; --sky:#0ea5e9;
+  --terra:#ea7c4f; --ink:#0f2417;
+}
+body{font-family:'NT Panorama Naskh','Readex Pro',sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,.display{font-family:'NT Panorama Naskh',serif}
+.small{font-family:'Readex Pro',sans-serif}
+
+ 
+nav{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;
+  padding:18px 4vw;background:linear-gradient(180deg,rgba(246,249,238,.95),rgba(246,249,238,0));}
+nav .links{display:flex;gap:2.4vw;align-items:center;font-size:17px}
+nav .links a{opacity:.85;transition:.25s}
+nav .links a:hover{color:var(--leaf);opacity:1}
+.btn{background:var(--leaf);color:#fff!important;font-weight:700;padding:12px 28px;border-radius:99px;
+  box-shadow:0 6px 22px rgba(22,163,74,.35);transition:.25s;opacity:1!important}
+.btn:hover{transform:translateY(-2px)}
+
+ 
+header{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:130px 6vw 70px;isolation:isolate;color:#fff}
+header video,header .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+header::after{content:'';position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(15,36,23,.45),rgba(15,36,23,.15) 45%,rgba(20,83,45,.78));}
+.kick{display:inline-flex;gap:10px;align-items:center;font-size:15px;letter-spacing:0;color:#eafff1;
+  border:1px solid rgba(255,255,255,.4);padding:8px 22px;border-radius:99px;background:rgba(20,83,45,.35);backdrop-filter:blur(6px);margin-bottom:3vh}
+header h1{font-size:clamp(52px,8vw,120px);line-height:1.35;text-shadow:0 4px 40px rgba(0,0,0,.5)}
+header h1 em{font-style:normal;color:var(--sun)}
+header p.sub{font-size:clamp(17px,1.6vw,23px);font-weight:400;line-height:2;max-width:56ch;margin:2.5vh auto 4vh;color:#f0fdf4;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.cta-row a{font-weight:700;font-size:18px;padding:15px 38px;border-radius:99px;transition:.25s}
+.cta-row .p{background:var(--sun);color:var(--deep);box-shadow:0 8px 30px rgba(251,191,36,.4)}
+.cta-row .p:hover{transform:translateY(-3px)}
+.cta-row .s{border:1.5px solid rgba(255,255,255,.5);color:#fff;backdrop-filter:blur(6px)}
+.cta-row .s:hover{border-color:var(--sun);color:var(--sun)}
+.band{display:flex;margin-top:6vh;border-radius:20px;overflow:hidden;background:rgba(246,249,238,.92);backdrop-filter:blur(10px);color:var(--deep)}
+.band{align-items:stretch}.band .c{flex:1 1 0;min-width:0;padding:32px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.band .c+.c{border-inline-start:1px solid rgba(20,83,45,.15)}
+.band b{display:flex;align-items:center;justify-content:center;min-height:56px;font-size:clamp(26px,3vw,40px);line-height:1;font-family:'Readex Pro';font-weight:600;color:var(--leaf);white-space:nowrap}
+.band span{display:flex;align-items:center;justify-content:center;min-height:2.8em;font-size:14px;line-height:1.55;color:#3f6212}
+
+ 
+section{padding:100px 5vw;max-width:1700px;margin:0 auto}
+.sec-head{margin-bottom:56px}
+.sec-head .no{color:var(--leaf);font-size:15px;letter-spacing:0;margin-bottom:12px;display:flex;align-items:center;gap:12px;font-family:'Readex Pro'}
+.sec-head .no::after{content:'';width:70px;height:2px;background:linear-gradient(90deg,var(--leaf),transparent)}
+.sec-head h2{font-size:clamp(38px,4.6vw,70px);color:var(--deep);line-height:1.4}
+.sec-head p{color:#4d7c5f;font-size:18px;line-height:2;max-width:64ch;margin-top:10px}
+
+ 
+.rich{background:linear-gradient(180deg,#e8f5e0,#f6f9ee 60%)}
+.govs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.gov{position:relative;border-radius:22px;padding:26px 24px;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;
+  background:#fff;border:2px solid rgba(22,163,74,.14);transition:.3s;overflow:hidden}
+.gov::before{content:'';position:absolute;inset-inline-end:-30px;top:-30px;width:110px;height:110px;border-radius:50%;
+  background:radial-gradient(circle,rgba(74,222,128,.25),transparent 70%)}
+.gov:hover{transform:translateY(-6px);border-color:var(--leaf);box-shadow:0 20px 44px rgba(20,83,45,.14)}
+.gov .t{font-size:12.5px;color:#65a30d;font-family:'Readex Pro';letter-spacing:0}
+.gov h3{font-size:27px;color:var(--deep);margin:6px 0 4px}
+.gov .pop{font-size:13.5px;color:#4d7c5f;font-family:'Readex Pro'}
+.gov.full{background:linear-gradient(140deg,var(--deep),#166534);color:#fff;border:none}
+.gov.full h3{color:#fff}
+.gov.full .t{color:var(--sun)}
+.gov.full .pop{color:#bbf7d0}
+.gov .arr{position:absolute;inset-inline-start:20px;top:20px;font-size:20px;color:var(--leaf)}
+
+ 
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:28px}
+.card{background:#fff;border-radius:24px;overflow:hidden;border:2px solid rgba(22,163,74,.12);transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 60px rgba(20,83,45,.16)}
+.card .ph{height:280px;position:relative;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover .ph img{transform:scale(1.06)}
+.card .govtag{position:absolute;top:16px;inset-inline-start:16px;background:rgba(246,249,238,.92);color:var(--deep);
+  font-size:13px;font-weight:700;padding:6px 16px;border-radius:99px;border:1.5px solid rgba(22,163,74,.35)}
+.card .bd{padding:26px}
+.card h3{font-size:28px;color:var(--deep);margin-bottom:8px}
+.card p{color:#3f6212;font-size:15.5px;line-height:1.95}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 18px}
+.chip{font-size:12.5px;color:var(--deep);border:1.5px solid rgba(22,163,74,.35);border-radius:99px;padding:4px 14px;background:#ecfdf3;font-family:'Readex Pro'}
+.card .ft{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1.5px dashed rgba(22,163,74,.25);padding-top:16px;flex-wrap:wrap}
+.card .stay{font-size:13px;color:#65a30d;font-family:'Readex Pro'}
+.card .bk{color:var(--leaf);font-weight:700;font-size:15px}
+.card .bk:hover{color:var(--deep)}
+
+ 
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:26px}
+.vid{border-radius:22px;overflow:hidden;border:2px solid rgba(22,163,74,.15);background:#000;aspect-ratio:16/9;position:relative}
+.vid iframe,.vid video{width:100%;height:100%;border:0;display:block}
+.vid .cap{position:absolute;bottom:0;inset-inline:0;padding:14px 18px;background:linear-gradient(0deg,rgba(15,36,23,.85),transparent);color:#fff;font-size:14px}
+
+ 
+.contact{position:relative;border-radius:32px;overflow:hidden;padding:70px 6vw;color:#fff;text-align:center;
+  background:linear-gradient(140deg,#14532d,#16a34a);}
+.contact h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:18px}
+.contact p{font-size:19px;line-height:2;color:#dcfce7;max-width:60ch;margin:0 auto 34px}
+.contact .wa{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--deep);font-weight:700;font-size:19px;
+  padding:16px 44px;border-radius:99px;box-shadow:0 10px 34px rgba(0,0,0,.25);transition:.25s}
+.contact .wa:hover{transform:translateY(-3px)}
+
+footer{padding:44px 5vw;color:#3f6212;font-size:13.5px;line-height:2.1;border-top:2px solid rgba(22,163,74,.15);font-family:'Readex Pro'}
+footer b{color:var(--deep)}
+
+@media(max-width:900px){
+  nav .links a:not(.btn){display:none}
+  .band{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:transparent;box-shadow:none;overflow:visible;border-radius:0}
+  .band .c{background:rgba(246,249,238,.92);border-radius:18px;padding:24px 14px;box-shadow:0 2px 8px rgba(22,38,30,.05),0 12px 28px rgba(22,38,30,.08)}
+  .band .c+.c{border-inline-start:none}
+  .band .rh-vc{grid-column:1/-1}
+  .band b{min-height:44px;font-size:clamp(22px,6.5vw,30px)}
+  .band span{font-size:13.5px}
+}
+
+.vid a.yt{display:block;position:absolute;inset:0}
+.vid a.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.vid a.yt .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:rgba(22,163,74,.92);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:.25s}
+.vid a.yt:hover .play{transform:translate(-50%,-50%) scale(1.1);background:#14532d}
+</style>
+<style>
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .bw{font-family:'NT Panorama Naskh';font-size:40px;font-weight:700;color:var(--deep);line-height:1.15}
+.brand svg{flex:none}
+.hero-arc{display:block;width:170px;margin:0 auto 16px}
+.lahaf-strip{height:10px;display:flex;margin-top:64px}
+.lahaf-strip i{flex:1}
+.lahaf-strip i:nth-child(1){background:#b5342a}.lahaf-strip i:nth-child(2){background:#ef7d1a}.lahaf-strip i:nth-child(3){background:#e8b73a}.lahaf-strip i:nth-child(4){background:#f7f3e8;box-shadow:inset 0 0 0 1px #e3ddcd}.lahaf-strip i:nth-child(5){background:#152420}.lahaf-strip i:nth-child(6){background:#22b573}
+.fbrand{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:16px}
+.fbrand .bw{font-family:'NT Panorama Naskh';font-size:46px;font-weight:700;color:#0b5c3f;line-height:1.15}
+.cta .btn{color:#0c4a6e!important}
+</style>
+
+<style>:root{--deep:#123f28;--leaf:#1d7a4c;--leaf2:#3d9b6a;--paper:#f8f7f1;--tint:#eef3e6;--ink2:#46634f}</style>
+
+<style>
+ 
+body{background:var(--paper)}
+section{padding:118px 6vw}
+section[style*="linear-gradient"]{background:linear-gradient(180deg,var(--tint),var(--paper) 70%)!important}
+.sec-head{margin-bottom:62px}
+.sec-head .no{color:var(--leaf);font-size:13.5px}
+.sec-head h2{color:var(--deep);line-height:1.35}
+.sec-head p{color:var(--ink2);line-height:2.1}
+.rich{background:linear-gradient(180deg,var(--tint),var(--paper) 60%)}
+.about .txt{color:var(--ink2)}
+.gov{border:1px solid rgba(22,38,30,.08);border-radius:20px;box-shadow:0 1px 2px rgba(22,38,30,.04),0 12px 30px rgba(22,38,30,.06)}
+.gov:hover{transform:translateY(-5px);box-shadow:0 6px 14px rgba(22,38,30,.06),0 26px 54px rgba(22,38,30,.12)}
+.gov.full{background:linear-gradient(150deg,var(--deep),var(--leaf2));box-shadow:0 16px 40px rgba(22,38,30,.22)}
+.gov .t{color:var(--leaf)}
+.gov .pop{color:var(--ink2)}
+.gov h3{color:var(--deep)}
+.card{border:1px solid rgba(22,38,30,.07);border-radius:26px;box-shadow:0 2px 6px rgba(22,38,30,.04),0 16px 38px rgba(22,38,30,.07)}
+.card:hover{transform:translateY(-6px);box-shadow:0 8px 16px rgba(22,38,30,.06),0 32px 68px rgba(22,38,30,.13)}
+.card h3{color:var(--deep)}
+.card p{color:var(--ink2);line-height:2}
+.card .bd{padding:30px}
+.card .govtag{border:1px solid rgba(22,38,30,.15)}
+.chip{border:1px solid rgba(22,38,30,.14);background:#fff;color:var(--deep)}
+.card .ft{border-top:1px solid rgba(22,38,30,.1)}
+.card .bk,.card .stay{color:var(--leaf)}
+.vid{border:none;border-radius:24px;box-shadow:0 2px 8px rgba(22,38,30,.08),0 18px 42px rgba(22,38,30,.1)}
+.vid a.yt .play{background:var(--deep)}
+.band{border-radius:24px;box-shadow:0 2px 8px rgba(22,38,30,.05),0 18px 44px rgba(22,38,30,.08)}
+.contact,.cta{background:linear-gradient(150deg,var(--deep),var(--leaf2))!important;border-radius:36px;box-shadow:0 24px 60px rgba(22,38,30,.18)}
+.btn{box-shadow:0 8px 24px rgba(22,38,30,.18)}
+footer{border-top:1px solid rgba(22,38,30,.1);color:var(--ink2)}
+.src{background:var(--tint);color:var(--ink2);border-radius:18px}
+.fact{border:1px solid rgba(22,38,30,.08);border-radius:18px;box-shadow:0 1px 2px rgba(22,38,30,.03),0 10px 26px rgba(22,38,30,.05)}
+.fact .k{color:var(--leaf)}
+.fact .v{color:var(--deep)}
+.spot{border:1px solid rgba(22,38,30,.07);border-radius:24px;box-shadow:0 2px 6px rgba(22,38,30,.04),0 14px 34px rgba(22,38,30,.06)}
+.spot:hover{transform:translateY(-5px);box-shadow:0 8px 16px rgba(22,38,30,.06),0 28px 58px rgba(22,38,30,.12)}
+.spot h3{color:var(--deep)}
+.spot p{color:var(--ink2)}
+.listcard h3,.listcard li b{color:var(--deep)}
+.stay{background:linear-gradient(150deg,var(--deep),var(--leaf2));border-radius:24px;box-shadow:0 18px 44px rgba(22,38,30,.2)}
+.stay p{color:rgba(255,255,255,.85)}
+</style>
+
+<style>
+ 
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:url("https://lh3.googleusercontent.com/d/11JE1zogq-bvoMkPO3MlO7-JoCpq6rK8N=w960-rw") center/cover no-repeat;filter:saturate(.92) brightness(1.04)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(168deg,color-mix(in srgb,var(--paper) 78%,transparent),color-mix(in srgb,var(--tint) 70%,transparent))}
+.card,.fact,.spot,.listcard,.rate{background:rgba(255,255,255,.58)!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15);border-color:rgba(255,255,255,.72)!important;box-shadow:0 8px 30px rgba(22,38,30,.08)}
+.chip,.qf{background:rgba(255,255,255,.5)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.src{background:color-mix(in srgb,var(--tint) 52%,transparent)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.rich{background:color-mix(in srgb,var(--tint) 42%,transparent)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+section[style*="linear-gradient"]{background:color-mix(in srgb,var(--tint) 48%,transparent)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+</style>
+
+<style>
+ 
+.rh-badge{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));inset-inline-end:20px;z-index:90}
+.rh-badge button{position:relative;display:flex;align-items:center;gap:11px;background:linear-gradient(to left,#b5342a 0 16.7%,#ef7d1a 16.7% 33.4%,#e8b73a 33.4% 50.1%,#f7f3e8 50.1% 66.8%,#152420 66.8% 83.5%,#22b573 83.5% 100%) bottom/100% 5px no-repeat padding-box,linear-gradient(150deg,var(--deep),var(--leaf2));color:#fff;border-radius:99px;padding:11px 20px 16px;border:1.5px solid rgba(232,183,58,.5);box-shadow:0 14px 36px rgba(22,38,30,.3);animation:rhbob 4s ease-in-out infinite;transition:transform .25s;cursor:pointer;font-family:inherit}
+.rh-badge button:hover{transform:scale(1.04)}
+.rh-badge svg{width:44px;height:26px;flex:none}
+.rh-badge .tx{display:flex;flex-direction:column;line-height:1.45;text-align:start}
+.rh-badge .tx b{font-family:'NT Panorama Naskh';font-size:19px}
+.rh-badge .tx i{font-style:normal;font-family:'Readex Pro';font-size:11.5px;opacity:.85}
+.rh-badge .pulse{position:absolute;inset:-3px;border-radius:99px;border:2px solid var(--leaf);opacity:0;animation:rhpulse 3.2s ease-out infinite;pointer-events:none}
+@keyframes rhbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes rhpulse{0%{opacity:.5;transform:scale(1)}70%{opacity:0;transform:scale(1.18)}100%{opacity:0}}
+.rh-panel{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom));inset-inline-end:20px;z-index:95;width:352px;max-width:calc(100vw - 28px);max-height:min(560px,72vh);display:flex;flex-direction:column;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-radius:26px;border:1px solid rgba(22,38,30,.1);box-shadow:0 30px 80px rgba(22,38,30,.35);overflow:hidden;transform-origin:bottom left;animation:rhin .3s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes rhin{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+.rh-panel[hidden]{display:none}
+.rh-panel::before{content:"";display:block;height:6px;flex:none;background:linear-gradient(to left,#b5342a 0 16.7%,#ef7d1a 16.7% 33.4%,#e8b73a 33.4% 50.1%,#f7f3e8 50.1% 66.8%,#152420 66.8% 83.5%,#22b573 83.5% 100%)}
+.rh-head{display:flex;align-items:center;gap:11px;background:linear-gradient(150deg,var(--deep),var(--leaf2));color:#fff;padding:15px 18px}
+.rh-head svg{width:40px;height:24px;flex:none}
+.rh-head b{font-family:'NT Panorama Naskh';font-size:20px;display:block;line-height:1.3}
+.rh-head i{font-style:normal;font-family:'Readex Pro';font-size:11px;opacity:.85;display:block}
+.rh-x{margin-inline-start:auto;background:rgba(255,255,255,.16);border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:15px;cursor:pointer;flex:none}
+.rh-log{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:10px;min-height:180px}
+.rh-m{max-width:88%;padding:11px 15px;border-radius:18px;font-family:'Readex Pro';font-size:13.5px;line-height:1.9;animation:rhin .25s}
+.rh-m.bot{background:var(--tint);color:var(--ink2);align-self:flex-start;border-start-start-radius:6px}
+.rh-m.user{background:var(--deep);color:#fff;align-self:flex-end;border-start-end-radius:6px}
+.rh-m.bot a{color:var(--leaf);font-weight:700}
+.rh-m.bot .src2{display:block;font-size:11px;color:var(--leaf);margin-top:6px;font-weight:600}
+.rh-dots{display:inline-flex;gap:5px;padding:6px 4px}
+.rh-dots s{width:7px;height:7px;border-radius:50%;background:var(--leaf);animation:rhd 1s infinite}
+.rh-dots s:nth-child(2){animation-delay:.15s}.rh-dots s:nth-child(3){animation-delay:.3s}
+@keyframes rhd{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.rh-chips{display:flex;gap:7px;flex-wrap:wrap;padding:0 14px 10px}
+.rh-chips button{border:1px solid var(--leaf);color:var(--deep);background:#fff;border-radius:99px;padding:6px 13px;font-size:12px;font-family:'Readex Pro';cursor:pointer;transition:.2s}
+.rh-chips button:hover{background:var(--tint)}
+.rh-form{display:flex;gap:8px;padding:10px 14px;border-top:1px solid rgba(22,38,30,.08)}
+.rh-form input{flex:1;border:1px solid rgba(22,38,30,.15);border-radius:99px;padding:10px 16px;font-family:'Readex Pro';font-size:13.5px;outline:none}
+.rh-form input:focus{border-color:var(--leaf)}
+.rh-form button{background:var(--deep);color:#fff;border:0;width:42px;height:42px;border-radius:50%;font-size:17px;cursor:pointer;flex:none}
+.rh-wa{display:block;text-align:center;background:linear-gradient(to left,#b5342a 0 16.7%,#ef7d1a 16.7% 33.4%,#e8b73a 33.4% 50.1%,#f7f3e8 50.1% 66.8%,#152420 66.8% 83.5%,#22b573 83.5% 100%) top/100% 4px no-repeat,linear-gradient(150deg,#0e5b43,#1d9e6d);color:#fff;font-family:'Readex Pro';font-weight:700;font-size:13.5px;padding:16px 13px 13px;text-decoration:none}
+.rh-wa:hover{filter:brightness(1.08)}
+@media(max-width:640px){.rh-badge{inset-inline-end:14px}.rh-badge .tx i{display:none}.rh-badge button{padding:10px 16px}.rh-panel{inset-inline-end:10px;bottom:calc(78px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.rh-badge button,.rh-badge .pulse,.rh-panel,.rh-m{animation:none}}
+</style>
+
+<style id="rh-pk-css">
+.rh-pk{padding:60px 22px 10px}.rh-pk .box{max-width:760px;margin:0 auto;text-align:center;background:rgba(255,255,255,.7);border:1px solid rgba(22,38,30,.07);border-radius:26px;padding:34px 26px 30px;box-shadow:0 2px 6px rgba(22,38,30,.04),0 18px 44px rgba(22,38,30,.07)}
+.rh-pk h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px;color:#123f28}.rh-pk .sub{color:#5b7664;font-size:15px;margin:0 0 22px}
+.rh-pk .q{font-size:14px;color:#5b7664;margin:18px 0 10px}
+.rh-pk .ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.rh-pk .ch button{all:unset;cursor:pointer;padding:9px 18px;border-radius:99px;border:1px solid rgba(22,38,30,.14);color:#1d3b2a;font-size:15px;background:#fff;transition:background .25s,color .25s,border-color .25s}
+.rh-pk .ch button.on{background:#14633f;color:#fff;border-color:#14633f}
+.rh-pk .out{margin-top:24px;display:grid;gap:12px;min-height:0}
+.rh-pk .res{text-align:start;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#fff;border:1px solid rgba(22,38,30,.08);border-radius:18px;padding:16px 18px;text-decoration:none;color:#123f28;animation:rhpk .5s ease}
+.rh-pk .res b{display:block;font-size:19px;font-weight:600}.rh-pk .res span{display:block;font-size:14.5px;color:#46634f;margin-top:3px;line-height:1.7}
+.rh-pk .res i{font-style:normal;color:#1d7a4c;font-size:20px;flex:none}
+html[dir=ltr] .rh-pk .res i{transform:scaleX(-1)}
+@keyframes rhpk{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="brand"><svg width="54" height="30" viewBox="0 0 430 120" fill="none" aria-hidden="true"><path d="M30,20 C140,78 290,78 400,20" stroke="#b5342a" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M42,34 C145,88 285,88 388,34" stroke="#ef7d1a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M54,48 C150,98 280,98 376,48" stroke="#e8b73a" stroke-width="4" fill="none" stroke-linecap="round"/><g stroke="#b5342a" stroke-width="5" stroke-linecap="round"><line x1="30" y1="20" x2="14" y2="46"/><line x1="34" y1="24" x2="24" y2="52"/><line x1="400" y1="20" x2="416" y2="46"/><line x1="396" y1="24" x2="406" y2="52"/></g><g fill="#e8b73a"><circle cx="13" cy="49" r="5"/><circle cx="23" cy="55" r="5"/><circle cx="417" cy="49" r="5"/><circle cx="407" cy="55" r="5"/></g></svg><span class="bw">رحّال<span class="bx"><span class="bs">/</span>Rahhal</span></span></a>
+  <div class="links">
+    <a href="#regions">المحافظات</a>
+    <a href="#dest">وجهات مختارة</a>
+    <a href="#gems">جواهر خفية</a>
+    <a href="#vids">شاهد واسمع</a>
+    <a class="btn" href="#contact">خطط رحلتك معنا</a>
+  </div>
+</nav>
+
+<header>
+  <img class="hero-img" src="https://lh3.googleusercontent.com/d/1pq8f9tDXDhPz88Y55dLpZ_ne56lJnuKJ=w1800-rw" alt="ولد من فيفاء يتأمل بحر الغيوم" fetchpriority="high">
+  <svg class="hero-arc" viewBox="0 0 430 120" fill="none" aria-hidden="true"><path d="M30,20 C140,78 290,78 400,20" stroke="#b5342a" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M42,34 C145,88 285,88 388,34" stroke="#ef7d1a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M54,48 C150,98 280,98 376,48" stroke="#e8b73a" stroke-width="4" fill="none" stroke-linecap="round"/><g stroke="#b5342a" stroke-width="5" stroke-linecap="round"><line x1="30" y1="20" x2="14" y2="46"/><line x1="34" y1="24" x2="24" y2="52"/><line x1="400" y1="20" x2="416" y2="46"/><line x1="396" y1="24" x2="406" y2="52"/></g><g fill="#e8b73a"><circle cx="13" cy="49" r="5"/><circle cx="23" cy="55" r="5"/><circle cx="417" cy="49" r="5"/><circle cx="407" cy="55" r="5"/></g></svg>
+  <span class="kick">ممنصة تراث وسفر · منطقة جازان</span>
+  <h1>جازان… <em>جنة</em> ما يعرفها الكثير</h1>
+  <p class="sub">رحّال ياخذك بعيون أهل المنطقة إلى أماكن لا يعرفها أحد: جبال تعانق السحاب، أودية فيها ماء جارٍ طوال السنة، وجزر مرجانية وبيوت حجارة تحكي زمن اللؤلؤ.</p>
+  <div class="cta-row">
+    <a class="p" href="#regions">ابدأ الرحلة</a>
+    <a class="s" href="#vids">شاهد حكاية رحّال</a>
+  </div>
+  <div class="band">
+    <div class="c"><b>16</b><span>محافظة</span></div>
+    <div class="c"><b>~80</b><span>جزيرة بالبحر الأحمر</span></div>
+    <div class="c"><b>13,457</b><span>كم² مساحة المنطقة</span></div>
+    <div class="c"><b class="inf">∞</b><span>وجهة غير معروفة</span></div>
+  </div>
+</header>
+
+<section id="regions" class="rich">
+  <div class="sec-head">
+    <div class="no">٠١ · محافظات جازان</div>
+    <h2>ست عشرة محافظة… وكل واحدة حكاية</h2>
+    <p>من جبال السروات إلى سهول تهامة إلى جزر البحر الأحمر. افتح أي محافظة لتشوف لمحة عنها، أماكنها السياحية والسكنية، تضاريسها ومساحتها، وأفضل أوقات الزيارة. نبدأ بفيفاء كنموذج كامل، والباقي يتبع.</p>
+  </div>
+  <div class="govs" id="govGrid"></div>
+</section>
+
+<section id="pick" class="rh-pk"><div class="box">
+<h2>خلي عنك الاختيار</h2><p class="sub">سؤالان وندلّك على وجهتك</p>
+<div class="q">وش تبي؟</div>
+<div class="ch" data-q="m"><button type="button" data-v="d">جبال وأجواء باردة</button><button type="button" data-v="s">بحر وجزر</button><button type="button" data-v="h">تاريخ وأسواق</button><button type="button" data-v="v">أودية وطبيعة</button></div>
+<div class="q">كم عندك وقت؟</div>
+<div class="ch" data-q="l"><button type="button" data-v="1">يوم واحد</button><button type="button" data-v="2">عطلة نهاية الأسبوع</button><button type="button" data-v="3">ثلاثة أيام أو أكثر</button></div>
+<div class="out" id="pkOut" aria-live="polite"></div>
+</div></section>
+<script>(function(){var D={"d1": [{"u": "harub.html", "n": ["هروب", "Harub", "Harub"], "r": ["وادي رزان على بعد 90 كم من جازان، وسوق الأحد", "Wadi Razan is 90 km from Jazan, plus the Sunday market", "Le wadi Razan est à 90 km de Jazan, et il y a le marché du dimanche"]}], "d2": [{"u": "fayfa.html", "n": ["فيفاء", "Fayfa", "Fayfa"], "r": ["جبال فوق 1800 م، ومدرجات البن الخولاني", "Mountains above 1,800 m and Khawlani coffee terraces", "Des montagnes à plus de 1 800 m et des terrasses de café khawlani"]}], "d3": [{"u": "fayfa.html", "n": ["فيفاء", "Fayfa", "Fayfa"], "r": ["جبال فوق 1800 م، ومدرجات البن الخولاني", "Mountains above 1,800 m and Khawlani coffee terraces", "Des montagnes à plus de 1 800 m et des terrasses de café khawlani"]}, {"u": "dayer.html", "n": ["الدائر بني مالك", "Al-Dayer Bani Malik", "Al-Dayer Bani Malik"], "r": ["مدرجات زراعية وجبال طلان وعثوان", "Farming terraces and the Talan and Uthwan mountains", "Terrasses agricoles et monts Talan et Uthwan"]}], "s1": [{"u": "baish.html", "n": ["بيش", "Baish", "Baish"], "r": ["شاطئ بكثبان ذهبية، ووادي الفطيحة الأخضر", "A beach with golden dunes and the green Wadi Al-Futayhah", "Une plage aux dunes dorées et le wadi Al-Futayhah, verdoyant"]}], "s2": [{"u": "darb.html", "n": ["الدرب", "Al-Darb", "Al-Darb"], "r": ["شاطئ عتود الممتد نحو 30 كم، وسياحة الشتاء", "Utud beach, about 30 km long, and winter tourism", "La plage d'Utud, longue d'environ 30 km, et le tourisme d'hiver"]}], "s3": [{"u": "farasan.html", "n": ["فرسان", "Farasan", "Farasan"], "r": ["جزر ومنغروف وبيوت اللؤلؤ، محمية للمحيط الحيوي", "Islands, mangroves and pearl-merchant houses, a biosphere reserve", "Îles, mangroves et maisons de marchands de perles, réserve de biosphère"]}], "h1": [{"u": "abu-arish.html", "n": ["أبو عريش", "Abu Arish", "Abou Arich"], "r": ["سوق عمره أكثر من 100 عام، ومسجدان تاريخيان", "A market over 100 years old and two historic mosques", "Un marché de plus de 100 ans et deux mosquées historiques"]}], "h2": [{"u": "damad.html", "n": ["ضمد", "Damad", "Damad"], "r": ["قلعة الحمى (1256هـ) ومهرجان عذق", "Al-Hima Fort (1256 AH) and the Adhq festival", "Le fort d'Al-Hima (1256 H) et le festival Adhq"]}], "h3": [{"u": "sabya.html", "n": ["صبيا", "Sabya", "Sabya"], "r": ["آثار مدينة عثر ومتحف التراث والآثار", "The ruins of Athr and the Heritage and Antiquities Museum", "Les vestiges d'Athr et le musée du patrimoine et des antiquités"]}, {"u": "damad.html", "n": ["ضمد", "Damad", "Damad"], "r": ["قلعة الحمى (1256هـ) ومهرجان عذق", "Al-Hima Fort (1256 AH) and the Adhq festival", "Le fort d'Al-Hima (1256 H) et le festival Adhq"]}], "v1": [{"u": "harth.html", "n": ["الحرث", "Al-Harth", "Al-Harth"], "r": ["وادي ليه الجاري طوال العام، والعين الحارة", "Wadi Layyah, flowing all year, and the Hot Spring", "Le wadi Layyah, qui coule toute l'année, et la source chaude"]}], "v2": [{"u": "rayth.html", "n": ["الريث", "Rayth", "Rayth"], "r": ["وادي لجب، كانيون بين جدارين شاهقين", "Wadi Lajab, a canyon between two towering walls", "Wadi Lajab, un canyon entre deux parois vertigineuses"]}], "v3": [{"u": "rayth.html", "n": ["الريث", "Rayth", "Rayth"], "r": ["وادي لجب، كانيون بين جدارين شاهقين", "Wadi Lajab, a canyon between two towering walls", "Wadi Lajab, un canyon entre deux parois vertigineuses"]}, {"u": "harub.html", "n": ["هروب", "Harub", "Harub"], "r": ["وادي رزان بغاباته وينابيعه الدافئة", "Wadi Razan, with its forests and warm springs", "Le wadi Razan, ses forêts et ses sources tièdes"]}]},L=function(){var l=document.documentElement.lang;return l=='en'?1:l=='fr'?2:0},sel={},out=document.getElementById('pkOut');
+function show(){if(!sel.m||!sel.l){out.innerHTML='';return}var k=D[sel.m+sel.l]||[],i=L();out.innerHTML=k.map(function(r){return '<a class="res" href="'+r.u+'"><div><b>'+r.n[i]+'</b><span>'+r.r[i]+'</span></div><i>←</i></a>'}).join('')}
+[].forEach.call(document.querySelectorAll('#pick .ch'),function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;sel[g.dataset.q]=b.dataset.v;[].forEach.call(g.children,function(x){x.classList.toggle('on',x===b)});show()})});
+new MutationObserver(show).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
+<section id="dest">
+  <div class="sec-head">
+    <div class="no">٠٢ · وجهات مختارة</div>
+    <h2>أربع عشرة وجهة تروي حكاية جازان</h2>
+    <p>القائمة الأولى من الوجهات الموثّقة — لكل مكان صورة مرخّصة بإسناد ونبذة بمصادرها ومدة إقامة مقترحة — وتتوسع إلى 20–30 مكانًا.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة الريث</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/11JE1zogq-bvoMkPO3MlO7-JoCpq6rK8N=w960-rw" alt="وادي لجب"></div>
+      <div class="bd">
+        <h3>وادي لجب</h3>
+        <p>صدع صخري بين جدران شاهقة، وماؤه جارٍ معظم السنة — ممر أخضر لا يشبه أي وادٍ في الجزيرة.</p>
+        <div class="chips"><span class="chip">مغامرة وسباحة</span><span class="chip">ماء جارٍ</span><span class="chip">ملاذ صيفي</span></div>
+        <div class="ft"><span class="stay">يوم كامل · شاليهات الريث وصبيا</span><a class="bk" href="rayth.html">صفحة الريث ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فيفاء</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Yc1kzvRk_-tXosZIg9p-fOkur3Vt8pw2=w960-rw" alt="مدرجات فيفاء"></div>
+      <div class="bd">
+        <h3>جبال فيفاء · جيران القمر</h3>
+        <p>محافظة تعلو أكثر من 1,800 متر، وقمتها «العبسية» تلامس 2,000 متر؛ مدرجات خضراء طوال العام يُزرع فيها بنّ خولان.</p>
+        <div class="chips"><span class="chip">بنّ خولاني</span><span class="chip">مدرجات زراعية</span><span class="chip">فوق الغيوم</span></div>
+        <div class="ft"><span class="stay">2–3 أيام · نُزل وفنادق فيفاء</span><a class="bk" href="fayfa.html">صفحة فيفاء ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فيفاء</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Wnz1xfYUiVOscFCaGuDVjIjMlh3EWGQr=w960-rw" alt="القرى الجبلية في فيفاء"></div>
+      <div class="bd">
+        <h3>قرى فيفاء المعلّقة</h3>
+        <p>بيوت حجرية متلاصقة على حواف الجبال بين المدرجات والغيوم — مشهد جعل أهلها يُلقَّبون بجيران القمر.</p>
+        <div class="chips"><span class="chip">قرى جبلية</span><span class="chip">ضباب وغيوم</span><span class="chip">تصوير</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة فيفاء</span><a class="bk" href="fayfa.html">صفحة فيفاء ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فرسان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/12RsZw8koVamgMZUU8shtL6dX7xWNPTcD=w960-rw" alt="بيت الرفاعي"></div>
+      <div class="bd">
+        <h3>بيت الرفاعي</h3>
+        <p>بناه تاجر اللؤلؤ أحمد منور الرفاعي عام 1341هـ (1923م) بطراز متأثر بالعمارة الهندية، ونقوشه الجبسية على حالها منذ قرن.</p>
+        <div class="chips"><span class="chip">تراث معماري</span><span class="chip">تاريخ اللؤلؤ</span></div>
+        <div class="ft"><span class="stay">2–3 أيام · عبّارة من ميناء جازان</span><a class="bk" href="farasan.html">صفحة فرسان ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فرسان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1uHYjrenEgyz8LlPumNJ3CSiRMRee7hPF=w960-rw" alt="قرية القصار"></div>
+      <div class="bd">
+        <h3>قرية القصار التراثية</h3>
+        <p>على بعد 5 كم جنوب مدينة فرسان: بيوت من الحجارة وجريد النخيل تحيط بها النخيل، كانت منتجع أهل الجزيرة في الصيف.</p>
+        <div class="chips"><span class="chip">قرية تراثية</span><span class="chip">حجر وسعف</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة فرسان</span><a class="bk" href="farasan.html">صفحة فرسان ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فرسان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/14jMNn7AIWRxYXRTNDHfsRH6voIAkkMy-=w960-rw" alt="القلعة العثمانية بفرسان"></div>
+      <div class="bd">
+        <h3>القلعة العثمانية</h3>
+        <p>حصن تاريخي على رابية يطل على أرض الجزيرة — شاهد على قرون من تاريخ البحر الأحمر وطرق اللؤلؤ.</p>
+        <div class="chips"><span class="chip">قلعة تاريخية</span><span class="chip">إطلالة</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة فرسان</span><a class="bk" href="farasan.html">صفحة فرسان ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة فرسان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1eEltGGnhy8E_CUsk4czlrRYfQw0B7qAm=w960-rw" alt="منغروف فرسان"></div>
+      <div class="bd">
+        <h3>غابات المنغروف</h3>
+        <p>أشجار القرم تنمو في ماء البحر على سواحل فرسان ضمن محمية طبيعية من 1989 ضمّتها اليونسكو لقائمة المحيط الحيوي 2021.</p>
+        <div class="chips"><span class="chip">محمية طبيعية</span><span class="chip">يونسكو 2021</span><span class="chip">طيور مهاجرة</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة فرسان</span><a class="bk" href="farasan.html">صفحة فرسان ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة بيش</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1lKLmG8ZRZZczZMtXWFQ7XZQDczIIM3dW=w960-rw" alt="سد وادي بيش"></div>
+      <div class="bd">
+        <h3>سد وادي بيش</h3>
+        <p>ثالث أكبر سدود المملكة: ارتفاع 106 م وطول 340 م وسعة 193.6 مليون م³، وبحيرته لوحة بين الجبال.</p>
+        <div class="chips"><span class="chip">سد وبحيرة</span><span class="chip">من 1430هـ</span><span class="chip">رحلة يوم</span></div>
+        <div class="ft"><span class="stay">يوم · من صبيا أو بيش</span><a class="bk" href="https://www.booking.com/booking-home/region/sa/jazan.ar.html" target="_blank" rel="noopener">حجز الإقامة ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">مدينة جازان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1De-1TOVicbYKEv1OalVU4oYUMOk18Onh=w960-rw" alt="قلعة الدوسرية"></div>
+      <div class="bd">
+        <h3>قلعة الدوسرية</h3>
+        <p>قلعة عثمانية فوق أعلى قمة في وسط جازان (~150 م فوق البحر)، مربعة الشكل بمساحة نحو 900 م² وأربعة أبراج، وتُطوَّر متحفًا.</p>
+        <div class="chips"><span class="chip">قلعة عثمانية</span><span class="chip">متحف قادم</span><span class="chip">إطلالة بحرية</span></div>
+        <div class="ft"><span class="stay">نصف يوم · وسط جازان</span><a class="bk" href="https://www.booking.com/booking-home/region/sa/jazan.ar.html" target="_blank" rel="noopener">حجز الإقامة ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">مدينة جازان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1hslAttUYmgaWu96W5ZQHVfl4KB0OBd8K=w960-rw" alt="ميناء جازان"></div>
+      <div class="bd">
+        <h3>ميناء جازان · بوابة فرسان</h3>
+        <p>من هنا تُبحِر العبّارة إلى جزر فرسان، وتنطلق رحلات البحر والصيد — أول محطة في أي رحلة جزر.</p>
+        <div class="chips"><span class="chip">عبّارة فرسان</span><span class="chip">رحلات بحرية</span></div>
+        <div class="ft"><span class="stay">انطلاقة الرحلات</span><a class="bk" href="jazan.html">صفحة جازان ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة الدائر</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1fzRoKhJmD_5UpxCooX721rT5zABPFn2g=w960-rw" alt="قلعة الخطم"></div>
+      <div class="bd">
+        <h3>قلعة الخطم</h3>
+        <p>قلعة على جرف صخري يحيط بها من ثلاث جهات، بأبراج وطوابق متعددة وما زالت بحالة جيدة — جنوب شرق الدائر.</p>
+        <div class="chips"><span class="chip">قلعة</span><span class="chip">جرف صخري</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة الدائر</span><a class="bk" href="dayer.html">صفحة الدائر ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة الدائر</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1tGpFnquw5VSRK9TXc3CbWGXPAvvSV7qM=w960-rw" alt="قرية القمرة"></div>
+      <div class="bd">
+        <h3>قرية القمرة</h3>
+        <p>قرية تراثية بيوتها الحجرية متلاصقة فوق الجبل كأنها حصن واحد يطل على الوادي.</p>
+        <div class="chips"><span class="chip">قرية حجرية</span><span class="chip">تراث</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة الدائر</span><a class="bk" href="dayer.html">صفحة الدائر ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة الدائر</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1niD2EX_CPgpI9FOo8izQGYhofLum55F8=w960-rw" alt="جبل خاشر"></div>
+      <div class="bd">
+        <h3>جبل خاشر</h3>
+        <p>من قمم المنطقة الشرقية، مطلّاته بعيدة على تهامة وجبالها وضبابها — محطة لمحبي المرتفعات والأجواء العليلة.</p>
+        <div class="chips"><span class="chip">قمة ومطلّات</span><span class="chip">ضباب</span></div>
+        <div class="ft"><span class="stay">ضمن رحلة الدائر</span><a class="bk" href="dayer.html">صفحة الدائر ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">محافظة صبيا</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/17tkeHb-p-1c-TSh28jA_NRTpbqBkSOaL=w960-rw" alt="سهول تهامة الزراعية"></div>
+      <div class="bd">
+        <h3>سهول صبيا · سلة الغذاء</h3>
+        <p>امتداد أخضر من مزارع الذرة والسمسم والخضار يجعل صبيا سلة غذاء المنطقة — وأسواقها الشعبية حكاية.</p>
+        <div class="chips"><span class="chip">مزارع</span><span class="chip">أسواق شعبية</span></div>
+        <div class="ft"><span class="stay">يوم · شمال جازان</span><a class="bk" href="sabya.html">صفحة صبيا ←</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<section id="gems">
+  <div class="sec-head">
+    <div class="no">٠٣ · جواهر خفية</div>
+    <h2>أماكن ما يعرفها كثير… وتستاهل الزيارة</h2>
+    <p>وجهات موثقة من مصادرها الرسمية لم تصلها الأضواء بعد — نكشفها في رحّال بمحتوى موثق، وصور حقيقية مرخصة، كل صورة بمصدرها وصاحبها.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="ph"><span class="govtag">جوهرة خفية · فرسان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1KyxsRzavRFXluQf30dVkicB4pKuzp02Y=w960-rw" alt="غابات القندل في فرسان من الجو"></div>
+      <div class="bd">
+        <h3>غابات القندل</h3>
+        <p>مانجروف بحري على بعد 16 كم من ميناء فرسان: تدخله القوارب من مدخل صخري (~50م) إلى ممرات خضراء فوق الماء، وطيور مهاجرة ودلافين أحيانًا.</p>
+        <div class="chips"><span class="chip">رحلة بحرية</span><span class="chip">مانجروف</span><span class="chip">مراقبة طيور</span></div>
+        <div class="ft"><span class="stay">نصف يوم · من ميناء فرسان</span><a class="bk" href="qandal.html">صفحة القندل ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">جوهرة خفية · بيش</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1CUEOKtrt5DsXKgjSdzK8J99_NC1_TQyH=w960-rw" alt="نخيل الدوم المروحي في الحقو — تصوير ريتشارد مورتل، CC BY 2.0"></div>
+      <div class="bd">
+        <h3>وادي قرى · الحقو</h3>
+        <p>ريف هادئ على بعد 32 كم شمال شرق بيش: تجمعات دوم مروحية وحقول تخضر بعد المطر — للرحلات البرية والتصوير. (صور حقيقية: ريتشارد مورتل، CC BY 2.0)</p>
+        <div class="chips"><span class="chip">رحلات برية</span><span class="chip">نخيل دوم</span><span class="chip">تصوير</span></div>
+        <div class="ft"><span class="stay">يوم · من بيش أو صبيا</span><a class="bk" href="wadi-qura.html">صفحة وادي قرى ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">جوهرة خفية · جازان</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/17c68GuFkEQVf4J13cS8L7CycBc34zoXF=w960-rw" alt="أشجار المانجروف تزين شواطئ جازان"></div>
+      <div class="bd">
+        <h3>واجهة المانجروف</h3>
+        <p>ممرات مشي ومرافق ترفيهية بين أشجار المانجروف على ساحل المدينة مباشرة — «إضافة نوعية للمشهد السياحي» (واس).</p>
+        <div class="chips"><span class="chip">ممشى بحري</span><span class="chip">مانجروف</span><span class="chip">غروب</span></div>
+        <div class="ft"><span class="stay">عصر · داخل مدينة جازان</span><a class="bk" href="mangrove-jazan.html">صفحة المانجروف ←</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="ph"><span class="govtag">جوهرة خفية · فيفاء</span><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1b6sIlr2QOiElbeAgv7ePI7rHKvok8DWs=w960-rw" alt="قرى فيفاء الجبلية فوق المدرجات — صورة موثقة من ويكيميديا كومنز"></div>
+      <div class="bd">
+        <h3>قرية سعورس</h3>
+        <p>بيوت متراكبة بأنماط المفتول والدارة والعلي، ولباس حي: المصنف والحزام والجنبية والكادي والبعيثران. (الصورة لقرى فيفاء عمومًا — ويكيميديا كومنز CC0)</p>
+        <div class="chips"><span class="chip">تراث حي</span><span class="chip">عمارة حجرية</span><span class="chip">مدرجات</span></div>
+        <div class="ft"><span class="stay">يوم · ضمن جولة فيفاء</span><a class="bk" href="saurus.html">صفحة سعورس ←</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="vids" class="rich">
+  <div class="sec-head">
+    <div class="no">٠٤ · شاهد واسمع</div>
+    <h2>رحّال يحكي… والكاميرا تشهد</h2>
+    <p>فيديوهات شرح لكل منطقة بصوت رحّال نفسه، ولقطات موثّقة من قنوات رسمية ومصورين تُشاهد على يوتيوب — بإسناد كامل، بدون إعادة رفع.</p>
+  </div>
+  <div class="vids">
+    <div class="vid"><div class="rvp" data-k="fayfa" data-p="https://lh3.googleusercontent.com/d/1pq8f9tDXDhPz88Y55dLpZ_ne56lJnuKJ=w960-rw" role="button" tabindex="0" aria-label="play" style="background-image:url(https://lh3.googleusercontent.com/d/1pq8f9tDXDhPz88Y55dLpZ_ne56lJnuKJ=w960-rw)"><span class="rvb"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span><span class="rvl"></span></div><div class="cap">حكاية رحّال عن فيفاء — بصوت رحّال (النموذج الأول)</div></div><details class="rh-vt"><summary>وصف نصي للفيديو</summary><p>فيديو رحّال الأول: جولة في جبال فيفاء، مدرجاتها الزراعية وقراها المعلقة وبنّها الخولاني، مع خريطة توضيحية وتعليق صوتي من إنتاج رحّال.</p></details>
+    <div class="vid"><a class="yt" href="https://www.youtube.com/watch?v=YjKLAE0PDs0" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1eE0giIJTZ6MxJ18_TEut9mcQPrQBav98=w960-rw" alt="جبال فيفاء | قرى تعانق السحاب — YouTube"><span class="play">▶</span></a><div class="cap">جبال فيفاء | قرى تعانق السحاب — YouTube — يُشاهد على يوتيوب</div></div>
+    <div class="vid"><a class="yt" href="https://www.youtube.com/watch?v=95vuEJk577E" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/16Fc9jcuxhsukXZWe_7FXINFXwYWUH6fx=w960-rw" alt="ساق الغراب | سلسلة فيفاء — YouTube"><span class="play">▶</span></a><div class="cap">ساق الغراب | سلسلة فيفاء — YouTube — يُشاهد على يوتيوب</div></div>
+    <div class="vid"><a class="yt" href="https://www.youtube.com/watch?v=J4GwHUyTHBA" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Yc1kzvRk_-tXosZIg9p-fOkur3Vt8pw2=w960-rw" alt="I Drove Into Saudi's Secret Mountains — YouTube"><span class="play">▶</span></a><div class="cap">I Drove Into Saudi's Secret Mountains — YouTube — يُشاهد على يوتيوب</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>خلّ رحلتك علينا</h2>
+    <p>فريق رحّال يسهّل لك كل شي: الحجز، تجهيز المكان، وخط سير الرحلة من أول يوم لآخر يوم. راسلنا واتساب وخلك من أهل جازان.</p>
+    <a class="wa" href="https://wa.me/966545424403?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D8%B1%D8%AD%D9%91%D8%A7%D9%84%20%F0%9F%91%8B%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A3%D9%86%20%D8%A3%D8%B2%D9%88%D8%B1%20%D8%A3%D9%85%D8%A7%D9%83%D9%86%20%D9%81%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D9%83%D9%84%20%D8%B4%D9%8A%D8%A1." target="_blank" rel="noopener">راسل فريق رحّال واتساب<svg width="20" height="20" viewBox="0 0 24 24" fill="#25d366" style="vertical-align:-4px;margin-inline-start:6px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.97-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
+  </div>
+</section>
+
+<div class="lahaf-strip"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="rh-cr"><button type="button" aria-label="Photo credits" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button><div class="rh-crl" hidden><b>Photos</b><ul><li>Abdalrahman Mohrat · <bdi>CC BY 2.0</bdi></li><li>Abuwissam1 · <bdi>CC BY-SA 4.0</bdi></li><li>Ahmadalfaifi771 · <bdi>CC0</bdi></li><li>Bandar Yuosef · <bdi>CC BY 2.0</bdi></li><li>Dall2611 · <bdi>CC BY-SA 4.0</bdi></li><li>Haassun 1 · <bdi>CC BY-SA 4.0</bdi></li><li>Heritage Commission · <bdi>CC BY-SA 4.0</bdi></li><li>Khalid Samad · <bdi>CC BY-SA 3.0</bdi></li><li>MOHAMMED0707 · <bdi>CC BY-SA 4.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 3.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0</bdi></li><li>Saif Arash · <bdi>CC BY 4.0</bdi></li><li>Saudi Press Agency · <bdi>CC BY-SA 4.0</bdi></li><li>Saudi Press Agency (SPA) · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0 · Al-Rifai House</bdi></li><li>بندر يحي جابر المالكي · <bdi>CC BY-SA 4.0</bdi></li><li>ريان شوك · <bdi>CC BY-SA 4.0</bdi></li><li>وكالة الأنباء السعودية · <bdi>CC BY-SA 4.0</bdi></li><li>ياسر دغريري · <bdi>CC0</bdi></li><li>AAFSouth · <bdi>CC BY-SA 4.0</bdi></li><li>Clemens Schmillen · <bdi>CC BY-SA 4.0</bdi></li><li>ابو لين · <bdi>CC BY-SA 4.0</bdi></li><li>عامر محمد الهاجري القحطاني · <bdi>CC BY-SA 4.0</bdi></li></ul><b>Maps</b><ul><li>© OpenStreetMap contributors · <bdi>ODbL</bdi></li><li>Terrain: SRTM · GMTED · ETOPO1 · <bdi>AWS Terrain Tiles / Open Data</bdi></li></ul></div></div>
+
+<section class="sec" id="sources">
+<style>
+#sources{max-width:1000px;margin:60px auto;padding:0 20px}
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:18px}
+.src-card{background:rgba(255,255,255,.88);border:1px solid rgba(18,63,40,.12);border-radius:20px;padding:20px 22px;backdrop-filter:blur(4px);box-shadow:0 6px 24px -14px rgba(18,63,40,.25)}
+.src-card h3{margin:0 0 10px;font-size:16.5px;color:#0f5a3c}
+.src-card p{margin:0;font-size:14px;line-height:2;color:#33473c}
+.src-acc{margin-top:12px}
+.src-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 16px;border-radius:14px;background:rgba(15,90,60,.07);border:1px solid rgba(15,90,60,.15);color:#0f5a3c;font-size:13.5px;font-weight:600;-webkit-tap-highlight-color:transparent}
+.src-acc summary::-webkit-details-marker{display:none}
+.src-acc summary::after{content:'';flex:none;width:9px;height:9px;border-inline-end:2px solid #0f5a3c;border-bottom:2px solid #0f5a3c;transform:rotate(45deg);margin-inline-end:3px;transition:transform .25s}
+.src-acc[open] summary::after{transform:rotate(225deg)}
+.src-acc[open] summary{border-radius:14px 14px 0 0;border-bottom-color:transparent}
+.src-list{margin:0;padding:10px 16px 12px;list-style:none;font-size:12.5px;line-height:1.9;color:#33473c;direction:ltr;text-align:left;border:1px solid rgba(15,90,60,.15);border-top:none;border-radius:0 0 14px 14px;background:rgba(255,255,255,.6)}
+.src-list li{padding:7px 2px;border-bottom:1px solid rgba(18,63,40,.07)}
+.src-list li:last-child{border-bottom:none}
+.src-list li b{color:#0f5a3c;font-weight:600}
+@media (max-width:640px){#sources{padding:0 16px;margin:48px auto}.src-grid{grid-template-columns:1fr;gap:14px}.src-card{padding:20px 18px}.src-card p{font-size:14.5px}}
+</style>
+<span style="font-size:13px;font-weight:600;color:#0f5a3c">التوثيق</span>
+<h2 style="margin:4px 0 0;font-size:30px;color:#123f28">المصادر وحقوق الصور</h2>
+<div class="src-grid">
+<div class="src-card"><h3>مصادر المعلومات</h3><p>الهيئة العامة للإحصاء (تعداد السكان 2022) · سعوديبيديا · وكالة الأنباء السعودية (SPA) · أمانة منطقة جازان · ويكيبيديا · صحيفة الوطن · المواقع الرسمية للمحافظات</p></div>
+<div class="src-card"><h3>حقوق الصور</h3><p>كل الصور الفوتوغرافية على المنصة من Wikimedia Commons برخص مفتوحة، وإليك كل صورة مع مالكها ورخصتها:</p>
+<details class="src-acc"><summary>عرض قائمة الصور كاملة · 54 صورة</summary><ul class="src-list">
+<li><b>farasan3.jpg</b> — CC BY 2.0 · Bandar Yuosef</li>
+<li><b>mangrove.jpg</b> — CC BY 2.0 · Abdalrahman Mohrat</li>
+<li><b>harth.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>port.jpg</b> — CC BY-SA 3.0 · Khalid Samad</li>
+<li><b>sorghum.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>sunset.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>dalla.jpg</b> — CC BY 3.0 · محمد الحدادي</li>
+<li><b>fayfa2025.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency</li>
+<li><b>qamra.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>khatm.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>khashar.jpg</b> — CC BY-SA 4.0 · بندر يحي جابر المالكي</li>
+<li><b>baish-dam.jpg</b> — CC BY-SA 4.0 · وكالة الأنباء السعودية</li>
+<li><b>dosariya.jpg</b> — CC BY-SA 4.0 · MrJoker07</li>
+<li><b>fayfa-villages.jpg</b> — CC0 · Ahmadalfaifi771</li>
+<li><b>harth2.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>idarasa.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>qubab.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>abu-arish-castle.jpg</b> — CC BY-SA 4.0 · Dall2611</li>
+<li><b>asha-square.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency</li>
+<li><b>alsahi.jpg</b> — CC BY-SA 4.0 · ريان شوك</li>
+<li><b>fahd-park.jpg</b> — CC BY-SA 3.0 · Othman1515</li>
+<li><b>wadi-baish.jpg</b> — CC BY-SA 3.0 · majed.m.g عبر Panoramio</li>
+<li><b>khabt.jpg</b> — CC0 · ياسر دغريري</li>
+<li><b>dalla.jpg, dalla-crop.jpg</b> — CC BY 3.0 · panoramio user 3216516</li>
+<li><b>khamran.jpg</b> — CC BY-SA 4.0 · Haassun 1</li>
+<li><b>sala.jpg</b> — CC BY-SA 4.0 · Haassun 1</li>
+<li><b>sala2.jpg</b> — CC BY-SA 4.0 · Haassun 1</li>
+<li><b>atud-dam.jpg</b> — CC BY-SA 4.0 · Abuwissam1</li>
+<li><b>fayfa-clouds.jpg</b> — Saudi Press Agency (SPA) · CC BY-SA 4.0</li>
+<li><b>wadi-lajab.jpg</b> — Saif Arash · CC BY 4.0</li>
+<li><b>fayfa-terraces.jpg</b> — Ahmadalfaifi771 · CC0</li>
+<li><b>rifai.jpg</b> — Al-Rifai House 2021, Wikimedia Commons · CC BY 2.0</li>
+<li><b>farasan-coast.jpg</b> — Abdalrahman Mohrat · CC BY 2.0</li>
+<li><b>ottoman-fort.jpg</b> — Richard Mortel · CC BY 2.0</li>
+<li><b>harub-fog.jpg</b> — MOHAMMED0707 · CC BY-SA 4.0</li>
+<li><b>fayfa-mts2025.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency (SPA)</li>
+<li><b>fayfa-spa2025b.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency (SPA)</li>
+<li><b>fayfa-oldhouses.jpg</b> — CC BY-SA 4.0 · الاختيار</li>
+<li><b>lajab-v2.jpg, lajab-v5.jpg</b> — CC BY-SA 4.0 · MrJoker07</li>
+<li><b>lajab-canyon.jpg</b> — CC BY 4.0 · Saif Arash</li>
+<li><b>farasan-flamingos.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency (SPA)</li>
+<li><b>farasan-sunrise.jpg</b> — CC BY 2.0 · Abdalrahman Mohrat</li>
+<li><b>jazan-sunset2.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>jazan-castle-square.jpg</b> — CC BY-SA 4.0 · MrJoker07</li>
+<li><b>sabya-idarasa2.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>harub-juwain-fog.jpg</b> — CC BY-SA 4.0 · MOHAMMED0707</li>
+<li><b>samtah-alsahi2.jpg</b> — CC BY-SA 4.0 · ريان شوك</li>
+<li><b>baish-dam.jpg</b> — CC BY-SA 4.0 · Saudi Press Agency (SPA)</li>
+<li><b>abuarish-lahaf.jpg</b> — CC BY-SA 4.0 · SrAbdullah</li>
+<li><b>dayer-moatob.jpg</b> — CC BY-SA 4.0 · صحيفة سبق</li>
+<li><b>dayer-khatm.jpg</b> — CC BY-SA 4.0 · Heritage Commission</li>
+<li><b>harth-plain.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+<li><b>harth-sorghum.jpg</b> — CC BY-SA 3.0 · MrJoker07</li>
+</ul></details></div>
+<div class="src-card"><h3>الخرائط والتضاريس</h3><p>خرائط OpenStreetMap © مساهمو OpenStreetMap تحت رخصة ODbL · بيانات التضاريس SRTM وGMTED وETOPO1 عبر AWS Terrain Tiles (بيانات مفتوحة) · خرائط مواقع المحافظات: FShbib عبر Wikimedia Commons برخصة CC BY-SA 4.0</p></div>
+<div class="src-card"><h3>الفيديو</h3><p>مقاطع يوتيوب تُعرض من قنوات أصحابها عبر التضمين الرسمي. فيديوهات رحّال الأصلية: خرائط © مساهمو OpenStreetMap وتضاريس مفتوحة المصدر، مع تعليق صوتي من إنتاج رحّال. مقاطع ضباب هروب: MOHAMMED0707 عبر Wikimedia Commons برخصتي CC BY 4.0 وCC BY-SA 4.0</p><p style="margin-top:8px">القنوات الرسمية المضمّنة: روح السعودية (Visit Saudi) · قناة السعودية · قناة الإخبارية · وكالة الأنباء السعودية (واس) · أمانة منطقة جازان</p></div>
+<div class="src-card"><h3>صور مولّدة بالذكاء الاصطناعي</h3><p>الصورة الرئيسية في الواجهة (ولد من فيفاء يتأمل بحر الغيوم) لوحة مولّدة بالذكاء الاصطناعي من إنتاج رحّال. ما عداها، كل الصور على المنصة فوتوغرافية حقيقية مرخّصة.</p></div>
+<div class="src-card"><h3>كيف استخدمنا الذكاء الاصطناعي</h3><p>استخدمناه مساعدًا في صياغة المحتوى ومراجعته، والترجمة إلى الإنجليزية والفرنسية، وكتابة الكود وتطويره، وإنتاج التعليق الصوتي للفيديوهات، وتوليد اللوحة الرئيسية الموسومة أعلاه. كل معلومة على المنصة رُوجعت مقابل مصدر رسمي قبل النشر.</p></div>
+</div>
+</section>
+
+<footer class="rh-foot">
+  <div class="fbrand"><svg width="62" height="34" viewBox="0 0 430 120" fill="none" aria-hidden="true"><path d="M30,20 C140,78 290,78 400,20" stroke="#b5342a" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M42,34 C145,88 285,88 388,34" stroke="#ef7d1a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M54,48 C150,98 280,98 376,48" stroke="#e8b73a" stroke-width="4" fill="none" stroke-linecap="round"/><g stroke="#b5342a" stroke-width="5" stroke-linecap="round"><line x1="30" y1="20" x2="14" y2="46"/><line x1="34" y1="24" x2="24" y2="52"/><line x1="400" y1="20" x2="416" y2="46"/><line x1="396" y1="24" x2="406" y2="52"/></g><g fill="#e8b73a"><circle cx="13" cy="49" r="5"/><circle cx="23" cy="55" r="5"/><circle cx="417" cy="49" r="5"/><circle cx="407" cy="55" r="5"/></g></svg><span class="bw">رحّال<span class="bx"><span class="bs">/</span>Rahhal</span></span></div>
+  <div style="font-family:'Readex Pro';font-size:16px;color:#3c6b56;margin:-6px 0 0;text-align:center">استكشف الرحلة بنفسك</div>
+  <a target="_blank" rel="noopener" class="rh-yt" href="https://www.youtube.com/@rahhalexplore" aria-label="قناة رحّال على يوتيوب" style="display:flex;width:fit-content;align-items:center;gap:10px;direction:rtl;margin:14px auto 4px;padding:10px 22px;border-radius:999px;background:#0f5a3c;color:#fff;text-decoration:none;font-family:'Readex Pro','Noto Kufi Arabic',sans-serif;font-size:16px;font-weight:600"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.3 5 12 5 12 5s-6.3 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.76 2 12 2 12s0 3.24.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.7 19 12 19 12 19s6.3 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.4-4.8z"/><path fill="#0f5a3c" d="M10 9.2v5.6l4.8-2.8z"/></svg><span>شاهد فيديوهاتنا على يوتيوب</span></a>
+<div class="rh-chan" style="display:flex;gap:12px;justify-content:center;margin:6px auto 10px"><a target="_blank" rel="noopener" href="https://t.me/rahhalexplore" aria-label="تيليجرام رحّال" title="تيليجرام رحّال" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0f5a3c"><svg width="22" height="22" style="fill:#fff" viewBox="0 0 24 24"><path d="M21.9 4.1 18.7 19.2c-.24 1.06-.87 1.32-1.76.82l-4.86-3.58-2.34 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.02-8.15c.4-.35-.08-.54-.6-.19L6.38 12.9l-4.8-1.5c-1.04-.33-1.06-1.04.22-1.54L20.6 2.6c.87-.32 1.63.2 1.3 1.5z"/></svg></a><a target="_blank" rel="noopener" href="https://wa.me/966545424403" aria-label="واتساب رحّال" title="واتساب رحّال" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0f5a3c"><svg width="22" height="22" style="fill:#fff" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.97l-.3-.2-3.08.88.9-3-.2-.32A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.3c-.2 0-.5.07-.75.35-.25.27-.97.95-.97 2.3s1 2.7 1.13 2.88c.14.18 1.9 3.05 4.7 4.15 2.32.92 2.8.74 3.3.7.5-.05 1.62-.66 1.85-1.3.23-.64.23-1.2.16-1.3-.07-.12-.25-.18-.52-.32-.27-.14-1.62-.8-1.87-.9-.25-.08-.43-.13-.6.14-.18.27-.7.9-.86 1.08-.16.18-.32.2-.6.07-.27-.14-1.15-.42-2.2-1.35-.8-.72-1.35-1.6-1.5-1.87-.16-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.1-.18.05-.34-.02-.48-.07-.14-.6-1.5-.84-2.04-.2-.48-.42-.5-.6-.5z"/></svg></a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@rahhalexplore" aria-label="تيك توك رحّال" title="تيك توك رحّال" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0f5a3c"><svg viewBox="0 0 24 24" width="22" height="22" style="fill:#fff"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.1 6.1 0 1 0 5.2 6V8.6a7.9 7.9 0 0 0 4.6 1.5V6.9a4.8 4.8 0 0 1-4.6-4.9z"/></svg></a></div>
+  <div class="rh-rights"><span class="cc">©</span><span>جميع الحقوق محفوظة لمنصة Creative Design للتصميم</span></div>
+  <img loading="lazy" decoding="async" class="rh-cdlogo" src="cd-logo.png" alt="Creative Design">
+  <div class="rh-by">المنصة من تصميم Creative Design</div>
+  <div class="rh-ct" role="navigation" aria-label="تواصل مع Creative Design">
+    <a target="_blank" rel="noopener" href="https://wa.me/966545424403" aria-label="واتساب" title="واتساب"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.97l-.3-.2-3.08.88.9-3-.2-.32A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.3c-.2 0-.5.07-.75.35-.25.27-.97.95-.97 2.3s1 2.7 1.13 2.88c.14.18 1.9 3.05 4.7 4.15 2.32.92 2.8.74 3.3.7.5-.05 1.62-.66 1.85-1.3.23-.64.23-1.2.16-1.3-.07-.12-.25-.18-.52-.32-.27-.14-1.62-.8-1.87-.9-.25-.08-.43-.13-.6.14-.18.27-.7.9-.86 1.08-.16.18-.32.2-.6.07-.27-.14-1.15-.42-2.2-1.35-.8-.72-1.35-1.6-1.5-1.87-.16-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.1-.18.05-.34-.02-.48-.07-.14-.6-1.5-.84-2.04-.2-.48-.42-.5-.6-.5z"/></svg></a>
+    <a target="_blank" rel="noopener" href="https://t.me/creativedesign19001" aria-label="تيليجرام" title="تيليجرام"><svg viewBox="0 0 24 24"><path d="M21.9 4.1 18.7 19.2c-.24 1.06-.87 1.32-1.76.82l-4.86-3.58-2.34 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.02-8.15c.4-.35-.08-.54-.6-.19L6.38 12.9l-4.8-1.5c-1.04-.33-1.06-1.04.22-1.54L20.6 2.6c.87-.32 1.63.2 1.3 1.5z"/></svg></a>
+    <a target="_blank" rel="noopener" href="mailto:creativedesign19001@outlook.com" aria-label="البريد الإلكتروني" title="البريد الإلكتروني"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.2 2 7.8 5.6L19.8 7H4.2zM4 8.9V17h16V8.9l-8 5.7-8-5.7z"/></svg></a>
+    <a target="_blank" rel="noopener" href="mailto:creativedesign19001@gmail.com" aria-label="جيميل" title="جيميل"><svg viewBox="0 0 24 24"><path d="M2 6.2C2 5 3 4 4.2 4c.5 0 1 .2 1.4.5L12 9.3l6.4-4.8c.4-.3.9-.5 1.4-.5C21 4 22 5 22 6.2V19a1 1 0 0 1-1 1h-3v-9.1l-6 4.5-6-4.5V20H3a1 1 0 0 1-1-1V6.2z"/></svg></a>
+  </div>
+</footer>
+
+<script>
+(function(){const GOVS=[
+ ["فيفاء","جبلية · جيران القمر","19,346","fayfa.html",true,"Fayfa","Mountainous · Neighbors of the Moon","Fayfa","Montagneuse · Voisins de la Lune"],
+ ["جازان","العاصمة · ميناء وكورنيش","200,911","jazan.html",true,"Jazan","The capital · port and corniche","Jazan","La capitale · port et corniche"],
+ ["صبيا","تهامة · سلة الغذاء","223,083","sabya.html",true,"Sabya","Tihama · the food basket","Sabya","Tihama · le grenier"],
+ ["صامطة","ساحلية · السهي التاريخي","154,925","samtah.html",true,"Samtah","Coastal · historic Al-Suhay","Samtah","Côtière · Al-Suhay historique"],
+ ["أبو عريش","تاريخ · مساجد وسوق الأربعاء","187,060","abu-arish.html",true,"Abu Arish","History · mosques and the Wednesday market","Abou Arich","Histoire · mosquées et marché du mercredi"],
+ ["أحد المسارحة","ثلاث بيئات · سوق الأحد","130,545","ahad.html",true,"Ahad Al-Masarihah","Three environments · the Sunday market","Ahad Al-Masarihah","Trois milieux · marché du dimanche"],
+ ["بيش","ساحلية · سد وادي بيش","86,996","baish.html",true,"Baish","Coastal · Wadi Baish Dam","Baish","Côtière · barrage de Wadi Baish"],
+ ["العارضة","مدينة صحية · جبال سلا","79,730","aridhah.html",true,"Aridah","Healthy city · the Sala mountains","Al-Aridah","Ville-santé · monts Sala"],
+ ["الدرب","شمالية · شتاء عتود","68,965","darb.html",true,"Al-Darb","Northern · the Utud winter","Al-Darb","Du nord · l'hiver d'Utud"],
+ ["ضمد","تهامة · قلعة الحمى","64,136","damad.html",true,"Damad","Tihama · Al-Hima Fort","Damad","Tihama · fort d'Al-Hima"],
+ ["الدائر بني مالك","جبلية · قلاع وقرى","47,424","dayer.html",true,"Al-Dayer Bani Malik","Mountainous · forts and villages","Al-Dayer Bani Malik","Montagneuse · forts et villages"],
+ ["الطوال","الجنوب · لسان الموسم","36,259","tuwal.html",true,"Al-Tuwal","The south · Lisan Al-Mawsim","Al-Tuwal","Le sud · Lisan Al-Mawsim"],
+ ["العيدابي","جبلية · وادي ضحايا","32,940","aydabi.html",true,"Al-Aydabi","Mountainous · Wadi Dahaya","Al-Aydabi","Montagneuse · wadi Dahaya"],
+ ["هروب","جبلية · وادي رزان","30,709","harub.html",true,"Harub","Mountainous · Wadi Razan","Harub","Montagneuse · wadi Razan"],
+ ["الريث","أودية · وادي لجب","16,877","rayth.html",true,"Rayth","Wadis · Wadi Lajab","Rayth","Wadis · wadi Lajab"],
+ ["فرسان","جزر · لؤلؤ البحر الأحمر","13,529","farasan.html",true,"Farasan","Islands · pearl of the Red Sea","Farasan","Îles · perle de la mer Rouge"],
+ ["الحرث","أودية · العين الحارة","11,561","harth.html",true,"Al-Harth","Wadis · the Hot Spring","Al-Harth","Wadis · la source chaude"],
+];
+const GP={"fayfa.html":"https://lh3.googleusercontent.com/d/1Yc1kzvRk_-tXosZIg9p-fOkur3Vt8pw2=w960-rw","jazan.html":"https://lh3.googleusercontent.com/d/1hslAttUYmgaWu96W5ZQHVfl4KB0OBd8K=w960-rw","sabya.html":"https://lh3.googleusercontent.com/d/1vukV9HciuEQwE1BqPhqNv7oRX8-PhNQ9=w960-rw","samtah.html":"https://lh3.googleusercontent.com/d/13-2Wxr7b03A_nBL7_ojTnjRozWojSyIF=w960-rw","abu-arish.html":"https://lh3.googleusercontent.com/d/1_9lGlYNYSEkL86Xuy7j079zMqWmPL59r=w960-rw","ahad.html":"https://lh3.googleusercontent.com/d/1w6NPGQlWBpxN_HZeTVDJlq8jBNHJFqKC=w960-rw","baish.html":"https://lh3.googleusercontent.com/d/1lKLmG8ZRZZczZMtXWFQ7XZQDczIIM3dW=w960-rw","aridhah.html":"https://lh3.googleusercontent.com/d/1MGd8jhD0m0sHtiD8iaXKm9YP4PJV_TCo=w960-rw","darb.html":"https://lh3.googleusercontent.com/d/1Q6aiSud4tdGUqbEAHrz1UEp36hMuvmT8=w960-rw","damad.html":"https://lh3.googleusercontent.com/d/17tkeHb-p-1c-TSh28jA_NRTpbqBkSOaL=w960-rw","dayer.html":"https://lh3.googleusercontent.com/d/1fzRoKhJmD_5UpxCooX721rT5zABPFn2g=w960-rw","tuwal.html":"https://lh3.googleusercontent.com/d/1Sumqta0nZznTLH8eXfDeESbnBcqsAw7t=w960-rw","aydabi.html":"https://lh3.googleusercontent.com/d/10kvlKTDS0ARzIZKWwNOSg0fxDxHbfceD=w960-rw","harub.html":"https://lh3.googleusercontent.com/d/1-9KWDyoq9E6gJ0OiyCNQn6X8yK9UBMnD=w960-rw","rayth.html":"https://lh3.googleusercontent.com/d/11JE1zogq-bvoMkPO3MlO7-JoCpq6rK8N=w960-rw","farasan.html":"https://lh3.googleusercontent.com/d/1gHAvvQuoymvLhN7DBw68TosOlMkmwlQr=w960-rw","harth.html":"https://lh3.googleusercontent.com/d/1gidF_z3B_Vnl61A8eq0eueg2MUB2ZqKr=w960-rw"};
+const POPL={ar:"السكان (2022):",en:"Population (2022):",fr:"Population (2022) :"};
+function renderGovs(){
+ const l=(document.documentElement.lang||'ar').slice(0,2),i=l=='en'?5:l=='fr'?7:0;
+ const grid=document.getElementById('govGrid');if(!grid)return;grid.innerHTML='';
+ GOVS.forEach(g=>{
+  const a=document.createElement('a');
+  a.className='gov'+(g[4]?' full':''); a.href=g[3];
+  const im=GP[g[3]]?GP[g[3]].replace("=w960-rw","=w440-rw"):"";
+  a.innerHTML=(im?`<img class="gp" src="${im}" alt="${g[i]}" loading="lazy" decoding="async">`:'')+`<span class="arr">${'↖'}</span><div class="gi"><div class="t">${g[i+1]}</div><h3>${g[i]}</h3><div class="pop">${POPL[l]||POPL.ar} ${g[2]}</div></div>`;
+  grid.appendChild(a);
+ });
+}
+renderGovs();
+new MutationObserver(renderGovs).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();
+</script>
+<div class="rh-badge"><button type="button" id="rhOpen" aria-label="خلك مع رحّال — مساعد رحّال الذكي"><span class="pulse"></span><svg viewBox="0 0 430 120" fill="none" aria-hidden="true"><path d="M30,20 C140,78 290,78 400,20" stroke="#e8b73a" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M42,34 C145,88 285,88 388,34" stroke="#ef7d1a" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M54,48 C150,98 280,98 376,48" stroke="#e8b73a" stroke-width="5" fill="none" stroke-linecap="round"/></svg><span class="tx"><b>خلك مع رحّال</b><i>فريقنا يتكفّل بك من أول الرحلة لآخرها</i></span></button></div>
+<div class="rh-panel" id="rhPanel" hidden>
+  <div class="rh-head"><svg viewBox="0 0 430 120" fill="none" aria-hidden="true"><path d="M30,20 C140,78 290,78 400,20" stroke="#e8b73a" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M42,34 C145,88 285,88 388,34" stroke="#ef7d1a" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M54,48 C150,98 280,98 376,48" stroke="#e8b73a" stroke-width="5" fill="none" stroke-linecap="round"/></svg><div><b>مساعد رحّال</b><i>اسألني عن أماكن جازان… والحجز عند فريقنا</i></div><button class="rh-x" id="rhClose" aria-label="إغلاق">✕</button></div>
+  <div class="rh-log" id="rhLog"></div>
+  <div class="rh-chips" id="rhChips"></div>
+  <form class="rh-form" id="rhForm"><input id="rhIn" placeholder="اسأل عن محافظة أو مكان…" autocomplete="off" aria-label="رسالتك لمساعد رحّال"><button type="submit" aria-label="إرسال">←</button></form>
+  <a class="rh-wa" href="https://wa.me/966545424403?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D8%B1%D8%AD%D9%91%D8%A7%D9%84%20%F0%9F%91%8B%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A3%D9%86%20%D8%A3%D8%B2%D9%88%D8%B1%20%D8%A3%D9%85%D8%A7%D9%83%D9%86%20%D9%81%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D9%83%D9%84%20%D8%B4%D9%8A%D8%A1." target="_blank" rel="noopener">الحجز والتجهيز مع فريق رحّال — واتساب<svg width="20" height="20" viewBox="0 0 24 24" fill="#25d366" style="vertical-align:-4px;margin-inline-start:6px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.97-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg></a>
+</div>
+<script>
+(function(){
+const KB=[{"k": ["فيفاء", "فيفاء", "العبسية", "السماع", "بن", "خولاني", "مدرجات"], "a": "فيفاء «جيران القمر»: جبال تعلو 1,800 متر عن البحر على بعد 120 كم شمال شرقي جازان، مدرجاتها خضراء طوال العام وتنتج البن الخولاني. أشهر مطلاتها العبسية والسماع، وأجمل أوقاتها الشتاء. التفاصيل في صفحة فيفاء بالموقع.", "u": "fayfa.html", "ke": ["fayfa", "faifa", "abssiyah", "alabsiyah", "khawlani", "coffee", "terrace"], "kf": ["fayfa", "faifa", "cafe", "terrasse", "khawlani"], "en": "Fayfa, the \"Neighbors of the Moon\": mountains rising above 1,800 m, about 120 km north-east of Jazan, with terraces that stay green all year and produce Khawlani coffee. Its best-known viewpoints are Al-Absiyah and Al-Sama'. Winter is the loveliest season. Details are on the Fayfa page.", "fr": "Fayfa, les « Voisins de la Lune » : des montagnes de plus de 1 800 m, à environ 120 km au nord-est de Jazan, aux terrasses vertes toute l'année qui produisent le café khawlani. Ses belvédères les plus connus sont Al-Absiyah et Al-Sama'. L'hiver est la plus belle saison. Détails sur la page Fayfa."}, {"k": ["فرسان", "جزر", "جزيرة", "لؤلؤ", "بحر", "غوص", "شاطئ", "شواطئ"], "a": "فرسان لؤلؤ البحر الأحمر: أرخبيل من عشرات الجزر، وسجّلته اليونسكو محميةً للمحيط الحيوي سنة 2021. شواطئ فيروزية ولآلئ وتاريخ. التفاصيل في صفحة فرسان.", "u": "farasan.html", "ke": ["farasan", "island", "islands", "pearl", "diving", "beach", "beaches"], "kf": ["farasan", "ile", "iles", "perle", "plongee", "plage", "plages"], "en": "Farasan, pearl of the Red Sea: an archipelago of dozens of islands, registered by UNESCO as a biosphere reserve in 2021. Turquoise beaches, pearls and history. Details are on the Farasan page.", "fr": "Farasan, perle de la mer Rouge : un archipel de dizaines d'îles, inscrit par l'UNESCO comme réserve de biosphère en 2021. Plages turquoise, perles et histoire. Détails sur la page Farasan."}, {"k": ["لجب", "الريث", "وادي لجب"], "a": "وادي لجب في الريث: كانيون صخري تجري فيه المياه بين جدارين شاهقين — من أجمل أودية المملكة. صفحة الريث فيها التفاصيل.", "u": "rayth.html", "ke": ["lajab", "rayth", "wadi lajab", "canyon"], "kf": ["lajab", "rayth", "canyon"], "en": "Wadi Lajab in Rayth: a rocky canyon with water running between two towering walls, one of the most beautiful wadis in the Kingdom. The Rayth page has the details.", "fr": "Wadi Lajab à Rayth : un canyon rocheux où l'eau coule entre deux parois vertigineuses, l'un des plus beaux wadis du Royaume. Détails sur la page Rayth."}, {"k": ["جازان", "جازان", "المدينة", "كورنيش", "ميناء", "الدوسرية", "العادسة"], "a": "مدينة جازان: العاصمة وميناء وكورنيش، وفيها قلعة الدوسرية. صفحة جازان تجمّع لك أبرز ما فيها.", "u": "jazan.html", "ke": ["jazan city", "jizan", "corniche", "port", "dosariyah", "capital"], "kf": ["ville de jazan", "corniche", "port", "dosariyah", "capitale"], "en": "Jazan city: the capital, with a port and a corniche, and the Al-Dosariyah fort. The Jazan page gathers the highlights.", "fr": "La ville de Jazan : la capitale, avec un port, une corniche et le fort d'Al-Dosariyah. La page Jazan en rassemble les points forts."}, {"k": ["صبيا", "سلة", "مزارع", "مانجو"], "a": "صبيا «سلة غذاء المنطقة»: أكبر محافظات جازان سكانًا، تهامية خضراء بمزارعها وأسواقها. صفحة صبيا فيها المزيد.", "u": "sabya.html", "ke": ["sabya", "food basket", "farms", "mango"], "kf": ["sabya", "mangue", "fermes", "grenier"], "en": "Sabya, \"the region's food basket\": the largest governorate in Jazan by population, a green Tihama land of farms and markets. The Sabya page has more.", "fr": "Sabya, « le grenier de la région » : le gouvernorat le plus peuplé de Jazan, une terre verte de Tihama avec ses fermes et ses marchés. Plus de détails sur la page Sabya."}, {"k": ["صامطة", "السهي"], "a": "صامطة: ساحلية تاريخية، وفيها مركز السهي التاريخي وحصن الشريف (1249هـ). صفحة صامطة فيها التفاصيل.", "u": "samtah.html", "ke": ["samtah", "suhay"], "kf": ["samtah", "suhay"], "en": "Samtah: a historic coastal governorate with the historic Al-Suhay centre and the Al-Sharif Fort (1249 AH). The Samtah page has the details.", "fr": "Samtah : un gouvernorat côtier historique, avec le centre historique d'Al-Suhay et le fort d'Al-Sharif (1249 H). Détails sur la page Samtah."}, {"k": ["ابو عريش", "أبو عريش", "مساجد", "الأربعاء"], "a": "أبو عريش: مدينة التاريخ والمساجد العتيقة وسوق الأربعاء الشعبي. صفحة أبو عريش جاهزة لك.", "u": "abu-arish.html", "ke": ["abu arish", "abu-arish", "mosques", "wednesday market"], "kf": ["abu arish", "mosquees", "marche du mercredi"], "en": "Abu Arish: a city of history, old mosques and the popular Wednesday market. The Abu Arish page is ready for you.", "fr": "Abou Arich : une ville d'histoire, d'anciennes mosquées et du marché populaire du mercredi. La page Abou Arich vous attend."}, {"k": ["احد", "أحد", "المسارحة"], "a": "أحد المسارحة: محافظة تشتهر بسوق الأحد. صفحة أحد المسارحة فيها التفاصيل.", "u": "ahad.html", "ke": ["ahad", "masarihah", "almasarihah"], "kf": ["ahad", "masarihah"], "en": "Ahad Al-Masarihah: a governorate known for its Sunday market. The Ahad Al-Masarihah page has the details.", "fr": "Ahad Al-Masarihah : un gouvernorat connu pour son marché du dimanche. Détails sur la page Ahad Al-Masarihah."}, {"k": ["بيش", "سد"], "a": "بيش: ساحلية يحميها سد وادي بيش (أُنشئ عام 1430هـ/2009م) وبها شواطئ هادئة. صفحة بيش فيها المزيد.", "u": "baish.html", "ke": ["baish", "dam"], "kf": ["baish", "barrage"], "en": "Baish: a coastal governorate protected by the Baish Valley Dam (built in 1430 AH / 2009), with quiet beaches. The Baish page has more.", "fr": "Baish : un gouvernorat côtier protégé par le barrage de Wadi Baish (construit en 1430 H / 2009), avec des plages tranquilles. Plus de détails sur la page Baish."}, {"k": ["العارضة", "سلا"], "a": "العارضة: «مدينة صحية» معتمدة، تجمع سهلًا وجبالًا مثل جبال سلا. صفحة العارضة فيها التفاصيل.", "u": "aridhah.html", "ke": ["aridah", "aridhah", "sala", "healthy city"], "kf": ["aridah", "aridhah", "sala", "ville-sante", "ville sante"], "en": "Aridah: an accredited \"healthy city\" that combines plain and mountains, such as the Sala mountains. The Aridah page has the details.", "fr": "Al-Aridah : une « ville-santé » accréditée, qui réunit plaine et montagnes, comme les monts Sala. Détails sur la page Al-Aridah."}, {"k": ["الدرب", "عتود", "عكاد"], "a": "الدرب: شمالية على البحر، شتاؤها موسم السياحة في عتود، وشاطئها يمتد نحو 30 كم وبها جبل عكاد. صفحة الدرب جاهزة.", "u": "darb.html", "ke": ["darb", "atoud", "akkad"], "kf": ["darb", "atoud", "akkad"], "en": "Al-Darb: a northern governorate on the sea, with winter as the tourism season at Utud, a shoreline of about 30 km and Mount Akkad. The Darb page is ready.", "fr": "Al-Darb : un gouvernorat du nord en bord de mer, dont l'hiver est la saison touristique à Utud, avec un littoral d'environ 30 km et le mont Akkad. La page Al-Darb est prête."}, {"k": ["ضمد", "الحمى", "عذق"], "a": "ضمد: قلب تهامة الأخضر على وادي ضمد الجاري طوال العام، وفيها قلعة الحمى من 1256هـ ومهرجان «عذق» مع موسم الذرة. صفحة ضمد فيها التفاصيل.", "u": "damad.html", "ke": ["damad", "hima", "adhq"], "kf": ["damad", "hima", "adhq"], "en": "Damad: the green heart of Tihama on the Wadi Damad, which flows all year, with the Al-Hima Fort from 1256 AH and the \"Adhq\" festival at the sorghum season. The Damad page has the details.", "fr": "Damad : le cœur vert de la Tihama, sur le wadi Damad qui coule toute l'année, avec le fort d'Al-Hima de 1256 H et le festival « Adhq » à la saison du sorgho. Détails sur la page Damad."}, {"k": ["الدائر", "الداير", "داير", "دائر", "بني مالك", "قلاع"], "a": "الدائر بني مالك: جبلية تشتهر بقلاعها وقراها الحجرية فوق القمم. صفحة الدائر فيها المزيد.", "u": "dayer.html", "ke": ["dayer", "bani malik", "castles", "forts"], "kf": ["dayer", "bani malik", "chateaux", "forts"], "en": "Al-Dayer Bani Malik: a mountain governorate known for its castles and stone villages on the summits. The Dayer page has more.", "fr": "Al-Dayer Bani Malik : un gouvernorat de montagne réputé pour ses forteresses et ses villages de pierre sur les sommets. Plus de détails sur la page Al-Dayer."}, {"k": ["الطوال", "طوال", "لسان", "الموسم"], "a": "الطوال: أقصى الجنوب، وفيها «لسان الموسم»: ممر بحري يمتد 350 مترًا داخل البحر بين المانجروف، ومنها يبدأ الطريق 5. صفحة الطوال فيها التفاصيل.", "u": "tuwal.html", "ke": ["tuwal", "tawal", "lisan", "musim"], "kf": ["tuwal", "tawal", "lisan", "musim"], "en": "Al-Tuwal: the far south, with \"Lisan Al-Mawsim\", a sea passage running 350 m into the sea between the mangroves, and the start of Route 5. The Tuwal page has the details.", "fr": "Al-Tuwal : l'extrême sud, avec « Lisan Al-Mawsim », un passage marin de 350 m qui s'avance dans la mer entre les mangroves, et le début de la route 5. Détails sur la page Al-Tuwal."}, {"k": ["العيدابي", "ضحايا", "بلغازي"], "a": "العيدابي: جبلية تشتهر بجبال بلغازي. صفحة العيدابي جاهزة.", "u": "aydabi.html", "ke": ["aydabi", "dahaya", "balghazi"], "kf": ["aydabi", "dahaya", "balghazi"], "en": "Al-Aydabi: a mountain governorate known for the Balghazi mountains. The Aydabi page is ready.", "fr": "Al-Aydabi : un gouvernorat de montagne réputé pour les monts Balghazi. La page Al-Aydabi est prête."}, {"k": ["هروب", "رزان", "الجوين", "منجد"], "a": "هروب: محافظة جبلية في أعلى نطاق في منطقة جازان، وفيها وادي رزان بغاباته وينابيعه ومياهه الجارية، وسوق الأحد. صفحة هروب فيها التفاصيل.", "u": "harub.html", "ke": ["harub", "razan", "jawin", "munjid"], "kf": ["harub", "razan", "jawin", "munjid"], "en": "Harub: a mountain governorate in the highest zone of the Jazan region, with Wadi Razan, its forests, springs and running water, and the Sunday market. The Harub page has the details.", "fr": "Harub : un gouvernorat de montagne dans la zone la plus haute de la région de Jazan, avec le wadi Razan, ses forêts, ses sources et son eau courante, et le marché du dimanche. Détails sur la page Harub."}, {"k": ["الحرث", "الخشل", "الدحن"], "a": "الحرث: أودية وخضرة، تشتهر بالعين الحارة في الخوبة ووادي ليه. صفحة الحرث فيها المزيد.", "u": "harth.html", "ke": ["harth", "hurrath", "khubah", "hot spring", "layyah"], "kf": ["harth", "hurrath", "khubah", "source chaude", "layyah"], "en": "Al-Harth: wadis and greenery, known for the Hot Spring at Al-Khubah and Wadi Layyah. The Harth page has more.", "fr": "Al-Harth : des wadis et de la verdure, réputé pour la source chaude d'Al-Khubah et le wadi Layyah. Plus de détails sur la page Al-Harth."}, {"k": ["شتاء", "افضل وقت", "أفضل وقت", "متى", "الجو", "الطقس"], "a": "شتاء جازان من أجمل مواسمها: جو معتدل على الساحل وعليل في الجبال، وتتلون المنطقة بالخزامى البنفسجية العطرية التي تنتجها مزارع جازان ضمن نحو 800 طن سنويًا من النباتات العطرية — ولها معرضها الخاص في «شتاء جازان». كل صفحة محافظة تذكر أفضل وقت لزيارتها.", "u": "index.html#provs", "ke": ["winter", "best time", "when", "weather", "climate"], "kf": ["hiver", "meilleure periode", "quand", "meteo", "climat"], "en": "Jazan's winter is one of its loveliest seasons: mild air on the coast and cool air in the mountains, and the region turns to fragrant purple lavender grown on Jazan's farms, part of about 800 tons of aromatic plants a year, with its own exhibition at \"Jazan Winter\". Each governorate page lists its best time to visit.", "fr": "L'hiver est l'une des plus belles saisons de Jazan : air doux sur la côte, frais en montagne, et la région se pare de lavande violette parfumée cultivée dans ses fermes, dans le cadre d'environ 800 tonnes de plantes aromatiques par an, avec sa propre exposition lors de « Jazan Winter ». Chaque page de gouvernorat indique sa meilleure période."}, {"k": ["سكن", "فندق", "فنادق", "حجز", "احجز", "ابي اسكن", "اين اسكن", "وين اسكن"], "a": "الحجز والتجهيز يتكفّل فيه فريق رحّال من أول الرحلة لآخرها — راسلهم واتساب من الزر تحت وهم يرتبون لك السكن والمواصلات وخط السير. وكل صفحة محافظة فيها خيارات سكن موثقة وروابط Booking.", "u": "", "ke": ["stay", "hotel", "hotels", "book", "booking", "where to stay", "accommodation"], "kf": ["sejour", "hotel", "hotels", "reserver", "reservation", "hebergement", "loger"], "en": "The Rahhal team handles booking and planning from start to finish. Message them on WhatsApp with the button below and they will arrange stays, transport and the route. Each governorate page also has documented stay options and Booking links.", "fr": "L'équipe Rahhal s'occupe de la réservation et de l'organisation du début à la fin. Écrivez-leur sur WhatsApp avec le bouton ci-dessous : ils organisent hébergement, transport et itinéraire. Chaque page de gouvernorat propose aussi des options d'hébergement et des liens Booking."}, {"k": ["رحال", "رحّال", "المنصة", "من انتم", "من أنتم"], "a": "رحّال ممنصة تراث وسفر لمنطقة جازان: 16 محافظة، بمحتوى موثق من مصادره الرسمية. شعارنا «استكشف الرحلة بنفسك» — وإذا حبيت، فريقنا يجهزها لك كاملة.", "u": "index.html", "ke": ["rahhal", "platform", "who are you", "about"], "kf": ["rahhal", "plateforme", "qui etes-vous", "qui etes vous", "a propos"], "en": "Rahhal is a heritage and travel platform for the Jazan region: 16 governorates, with documented content from official sources. Our motto is \"Explore the journey yourself\", and if you like, our team will arrange it all for you.", "fr": "Rahhal est une plateforme de patrimoine et de voyage pour la région de Jazan : 16 gouvernorats, avec un contenu documenté issu de sources officielles. Notre devise : « Explorez le voyage par vous-même », et si vous le souhaitez, notre équipe l'organise pour vous."}, {"k": ["خزامى", "بنفسج", "لافندر", "زهرة", "ورد"], "a": "البنفسجي لون يحبه أهل جازان: الخزامى العطرية تُزرع في مزارع المنطقة، وأزهارها بنفسجية فاتحة، وصار لها «معرض الخزامى للعطور» في موسم شتاء جازان (واس/سعوديبيديا).", "u": "fayfa.html", "ke": ["lavender", "purple", "flower", "flowers"], "kf": ["lavande", "violet", "fleur", "fleurs"], "en": "Purple is a colour Jazan's people love: fragrant lavender is grown on the region's farms, its flowers a pale purple, and it now has a \"Lavender Perfume Exhibition\" during Jazan Winter (SPA / Saudipedia).", "fr": "Le violet est une couleur chère aux gens de Jazan : la lavande parfumée est cultivée dans les fermes de la région, ses fleurs sont d'un violet clair, et elle a désormais son « exposition de parfums de lavande » pendant Jazan Winter (SPA / Saudipedia)."}, {"k": ["وادي قرى", "الحقو", "قرى بيش"], "a": "وادي قرى بمركز الحقو (محافظة بيش): ريف هادئ على بعد 32 كم شمال شرق بيش، تجمعات دوم مروحية وحقول تخضر بعد المطر — للرحلات البرية والتصوير. صفحة وادي قرى جاهزة.", "u": "wadi-qura.html", "ke": ["wadi qura", "haqu", "qura"], "kf": ["wadi qura", "haqu", "qura"], "en": "Wadi Qura in the Al-Haqu centre (Baish governorate): quiet countryside 32 km north-east of Baish, with clusters of fan palms and fields that turn green after rain, good for road trips and photography. The Wadi Qura page is ready.", "fr": "Wadi Qura, dans le centre d'Al-Haqu (gouvernorat de Baish) : une campagne paisible à 32 km au nord-est de Baish, avec des bosquets de palmiers doums et des champs qui verdissent après la pluie, idéale pour les excursions et la photo. La page Wadi Qura est prête."}, {"k": ["القندل", "قندل", "غابه", "غابات"], "a": "غابات القندل في فرسان: مانجروف بحري على بعد 16 كم من الميناء، تدخله القوارب عبر مدخل صخري عرضه نحو 50 مترًا في ممرات خضراء فوق الماء، وطيور مهاجرة ودلافين أحيانًا. صفحة القندل فيها التفاصيل.", "u": "qandal.html", "ke": ["qandal", "mangrove forest", "mangroves", "forest"], "kf": ["qandal", "mangrove", "mangroves", "foret"], "en": "Al-Qandal mangrove forests in Farasan: sea mangroves 16 km from the port. Boats enter through a rocky gap about 50 m wide into green channels over the water, with migratory birds and sometimes dolphins. The Qandal page has the details.", "fr": "Les mangroves d'Al-Qandal à Farasan : une mangrove marine à 16 km du port. Les bateaux y entrent par un passage rocheux d'environ 50 m de large, dans des couloirs verts au-dessus de l'eau, avec des oiseaux migrateurs et parfois des dauphins. Détails sur la page Al-Qandal."}, {"k": ["المانجروف", "واجهة المانجروف", "الواجهة البحرية"], "a": "واجهة المانجروف في مدينة جازان: ممرات مشي ومرافق ترفيهية بين أشجار المانجروف على الساحل مباشرة، وصفتها واس بأنها إضافة نوعية للمشهد السياحي في المدينة. صفحة واجهة المانجروف جاهزة.", "u": "mangrove-jazan.html", "ke": ["mangrove waterfront", "waterfront", "promenade"], "kf": ["front de mangrove", "front de mer", "promenade"], "en": "The Mangrove Waterfront in Jazan city: walkways and leisure facilities among the mangrove trees right on the coast, described by SPA as a qualitative addition to the city's tourism scene. The Mangrove Waterfront page is ready.", "fr": "Le front de mangrove de la ville de Jazan : des allées de promenade et des espaces de loisirs parmi les palétuviers, directement sur la côte, décrits par l'agence SPA comme un apport de qualité à la scène touristique de la ville. La page du front de mangrove est prête."}, {"k": ["سعورس"], "a": "قرية سعورس في جبال فيفاء: بيوت حجرية وطينية بأنماط المفتول والدارة والعلي، ولباس حي — المصنف والحزام والجنبية والكادي والبعيثران. صفحة سعورس فيها التفاصيل.", "u": "saurus.html", "ke": ["saurus", "saoras", "fayfa village", "stone houses"], "kf": ["saurus", "saoras", "village de fayfa", "maisons de pierre"], "en": "Saurus village in the Fayfa mountains: stone and mud houses in the Maftul, Darah and Ali styles, and a living dress tradition: the musannaf, the belt, the jambiya, the kadi and the ba'aithuran. The Saurus page has the details.", "fr": "Le village de Saurus dans les montagnes de Fayfa : des maisons de pierre et de terre dans les styles maftul, darah et ali, et une tradition vestimentaire vivante : le musannaf, la ceinture, la jambiya, le kadi et le ba'aithuran. Détails sur la page Saurus."}];
+const FALLBACK="سؤال جميل! ما عندي عنه معلومة موثقة في المنصة حاليًا — ولا أحب أخترع. اسألني عن أي محافظة أو مكان (مثل فيفاء، فرسان، وادي لجب)، أو راسل فريقنا واتساب ويجاوبونك من عندهم.";
+const WELCOME="هلا والله! أنا مساعد رحّال 🌿 اسألني عن أي محافظة أو مكان في جازان — أجاوبك من محتوى المنصة الموثق، وإذا جاهز تحجز، فريقنا يتكفّل بك واتساب.";
+const CHIPS=["فيفاء","فرسان","وادي لجب","وش أشوف شتاء؟","وين أسكن؟","الخزامى"];
+const norm=s=>s.replace(/[ً-ٟ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/[ىي]/g,"ي").toLowerCase();
+const UI={"en": {"welcome": "Welcome! I'm the Rahhal assistant 🌿 Ask me about any governorate or place in Jazan. I answer from the platform's documented content, and when you're ready to book, our team takes over on WhatsApp.", "fallback": "Good question! I don't have documented information on that in the platform right now, and I won't make things up. Ask me about any governorate or place (such as Fayfa, Farasan, Wadi Lajab), or message our team on WhatsApp and they will answer.", "chips": ["Fayfa", "Farasan", "Wadi Lajab", "What to see in winter?", "Where to stay?", "Lavender"], "src": "Source: ", "srcv": "Documented Rahhal content", "open": "Open the page →", "wa": "Rahhal team on WhatsApp →"}, "fr": {"welcome": "Bienvenue ! Je suis l'assistant Rahhal 🌿 Posez-moi vos questions sur n'importe quel gouvernorat ou lieu de Jazan. Je réponds à partir du contenu documenté de la plateforme, et quand vous êtes prêt à réserver, notre équipe prend le relais sur WhatsApp.", "fallback": "Bonne question ! Je n'ai pas d'information documentée à ce sujet dans la plateforme pour l'instant, et je n'invente rien. Interrogez-moi sur un gouvernorat ou un lieu (comme Fayfa, Farasan, Wadi Lajab), ou écrivez à notre équipe sur WhatsApp.", "chips": ["Fayfa", "Farasan", "Wadi Lajab", "Que voir en hiver ?", "Où loger ?", "Lavande"], "src": "Source : ", "srcv": "Contenu documenté de Rahhal", "open": "Ouvrir la page →", "wa": "Équipe Rahhal sur WhatsApp →"}};
+const L=()=>{const l=document.documentElement.lang;return l=='en'||l=='fr'?l:'ar'};
+const nl=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+KB.forEach(e=>{e.nk=e.k.map(norm);e.nke=(e.ke||[]).map(nl);e.nkf=(e.kf||[]).map(nl);});
+const log=document.getElementById('rhLog'),panel=document.getElementById('rhPanel');
+function add(role,html,src){const d=document.createElement('div');d.className='rh-m '+role;const l=L();d.innerHTML=html+(src?'<span class="src2">'+(l=='ar'?'المصدر: ':UI[l].src)+src+'</span>':'');log.appendChild(d);log.scrollTop=log.scrollHeight;}
+function ask(q){add('user',q.replace(/</g,'&lt;'));
+ const dots=document.createElement('div');dots.className='rh-m bot';dots.innerHTML='<span class="rh-dots"><s></s><s></s><s></s></span>';log.appendChild(dots);log.scrollTop=log.scrollHeight;
+ setTimeout(()=>{dots.remove();
+  const l=L();const nq=norm(q),nql=nl(q);let best=null,score=0;
+  KB.forEach(e=>{let s=0;e.nk.forEach(k=>{if(nq.includes(k))s+=k.length;});if(l!='ar'){(l=='en'?e.nke:e.nkf).concat(l=='en'?e.nkf:e.nke).forEach(k=>{if(new RegExp('(^|[^a-z])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(nql))s+=k.length;});}if(s>score){score=s;best=e;}});
+  if(best){add('bot',(l=='ar'?best.a:best[l])+(best.u?' <a href="'+best.u+'">'+(l=='ar'?'افتح الصفحة ←':UI[l].open)+'</a>':''),l=='ar'?'محتوى رحّال الموثق':UI[l].srcv);}
+  else add('bot',(l=='ar'?FALLBACK:UI[l].fallback)+' <a href="https://wa.me/966545424403?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D9%84%D8%A7%20%D9%88%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D8%B1%D8%AD%D9%91%D8%A7%D9%84%20%F0%9F%91%8B%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A3%D9%86%20%D8%A3%D8%B2%D9%88%D8%B1%20%D8%A3%D9%85%D8%A7%D9%83%D9%86%20%D9%81%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D9%83%D9%84%20%D8%B4%D9%8A%D8%A1." target="_blank" rel="noopener">'+(l=='ar'?'واتساب فريق رحّال ←':UI[l].wa)+'</a>');
+ },650);}
+document.getElementById('rhOpen').onclick=()=>{panel.hidden=!panel.hidden;if(!panel.hidden&&!log.dataset.init){log.dataset.init=1;const l=L();add('bot',l=='ar'?WELCOME:UI[l].welcome);const c=document.getElementById('rhChips');(l=='ar'?CHIPS:UI[l].chips).forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>ask(t);c.appendChild(b);});}};
+document.getElementById('rhClose').onclick=()=>panel.hidden=true;
+document.getElementById('rhForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('rhIn');if(i.value.trim()){ask(i.value.trim());i.value='';}};
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style id="rhlang-css">
+.rh-lang{position:relative;z-index:60;display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 2px 12px -4px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.6);font-family:Inter,system-ui,sans-serif;direction:ltr;margin-inline:10px;flex:none}
+.rh-lang button{all:unset;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:38px;min-height:30px;text-align:center;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.5px;padding:7px 10px;border-radius:999px;color:#1d3b2a;transition:background .25s,color .25s}
+.rh-lang button.on{background:#14633f;color:#fff}
+.rh-lang button:hover:not(.on){background:rgba(20,99,63,.15)}
+.rh-lang.fl{position:fixed;top:12px;left:12px;z-index:11000}
+html[lang=en] *,html[lang=fr] *{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+html[lang=en] h1,html[lang=fr] h1,html[lang=en] h2,html[lang=fr] h2,html[lang=en] .brand,html[lang=fr] .brand{font-family:Fraunces,Georgia,serif!important;letter-spacing:-.01em}
+html[lang=en] h1,html[lang=fr] h1{line-height:1.08}
+html[dir=ltr] .rh-panel,html[dir=ltr] .rh-badge{font-size:14px}
+</style>
+<script id="rhlang-js">
+(function(){
+var D={"خلك مع رحّال — مساعد رحّال الذكي": ["Stay with Rahhal, the Rahhal smart assistant", "Restez avec Rahhal, l'assistant intelligent de Rahhal"], "جبال فيفاء | قرى تعانق السحاب — YouTube": ["Fayfa Mountains | villages embracing the clouds, YouTube", "Monts Fayfa | des villages enlacés par les nuages, YouTube"], "مانجروف": ["Mangrove", "Mangrove"], "عرض قائمة الصور كاملة · 54 صورة": ["Show the full photo list · 54 photos", "Voir la liste complète des photos · 54 photos"], "الفيديو": ["Videos", "Vidéos"], "مزارع": ["Farms", "Fermes"], "تاريخ وأسواق": ["History and markets", "Histoire et marchés"], "حقوق الصور": ["Image rights", "Droits des images"], "مساعد رحّال": ["Rahhal assistant", "Assistant Rahhal"], "الحجز والتجهيز مع فريق رحّال — واتساب": ["Booking and preparation with the Rahhal team on WhatsApp", "Réservation et préparation avec l'équipe Rahhal sur WhatsApp"], "سد وبحيرة": ["Dam and lake", "Barrage et lac"], "ياسر دغريري ·": ["Yasser Daghriri ·", "Yasser Daghriri ·"], "أماكن ما يعرفها كثير… وتستاهل الزيارة": ["Places few people know… and worth the story", "Des lieux que peu connaissent… et qui méritent le détour"], "حجر وسعف": ["Stone and palm fronds", "Pierre et palmes"], "على بعد 5 كم جنوب مدينة فرسان: بيوت من الحجارة وجريد النخيل تحيط بها النخيل، كانت منتجع أهل الجزيرة في الصيف.": ["5 km south of Farasan town: homes of stone and palm fronds surrounded by palm trees, once the summer retreat of the islanders.", "À 5 km au sud de la ville de Farasan : des maisons de pierre et de palmes entourées de palmiers, autrefois la villégiature d'été des insulaires."], "صفحة سعورس ←": ["Saurus page ←", "Page de Saurus ←"], "مدرجات فيفاء": ["The terraces of Fayfa", "Les terrasses de Fayfa"], "صور مولّدة بالذكاء الاصطناعي": ["AI-generated images", "Images générées par l'IA"], "القنوات الرسمية المضمّنة: روح السعودية (Visit Saudi) · قناة السعودية · قناة الإخبارية · وكالة الأنباء السعودية (واس) · أمانة منطقة جازان": ["Official channels embedded: Visit Saudi · Saudi TV · Al-Ekhbariya · Saudi Press Agency (SPA) · Jazan Region Municipality", "Chaînes officielles intégrées : Visit Saudi · Saudi TV · Al-Ekhbariya · Saudi Press Agency (SPA) · Municipalité de la région de Jazan"], "قرية تراثية": ["Heritage village", "Village patrimonial"], "فريقنا يتكفّل بك من أول الرحلة لآخرها": ["Our team takes care of you from the start of the trip to the end", "Notre équipe s'occupe de vous du début à la fin du voyage"], "سد وادي بيش": ["Wadi Bish Dam", "Barrage de Wadi Bish"], "ولد من فيفاء يتأمل بحر الغيوم": ["A boy from Fayfa gazing at the sea of clouds", "Un garçon de Fayfa contemplant la mer de nuages"], "جيميل": ["Gmail", "Gmail"], "تيليجرام رحّال": ["Rahhal Telegram", "Telegram Rahhal"], "محافظة فرسان": ["Farasan Governorate", "Gouvernorat de Farasan"], "شاهد واسمع": ["Watch & Listen", "Voir et écouter"], "ابو لين ·": ["Abu Lin ·", "Abu Lin ·"], "مراقبة طيور": ["Birdwatching", "Observation des oiseaux"], "راسل فريق رحّال واتساب": ["Message the Rahhal team on WhatsApp", "Écrivez à l'équipe Rahhal sur WhatsApp"], "٠٤ · شاهد واسمع": ["04 · Watch & Listen", "04 · Voir et écouter"], "ريف هادئ على بعد 32 كم شمال شرق بيش: تجمعات دوم مروحية وحقول تخضر بعد المطر — للرحلات البرية والتصوير. (صور حقيقية: ريتشارد مورتل، CC BY 2.0)": ["A quiet countryside 32 km north-east of Bish: groves of doum palms and fields that turn green after rain, for overland trips and photography. (Real photos: Richard Mortel, CC BY 2.0)", "Une campagne tranquille à 32 km au nord-est de Bish : des bosquets de palmiers doum et des champs qui verdissent après la pluie, pour les excursions terrestres et la photographie. (Vraies photos : Richard Mortel, CC BY 2.0)"], "شاهد حكاية رحّال": ["Watch Rahhal's story", "Voir l'histoire de Rahhal"], "رحلات برية": ["Overland trips", "Excursions terrestres"], "نصف يوم · وسط جازان": ["Half a day · central Jazan", "Une demi-journée · centre de Jazan"], "انطلاقة الرحلات": ["Trip departures", "Départs des excursions"], "بيوت حجرية متلاصقة على حواف الجبال بين المدرجات والغيوم — مشهد جعل أهلها يُلقَّبون بجيران القمر.": ["Stone houses pressed together on mountain edges between the terraces and the clouds, a view that earned its people the nickname Neighbors of the Moon.", "Des maisons de pierre serrées au bord des montagnes, entre les terrasses et les nuages, un paysage qui a valu à ses habitants le surnom de voisins de la Lune."], "القلعة العثمانية بفرسان": ["The Ottoman fort in Farasan", "Le fort ottoman de Farasan"], "القائمة الأولى من الوجهات الموثّقة — لكل مكان صورة مرخّصة بإسناد ونبذة بمصادرها ومدة إقامة مقترحة — وتتوسع إلى 20–30 مكانًا.": ["The first list of documented destinations: every place has a licensed photo with credit, a note with its sources and a suggested length of stay. It will grow to 20–30 places.", "La première liste de destinations documentées : chaque lieu a une photo sous licence avec crédit, une notice avec ses sources et une durée de séjour conseillée. Elle s'étendra à 20 à 30 lieux."], "عمارة حجرية": ["Stone architecture", "Architecture en pierre"], "٠٢ · وجهات مختارة": ["02 · Featured destinations", "02 · Destinations choisies"], "رحّال": ["Rahhal", "Rahhal"], "ثالث أكبر سدود المملكة: ارتفاع 106 م وطول 340 م وسعة 193.6 مليون م³، وبحيرته لوحة بين الجبال.": ["The third largest dam in the Kingdom: 106 m high, 340 m long and 193.6 million m³ capacity, with a lake like a painting between the mountains.", "Le troisième plus grand barrage du Royaume : 106 m de haut, 340 m de long et 193,6 millions de m³ de capacité, avec un lac comme un tableau entre les montagnes."], "مدرجات": ["Terraces", "Terrasses"], "جزيرة بالبحر الأحمر": ["islands in the Red Sea", "îles en mer Rouge"], "صفحة جازان ←": ["Jazan page ←", "Page de Jazan ←"], "تراث": ["Heritage", "Patrimoine"], "واجهة المانجروف": ["Mangrove waterfront", "Front de mer de la mangrove"], "كيف استخدمنا الذكاء الاصطناعي": ["How we used AI", "Comment nous avons utilisé l'IA"], "استخدمناه مساعدًا في صياغة المحتوى ومراجعته، والترجمة إلى الإنجليزية والفرنسية، وكتابة الكود وتطويره، وإنتاج التعليق الصوتي للفيديوهات، وتوليد اللوحة الرئيسية الموسومة أعلاه. كل معلومة على المنصة رُوجعت مقابل مصدر رسمي قبل النشر.": ["We used it as an assistant for drafting and reviewing content, translating into English and French, writing and developing the code, producing the video voiceovers, and generating the labeled hero artwork above. Every fact on the platform was checked against an official source before publishing.", "Nous l'avons utilisé comme assistant pour rédiger et relire le contenu, traduire en anglais et en français, écrire et développer le code, produire les voix off des vidéos et générer l'œuvre d'accueil signalée ci-dessus. Chaque information de la plateforme a été vérifiée auprès d'une source officielle avant publication."], "فوق الغيوم": ["Above the clouds", "Au-dessus des nuages"], "ضباب وغيوم": ["Mist and clouds", "Brume et nuages"], "يوم · ضمن جولة فيفاء": ["One day · part of the Fayfa tour", "Une journée · dans la visite de Fayfa"], "إرسال": ["Send", "Envoyer"], "2–3 أيام · عبّارة من ميناء جازان": ["2–3 days · ferry from Jazan port", "2 à 3 jours · traversier depuis le port de Jazan"], "محمية طبيعية": ["Nature reserve", "Réserve naturelle"], "نخيل دوم": ["Doum palms", "Palmiers doum"], "رحلات بحرية": ["Sea trips", "Sorties en mer"], "سهول صبيا · سلة الغذاء": ["Sabya plains · the food basket", "Plaines de Sabya · le grenier de la région"], "واتساب رحّال": ["Rahhal WhatsApp", "WhatsApp Rahhal"], "مقاطع يوتيوب تُعرض من قنوات أصحابها عبر التضمين الرسمي. فيديوهات رحّال الأصلية: خرائط © مساهمو OpenStreetMap وتضاريس مفتوحة المصدر، مع تعليق صوتي من إنتاج رحّال. مقاطع ضباب هروب: MOHAMMED0707 عبر Wikimedia Commons برخصتي CC BY 4.0 وCC BY-SA 4.0": ["YouTube clips play from their owners channels via official embedding. Rahhal original videos: maps © OpenStreetMap contributors and open terrain data, with narration produced by Rahhal. Harub fog clips: MOHAMMED0707 via Wikimedia Commons, CC BY 4.0 and CC BY-SA 4.0", "Les clips YouTube sont lus depuis les chaînes de leurs propriétaires via le partage officiel. Vidéos originales de Rahhal : cartes © contributeurs OpenStreetMap et données de relief ouvertes, avec une narration produite par Rahhal. Clips de brume de Harub : MOHAMMED0707 via Wikimedia Commons, CC BY 4.0 et CC BY-SA 4.0"], "أشجار المانجروف تزين شواطئ جازان": ["Mangrove trees adorn Jazan's shores", "Les mangroves ornent les rivages de Jazan"], "عامر محمد الهاجري القحطاني ·": ["Amer Mohammed Al-Hajri Al-Qahtani ·", "Amer Mohammed Al-Hajri Al-Qahtani ·"], "المصادر وحقوق الصور": ["Sources and image rights", "Sources et droits des images"], "صفحة فرسان ←": ["Farasan page ←", "Page de Farasan ←"], "تواصل مع Creative Design": ["Contact Creative Design", "Contacter Creative Design"], "محافظة الدائر": ["Al-Dayer Governorate", "Gouvernorat d'Al-Dayer"], "منغروف فرسان": ["Farasan mangroves", "Mangroves de Farasan"], "محافظة بيش": ["Bish Governorate", "Gouvernorat de Bish"], "٠١ · محافظات جازان": ["01 · Jazan governorates", "01 · Gouvernorats de Jazan"], "عبّارة فرسان": ["Farasan ferry", "Traversier de Farasan"], "سؤالان وندلّك على وجهتك": ["Two questions and we'll point you to your destination", "Deux questions et nous vous indiquons votre destination"], "ضباب": ["Mist", "Brume"], "قرى فيفاء المعلّقة": ["The hanging villages of Fayfa", "Les villages suspendus de Fayfa"], "قلعة": ["Fortress", "Forteresse"], "جميع الحقوق محفوظة لمنصة Creative Design للتصميم": ["All rights reserved to the Creative Design platform for design", "Tous droits réservés à la plateforme Creative Design pour le design"], "يوم · من بيش أو صبيا": ["One day · from Bish or Sabya", "Une journée · depuis Bish ou Sabya"], "بنّ خولاني": ["Khawlani coffee", "Café khawlani"], "رحلة بحرية": ["Boat trip", "Sortie en bateau"], "من قمم المنطقة الشرقية، مطلّاته بعيدة على تهامة وجبالها وضبابها — محطة لمحبي المرتفعات والأجواء العليلة.": ["From the peaks of the eastern region, its viewpoints look far over Tihama, its mountains and its mist: a stop for lovers of cool air and high places.", "Depuis les sommets de l'est de la région, ses belvédères regardent au loin sur la Tihama, ses montagnes et sa brume : une étape pour les amateurs d'air frais et de hauteurs."], "اسألني عن أماكن جازان… والحجز عند فريقنا": ["Ask me about places in Jazan… booking is handled by our team", "Posez-moi vos questions sur Jazan… la réservation se fait avec notre équipe"], "جوهرة خفية · بيش": ["Hidden gem · Bish", "Joyau caché · Bish"], "تصوير": ["Photography", "Photographie"], "ساق الغراب | سلسلة فيفاء — YouTube": ["Saq Al-Ghurab | the Fayfa range, YouTube", "Saq Al-Ghurab | la chaîne de Fayfa, YouTube"], "أودية وطبيعة": ["Valleys and nature", "Wadis et nature"], "صفحة وادي قرى ←": ["Wadi Qura page ←", "Page de Wadi Qura ←"], "قرية القصار التراثية": ["Al-Qassar heritage village", "Village patrimonial d'Al-Qassar"], "قلعة الخطم": ["Al-Khutm Fortress", "Forteresse d'Al-Khutm"], "متحف قادم": ["Museum coming soon", "Musée à venir"], "ماء جارٍ": ["Running water", "Eau courante"], "أسواق شعبية": ["Popular markets", "Marchés populaires"], "من 1430هـ": ["Since 1430 AH", "Depuis 1430 de l'Hégire"], "ممشى بحري": ["Seaside walkway", "Promenade en bord de mer"], "واتساب": ["WhatsApp", "WhatsApp"], "خطط رحلتك معنا": ["Plan your trip with us", "Planifiez votre voyage avec nous"], "ضمن رحلة فرسان": ["Part of the Farasan trip", "Dans le voyage à Farasan"], "امتداد أخضر من مزارع الذرة والسمسم والخضار يجعل صبيا سلة غذاء المنطقة — وأسواقها الشعبية حكاية.": ["A green stretch of corn, sesame and vegetable farms that makes Sabya the region's food basket, and its popular markets are a story too.", "Une étendue verte de fermes de maïs, de sésame et de légumes qui fait de Sabya le grenier de la région, et ses marchés populaires sont une histoire en soi."], "حكاية رحّال عن فيفاء — بصوت رحّال (النموذج الأول)": ["Rahhal's story of Fayfa, in Rahhal's voice (first model)", "L'histoire de Fayfa par Rahhal, avec la voix de Rahhal (premier modèle)"], "نصف يوم · من ميناء فرسان": ["Half a day · from Farasan port", "Une demi-journée · depuis le port de Farasan"], "مانجروف بحري على بعد 16 كم من ميناء فرسان: تدخله القوارب من مدخل صخري (~50م) إلى ممرات خضراء فوق الماء، وطيور مهاجرة ودلافين أحيانًا.": ["A sea mangrove 16 km from Farasan port: boats enter through a rocky gap (~50 m) into green channels above the water, with migratory birds and sometimes dolphins.", "Une mangrove marine à 16 km du port de Farasan : les bateaux y entrent par un passage rocheux (~50 m) vers des canaux verts au-dessus de l'eau, avec des oiseaux migrateurs et parfois des dauphins."], "الهيئة العامة للإحصاء (تعداد السكان 2022) · سعوديبيديا · وكالة الأنباء السعودية (SPA) · أمانة منطقة جازان · ويكيبيديا · صحيفة الوطن · المواقع الرسمية للمحافظات": ["General Authority for Statistics (2022 census) · Saudipedia · Saudi Press Agency (SPA) · Jazan Region Municipality · Wikipedia · Al-Watan newspaper · official governorate websites", "L'Autorité générale de la statistique (recensement 2022) · Saudipedia · Saudi Press Agency (SPA) · Municipalité de la région de Jazan · Wikipédia · journal Al-Watan · sites officiels des gouvernorats"], "وادي لجب": ["Wadi Lajab", "Wadi Lajab"], "صفحة الدائر ←": ["Al-Dayer page ←", "Page d'Al-Dayer ←"], "تيك توك رحّال": ["Rahhal TikTok", "TikTok Rahhal"], "قرية القصار": ["Al-Qassar village", "Village d'Al-Qassar"], "محافظة الريث": ["Al-Reeth Governorate", "Gouvernorat d'Al-Reeth"], "جبال فيفاء | قرى تعانق السحاب — YouTube — يُشاهد على يوتيوب": ["Jabal Fayfa | Villages Hugging the Clouds — YouTube — watch on YouTube", "Jabal Fayfa | Villages Hugging the Clouds — YouTube — à voir sur YouTube"], "اسأل عن محافظة أو مكان…": ["Ask about a governorate or a place…", "Posez une question sur un gouvernorat ou un lieu…"], "قرى فيفاء الجبلية فوق المدرجات — صورة موثقة من ويكيميديا كومنز": ["The mountain villages of Fayfa above the terraces, a documented photo from Wikimedia Commons", "Les villages de montagne de Fayfa au-dessus des terrasses, photo documentée de Wikimedia Commons"], "بندر يحي جابر المالكي ·": ["Bandar Yahya Jabir Al-Malki ·", "Bandar Yahya Jabir Al-Malki ·"], "قرى جبلية": ["Mountain villages", "Villages de montagne"], "قلعة على جرف صخري يحيط بها من ثلاث جهات، بأبراج وطوابق متعددة وما زالت بحالة جيدة — جنوب شرق الدائر.": ["A fortress on a rocky cliff surrounded on three sides, with towers and several floors, still in good condition, south-east of Al-Dayer.", "Une forteresse sur une falaise rocheuse entourée sur trois côtés, avec des tours et plusieurs étages, encore en bon état, au sud-est d'Al-Dayer."], "غابات القندل": ["Al-Qindal forests", "Forêts d'Al-Qindal"], "خلك مع رحّال": ["Stay with Rahhal", "Restez avec Rahhal"], "حجز الإقامة ←": ["Book a stay ←", "Réserver un hébergement ←"], "تراث حي": ["Living heritage", "Patrimoine vivant"], "البريد الإلكتروني": ["Email", "E-mail"], "يوم · من صبيا أو بيش": ["One day · from Sabya or Bish", "Une journée · depuis Sabya ou Bish"], "بحر وجزر": ["Sea and islands", "Mer et îles"], "جازان…": ["Jazan…", "Jazan…"], "رحّال يحكي… والكاميرا تشهد": ["Rahhal tells… and the camera bears witness", "Rahhal raconte… et la caméra témoigne"], "رحّال ياخذك بعيون أهل المنطقة إلى أماكن لا يعرفها أحد: جبال تعانق السحاب، أودية فيها ماء جارٍ طوال السنة، وجزر مرجانية وبيوت حجارة تحكي زمن اللؤلؤ.": ["Rahhal takes you through the eyes of the region's own people to places nobody knows: mountains hugging the clouds, valleys with running water all year, coral islands and stone houses that tell the age of pearls.", "Rahhal vous emmène, avec les yeux des gens de la région, vers des lieux que personne ne connaît : des montagnes qui épousent les nuages, des vallées où l'eau coule toute l'année, des îles de corail et des maisons de pierre qui racontent l'époque des perles."], "ميناء جازان": ["Jazan Port", "Port de Jazan"], "قرية سعورس": ["Saurus village", "Village de Saurus"], "فيديو رحّال الأول: جولة في جبال فيفاء، مدرجاتها الزراعية وقراها المعلقة وبنّها الخولاني، مع خريطة توضيحية وتعليق صوتي من إنتاج رحّال.": ["Rahhal's first video: a tour of the Fayfa mountains, their farm terraces, hanging villages and Khawlani coffee, with an illustrative map and narration produced by Rahhal.", "La première vidéo de Rahhal : un tour des montagnes de Fayfa, de leurs terrasses agricoles, villages suspendus et café khawlani, avec une carte illustrative et une narration produite par Rahhal."], "مغامرة وسباحة": ["Adventure and swimming", "Aventure et baignade"], "صفحة المانجروف ←": ["Mangrove page ←", "Page de la mangrove ←"], "من جبال السروات إلى سهول تهامة إلى جزر البحر الأحمر. افتح أي محافظة لتشوف لمحة عنها، أماكنها السياحية والسكنية، تضاريسها ومساحتها، وأفضل أوقات الزيارة. نبدأ بفيفاء كنموذج كامل، والباقي يتبع.": ["From the Sarawat mountains to the Tihama plains to the Red Sea islands. Open any governorate to see an overview, its places to visit and stay, its terrain and area, and the best times to go. We start with Fayfa as a complete model, and the rest follow.", "Des monts Sarawat aux plaines de la Tihama et aux îles de la mer Rouge. Ouvrez un gouvernorat pour découvrir un aperçu, ses lieux à visiter et où séjourner, son relief, sa superficie et les meilleures périodes pour y aller. Nous commençons par Fayfa comme modèle complet, le reste suit."], "يوم · شمال جازان": ["One day · north of Jazan", "Une journée · au nord de Jazan"], "حصن تاريخي على رابية يطل على أرض الجزيرة — شاهد على قرون من تاريخ البحر الأحمر وطرق اللؤلؤ.": ["A historic fort on a hill overlooking the island: a witness to centuries of Red Sea history and pearl routes.", "Un fort historique sur une colline dominant l'île : témoin de siècles d'histoire de la mer Rouge et des routes des perles."], "القلعة العثمانية": ["The Ottoman Fortress", "La forteresse ottomane"], "المنصة من تصميم Creative Design": ["Platform designed by Creative Design", "Plateforme conçue par Creative Design"], "I Drove Into Saudi's Secret Mountains — YouTube — يُشاهد على يوتيوب": ["I Drove Into Saudi's Secret Mountains — YouTube — watch on YouTube", "I Drove Into Saudi's Secret Mountains — YouTube — à voir sur YouTube"], "مدينة جازان": ["Jazan city", "Ville de Jazan"], "صفحة فيفاء ←": ["Fayfa page ←", "Page de Fayfa ←"], "تراث معماري": ["Architectural heritage", "Patrimoine architectural"], "جبال فيفاء · جيران القمر": ["Fayfa mountains · Neighbors of the Moon", "Montagnes de Fayfa · Les voisins de la Lune"], "صفحة القندل ←": ["Al-Qindal page ←", "Page d'Al-Qindal ←"], "طيور مهاجرة": ["Migratory birds", "Oiseaux migrateurs"], "قلعة عثمانية": ["Ottoman fortress", "Forteresse ottomane"], "عصر · داخل مدينة جازان": ["Afternoon · inside Jazan city", "Après-midi · dans la ville de Jazan"], "الخرائط والتضاريس": ["Maps and terrain", "Cartes et relief"], "قمة ومطلّات": ["Peak and viewpoints", "Sommet et belvédères"], "الصورة الرئيسية في الواجهة (ولد من فيفاء يتأمل بحر الغيوم) لوحة مولّدة بالذكاء الاصطناعي من إنتاج رحّال. ما عداها، كل الصور على المنصة فوتوغرافية حقيقية مرخّصة.": ["The main hero image (a boy from Fayfa contemplating the sea of clouds) is an AI-generated artwork produced by Rahhal. Every other image on the platform is a real, licensed photograph.", "L'image principale de l'accueil (un garçon de Fayfa contemplant la mer de nuages) est une œuvre générée par IA, produite par Rahhal. Toutes les autres images de la plateforme sont de vraies photographies sous licence."], "رحلة يوم": ["Day trip", "Excursion d'une journée"], "صفحة الريث ←": ["Al-Reeth page ←", "Page d'Al-Reeth ←"], "ملاذ صيفي": ["Summer refuge", "Refuge d'été"], "خلي عنك الاختيار": ["Leave the choosing to us", "Laissez-nous choisir"], "وكالة الأنباء السعودية ·": ["Saudi Press Agency ·", "Agence de presse saoudienne ·"], "فريق رحّال يسهّل لك كل شي: الحجز، تجهيز المكان، وخط سير الرحلة من أول يوم لآخر يوم. راسلنا واتساب وخلك من أهل جازان.": ["The Rahhal team makes everything easy: booking, preparing the place, and the itinerary from the first day to the last. Message us on WhatsApp and stay like a local of Jazan.", "L'équipe Rahhal vous simplifie tout : réservation, préparation du lieu et itinéraire du premier au dernier jour. Écrivez-nous sur WhatsApp et vivez comme un habitant de Jazan."], "صدع صخري بين جدران شاهقة، وماؤه جارٍ معظم السنة — ممر أخضر لا يشبه أي وادٍ في الجزيرة.": ["A rocky rift between towering walls, with water flowing most of the year: a green corridor unlike any valley in the Peninsula.", "Une faille rocheuse entre des parois vertigineuses, avec de l'eau qui coule la plupart de l'année : un couloir vert qui ne ressemble à aucune autre vallée de la péninsule."], "التوثيق": ["Documentation", "Documentation"], "شاهد فيديوهاتنا على يوتيوب": ["Watch our videos on YouTube", "Regardez nos vidéos sur YouTube"], "وجهات موثقة من مصادرها الرسمية لم تصلها الأضواء بعد — نكشفها في رحّال بمحتوى موثق، وصور حقيقية مرخصة، كل صورة بمصدرها وصاحبها.": ["Destinations verified from official sources that the spotlight has not reached yet: we reveal them in Rahhal with documented content and real licensed photos, each photo with its source and owner.", "Des destinations vérifiées auprès de sources officielles que les projecteurs n'ont pas encore atteintes : nous les révélons dans Rahhal avec un contenu documenté et de vraies photos sous licence, chacune avec sa source et son auteur."], "بيت الرفاعي": ["Al-Rifai House", "Maison Al-Rifai"], "عطلة نهاية الأسبوع": ["A weekend", "Un week-end"], "جوهرة خفية · فرسان": ["Hidden gem · Farasan", "Joyau caché · Farasan"], "قرية تراثية بيوتها الحجرية متلاصقة فوق الجبل كأنها حصن واحد يطل على الوادي.": ["A heritage village whose stone houses cling together on the mountain like a single fort overlooking the valley.", "Un village patrimonial dont les maisons de pierre s'agrippent à la montagne comme un seul fort dominant la vallée."], "ضمن رحلة فيفاء": ["Part of the Fayfa trip", "Dans le voyage à Fayfa"], "٠٣ · جواهر خفية": ["03 · Hidden gems", "03 · Joyaux cachés"], "من هنا تُبحِر العبّارة إلى جزر فرسان، وتنطلق رحلات البحر والصيد — أول محطة في أي رحلة جزر.": ["From here the ferry sails to the Farasan islands and sea and fishing trips depart: the first stop of any island trip.", "C'est d'ici que le traversier part vers les îles Farasan et que partent les sorties en mer et de pêche : la première étape de tout voyage vers les îles."], "مدرجات زراعية": ["Farming terraces", "Terrasses agricoles"], "جوهرة خفية · فيفاء": ["Hidden gem · Fayfa", "Joyau caché · Fayfa"], "مصادر المعلومات": ["Information sources", "Sources de l'information"], "محافظة صبيا": ["Sabya Governorate", "Gouvernorat de Sabya"], "تيليجرام": ["Telegram", "Telegram"], "تاريخ اللؤلؤ": ["Pearl history", "Histoire des perles"], "سهول تهامة الزراعية": ["The farming plains of Tihama", "Les plaines agricoles de la Tihama"], "وجهات مختارة": ["Featured destinations", "Destinations choisies"], "جبل خاشر": ["Jabal Khashir", "Jabal Khashir"], "جوهرة خفية · جازان": ["Hidden gem · Jazan", "Joyau caché · Jazan"], "غابات القندل في فرسان من الجو": ["The Qandal forests of Farasan from the air", "Les forêts de qandal de Farasan vues du ciel"], "جبال وأجواء باردة": ["Mountains and cool air", "Montagnes et air frais"], "أربع عشرة وجهة تروي حكاية جازان": ["Fourteen destinations telling the story of Jazan", "Quatorze destinations qui racontent l'histoire de Jazan"], "كل الصور الفوتوغرافية على المنصة من Wikimedia Commons برخص مفتوحة، وإليك كل صورة مع مالكها ورخصتها:": ["Every photograph on the platform comes from Wikimedia Commons under an open license. Here is each photo with its owner and license:", "Chaque photographie de la plateforme provient de Wikimedia Commons sous licence ouverte. Voici chaque photo avec son propriétaire et sa licence :"], "ست عشرة محافظة… وكل واحدة حكاية": ["Sixteen governorates… and each one is a story", "Seize gouvernorats… et chacun est une histoire"], "قرية حجرية": ["Stone village", "Village de pierre"], "ساق الغراب | سلسلة فيفاء — YouTube — يُشاهد على يوتيوب": ["Saq Al-Ghurab | Fayfa series — YouTube — watch on YouTube", "Saq Al-Ghurab | Fayfa series — YouTube — à voir sur YouTube"], "محافظة": ["governorates", "gouvernorats"], "كم² مساحة المنطقة": ["km² region area", "km² de superficie"], "محافظة فيفاء": ["Fayfa Governorate", "Gouvernorat de Fayfa"], "2–3 أيام · نُزل وفنادق فيفاء": ["2–3 days · Fayfa lodges and hotels", "2 à 3 jours · auberges et hôtels de Fayfa"], "قلعة الدوسرية": ["Al-Dosariyah Fortress", "La forteresse Al-Dosariyah"], "وادي قرى · الحقو": ["Wadi Qura · Al-Haqu", "Wadi Qura · Al-Haqu"], "بيوت متراكبة بأنماط المفتول والدارة والعلي، ولباس حي: المصنف والحزام والجنبية والكادي والبعيثران. (الصورة لقرى فيفاء عمومًا — ويكيميديا كومنز CC0)": ["Stacked houses in the Maftoul, Darah and Ali styles, with living dress: the musannaf, belt, janbiya, kadi and baitharan. (The photo shows Fayfa villages in general, Wikimedia Commons CC0)", "Des maisons superposées dans les styles maftoul, darah et ali, et un vêtement vivant : le musannaf, la ceinture, la janbiya, le kadi et le baitharan. (La photo montre les villages de Fayfa en général, Wikimedia Commons CC0)"], "إغلاق": ["Close", "Fermer"], "إطلالة": ["Viewpoint", "Belvédère"], "رسالتك لمساعد رحّال": ["Your message to the Rahhal assistant", "Votre message à l'assistant Rahhal"], "غابات المنغروف": ["Mangrove forests", "Forêts de mangroves"], "جنة": ["a paradise", "un paradis"], "كم عندك وقت؟": ["How much time do you have?", "Combien de temps avez-vous ?"], "محافظة تعلو أكثر من 1,800 متر، وقمتها «العبسية» تلامس 2,000 متر؛ مدرجات خضراء طوال العام يُزرع فيها بنّ خولان.": ["A governorate rising above 1,800 meters, its peak \"Al-Absiyah\" touching 2,000 meters; terraces green all year where Khawlani coffee is grown.", "Un gouvernorat qui dépasse 1 800 mètres, dont le sommet « Al-Absiyah » touche 2 000 mètres ; des terrasses vertes toute l'année où l'on cultive le café khawlani."], "قلعة عثمانية فوق أعلى قمة في وسط جازان (~150 م فوق البحر)، مربعة الشكل بمساحة نحو 900 م² وأربعة أبراج، وتُطوَّر متحفًا.": ["An Ottoman fortress on the highest hill in central Jazan (~150 m above sea level), square in shape, about 900 m² with four towers, being developed into a museum.", "Une forteresse ottomane sur la plus haute colline du centre de Jazan (~150 m au-dessus de la mer), de forme carrée, d'environ 900 m² avec quatre tours, en cours d'aménagement en musée."], "يوم واحد": ["One day", "Une journée"], "وش تبي؟": ["What are you after?", "Que cherchez-vous ?"], "قرية القمرة": ["Al-Qumra village", "Village d'Al-Qumra"], "استكشف الرحلة بنفسك": ["Explore the journey yourself", "Explorez le voyage par vous-même"], "إطلالة بحرية": ["Sea view", "Vue sur la mer"], "قناة رحّال على يوتيوب": ["Rahhal's YouTube channel", "La chaîne YouTube de Rahhal"], "فيديوهات شرح لكل منطقة بصوت رحّال نفسه، ولقطات موثّقة من قنوات رسمية ومصورين تُشاهد على يوتيوب — بإسناد كامل، بدون إعادة رفع.": ["Explainer videos for each area in Rahhal's own voice, plus documented clips from official channels and photographers, watched on YouTube with full credit and no re-uploading.", "Des vidéos explicatives pour chaque région avec la voix de Rahhal, et des extraits documentés de chaînes officielles et de photographes, à voir sur YouTube avec crédit complet et sans nouvelle mise en ligne."], "قلعة تاريخية": ["Historic fortress", "Forteresse historique"], "نخيل الدوم المروحي في الحقو — تصوير ريتشارد مورتل، CC BY 2.0": ["Fan palms (doum) in Al-Haqu, photo by Richard Mortel, CC BY 2.0", "Palmiers doum à Al-Haqu, photo de Richard Mortel, CC BY 2.0"], "بناه تاجر اللؤلؤ أحمد منور الرفاعي عام 1341هـ (1923م) بطراز متأثر بالعمارة الهندية، ونقوشه الجبسية على حالها منذ قرن.": ["Built by pearl merchant Ahmad Manawar Al-Rifai in 1341 AH (1923) in a style influenced by Indian architecture; its plaster carvings are unchanged after a century.", "Construite par le marchand de perles Ahmad Manawar Al-Rifai en 1341 de l'Hégire (1923) dans un style influencé par l'architecture indienne ; ses sculptures de plâtre sont intactes depuis un siècle."], "ابدأ الرحلة": ["Start the journey", "Commencer le voyage"], "ما يعرفها الكثير": ["many don't know", "que beaucoup ne connaissent pas"], "ممنصة تراث وسفر · منطقة جازان": ["Heritage and travel platform · Jazan region", "Plateforme de patrimoine et de voyage · Région de Jazan"], "خلّ رحلتك علينا": ["Leave your trip to us", "Laissez-nous votre voyage"], "القرى الجبلية في فيفاء": ["The mountain villages of Fayfa", "Les villages de montagne de Fayfa"], "ريان شوك ·": ["Rayan Shook ·", "Rayan Shook ·"], "غروب": ["Sunset", "Coucher du soleil"], "يونسكو 2021": ["UNESCO 2021", "UNESCO 2021"], "صفحة صبيا ←": ["Sabya page ←", "Page de Sabya ←"], "جواهر خفية": ["Hidden gems", "Joyaux cachés"], "وجهة غير معروفة": ["lesser-known destinations", "destinations méconnues"], "جرف صخري": ["Rocky cliff", "Falaise rocheuse"], "ضمن رحلة الدائر": ["Part of the Al-Dayer trip", "Dans le voyage à Al-Dayer"], "أشجار القرم تنمو في ماء البحر على سواحل فرسان ضمن محمية طبيعية من 1989 ضمّتها اليونسكو لقائمة المحيط الحيوي 2021.": ["Mangrove trees grow in seawater along Farasan's shores within a nature reserve since 1989, added by UNESCO to the Biosphere Reserve list in 2021.", "Les palétuviers poussent dans l'eau de mer le long des côtes de Farasan, dans une réserve naturelle depuis 1989, inscrite par l'UNESCO sur la liste des réserves de biosphère en 2021."], "ممرات مشي ومرافق ترفيهية بين أشجار المانجروف على ساحل المدينة مباشرة — «إضافة نوعية للمشهد السياحي» (واس).": ["Walkways and leisure facilities among the mangrove trees right on the city's coast, \"a qualitative addition to the tourism scene\" (SPA).", "Sentiers de promenade et équipements de loisirs parmi les mangroves, directement sur le littoral de la ville, « un apport qualitatif à la scène touristique » (SPA)."], "رحّال — جازان كما لم ترَها": ["Rahhal — Jazan as you have never seen it", "Rahhal — Jazan comme vous ne l'avez jamais vue"], "ميناء جازان · بوابة فرسان": ["Jazan Port · gateway to Farasan", "Port de Jazan · porte de Farasan"], "وصف نصي للفيديو": ["Text description of the video", "Description textuelle de la vidéo"], "خرائط OpenStreetMap © مساهمو OpenStreetMap تحت رخصة ODbL · بيانات التضاريس SRTM وGMTED وETOPO1 عبر AWS Terrain Tiles (بيانات مفتوحة) · خرائط مواقع المحافظات: FShbib عبر Wikimedia Commons برخصة CC BY-SA 4.0": ["OpenStreetMap maps © OpenStreetMap contributors under the ODbL license · terrain data SRTM, GMTED and ETOPO1 via AWS Terrain Tiles (open data) · governorate location maps: FShbib via Wikimedia Commons, CC BY-SA 4.0", "Cartes OpenStreetMap © contributeurs OpenStreetMap sous licence ODbL · données de relief SRTM, GMTED et ETOPO1 via AWS Terrain Tiles (données ouvertes) · cartes de localisation des gouvernorats : FShbib via Wikimedia Commons, CC BY-SA 4.0"], "ثلاثة أيام أو أكثر": ["Three days or more", "Trois jours ou plus"], "يوم كامل · شاليهات الريث وصبيا": ["Full day · Al-Reeth and Sabya chalets", "Journée complète · chalets d'Al-Reeth et de Sabya"], "المحافظات": ["Governorates", "Gouvernorats"]};
+var LS='rh-lang',cur=null,store={};
+function get(){try{return localStorage.getItem(LS)}catch(e){return window.__rhl||null}}
+function put(v){window.__rhl=v;try{localStorage.setItem(LS,v)}catch(e){}}
+function pick(){var s=get();if(s&&/^(ar|en|fr)$/.test(s))return s;var n=((navigator.languages&&navigator.languages[0])||navigator.language||'ar').slice(0,2).toLowerCase();return /^(en|fr)$/.test(n)?n:'ar'}
+function nrm(t){return t.replace(/\s+/g,' ').trim()}
+var nodes=[];
+(function walk(n){for(var c=n.firstChild;c;c=c.nextSibling){if(c.nodeType==3){if(/[\u0600-\u06ff]/.test(c.nodeValue))nodes.push(c)}else if(c.nodeType==1&&!/^(SCRIPT|STYLE)$/.test(c.tagName)&&!(c.matches&&c.matches('.brand,.fbrand')))walk(c)}})(document.body);
+nodes.forEach(function(n){n.__ar=n.nodeValue});
+var attrs=[];[].forEach.call(document.querySelectorAll('[alt],[title],[placeholder],[aria-label]'),function(e){['alt','title','placeholder','aria-label'].forEach(function(a){var v=e.getAttribute(a);if(v&&/[\u0600-\u06ff]/.test(v)){e.__a=e.__a||{};e.__a[a]=v;attrs.push(e)}})});
+function tr(s,l){if(l=='ar')return null;var e=D[nrm(s)];return e?e[l=='en'?0:1]:null}
+function apply(l){cur=l;var h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';document.body.dir=h.dir;
+nodes.forEach(function(n){var o=n.__ar;if(l=='ar'){if(n.nodeValue!==o)n.nodeValue=o;return}var t=tr(o,l);if(t){var m=o.match(/^(\s*)[\s\S]*?(\s*)$/);n.nodeValue=m[1]+t+m[2]}else if(n.nodeValue!==o)n.nodeValue=o});
+attrs.forEach(function(e){for(var a in e.__a){var t=tr(e.__a[a],l);e.setAttribute(a,t||e.__a[a])}});
+[].forEach.call(document.querySelectorAll('.rh-lang button'),function(b){b.classList.toggle('on',b.dataset.l==l)});
+var T0=document.__t0||(document.__t0=document.title);var t=l=='ar'?T0:(tr(T0,l)||T0);document.title=t}
+var box=document.createElement('div');box.className='rh-lang';box.setAttribute('role','group');box.setAttribute('aria-label','Language');
+[['ar','AR'],['en','EN'],['fr','FR']].forEach(function(p){var b=document.createElement('button');b.type='button';b.dataset.l=p[0];b.textContent=p[1];b.title={ar:'العربية',en:'English',fr:'Français'}[p[0]];b.addEventListener('click',function(){put(p[0]);apply(p[0])});box.appendChild(b)});
+var nav=document.querySelector('nav');if(nav){var a=nav.querySelector('.btn');nav.insertBefore(box,nav.firstChild?nav.children[1]||null:null)}else{box.className+=' fl';document.body.appendChild(box)}
+var l0=pick();if(l0!='ar')apply(l0);else{[].forEach.call(box.querySelectorAll('button'),function(b){b.classList.toggle('on',b.dataset.l=='ar')});document.documentElement.lang='ar'}
+window.__rhApply=function(){apply(cur)};
+})();
+</script>
+<style id="rhfx">
+header{position:relative}
+.rh-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:4px;color:#fff;font-size:15px;letter-spacing:.5px;text-shadow:0 2px 10px rgba(0,0,0,.55);pointer-events:none;transition:opacity .5s}
+.rh-cue i{display:block;width:22px;height:22px;border-right:3px solid #f6c026;border-bottom:3px solid #f6c026;transform:rotate(45deg);animation:rhcue 1.5s ease-in-out infinite;margin-top:-4px}
+.rh-cue i+i{animation-delay:.2s;opacity:.6;margin-top:-14px}
+@keyframes rhcue{0%{transform:translateY(-6px) rotate(45deg);opacity:0}50%{opacity:1}100%{transform:translateY(8px) rotate(45deg);opacity:0}}
+.rh-cue.gone{opacity:0}
+nav.rh-solid{background:rgba(250,248,240,.82)!important;backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 24px -10px rgba(0,0,0,.25);transition:background .4s,box-shadow .4s}
+
+.fx{opacity:0;transform:translateY(34px) scale(.97);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .35s;will-change:opacity,transform}
+.fx.in{opacity:1;transform:none}
+.fx.in.card:hover,.fx.in.bk:hover,.fx.in.stay:hover{transform:translateY(-6px);box-shadow:0 18px 40px -12px rgba(0,0,0,.28)}
+.card .ph img,.card img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.fx:not(.in) .ph img{transform:scale(1.12)}
+.fx.in .ph img{transform:scale(1)}
+.sec-head h2{position:relative;display:inline-block}
+.sec-head h2::after{content:"";position:absolute;right:0;bottom:-8px;height:4px;width:0;border-radius:4px;background:linear-gradient(90deg,#f6c026,#b5342a);transition:width .9s .35s cubic-bezier(.2,.7,.2,1)}
+.sec-head.in h2::after{width:64%}
+.sec-head .no{display:inline-block;animation:none}
+.sec-head.in .no{animation:rhglow 2.2s .4s ease-out 1}
+@keyframes rhglow{0%{text-shadow:0 0 0 rgba(246,192,38,0)}40%{text-shadow:0 0 18px rgba(246,192,38,.9)}100%{text-shadow:0 0 0 rgba(246,192,38,0)}}
+.chip.fx.in:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}.rh-cue i{animation:none}}
+</style>
+<script id="rhfxjs">
+(function(){
+var h=document.querySelector('header');
+if(h&&!document.querySelector('.rh-cue')){var c=document.createElement('div');c.className='rh-cue';c.innerHTML='<span>اسحب لأسفل</span><i></i><i></i>';h.appendChild(c);
+var cueT={ar:'اسحب لأسفل',en:'Swipe down',fr:'Balayez vers le bas'};
+function cueL(){var l=(document.documentElement.lang||'ar').slice(0,2);var s=c.querySelector('span');if(s&&cueT[l])s.textContent=cueT[l]}
+new MutationObserver(cueL).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});cueL();
+addEventListener('scroll',function(){c.classList.toggle('gone',scrollY>60)},{passive:true});}
+var nv=document.querySelector('nav');if(nv){var tg=function(){nv.classList.toggle('rh-solid',scrollY>80)};addEventListener('scroll',tg,{passive:true});tg();}
+var sel='.sec-head,.card,.chip,.vid,.bk,.stay,.cta-row,.contact,.lahaf-strip,.band,.sub,.govtag,section>h2,section>p,.rich>div';
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest('header')&&!e.closest('footer')&&!e.closest('.rh-panel')&&!e.closest('.chips')||e.matches('.chip')&&!e.closest('header')});
+if(!('IntersectionObserver' in window)){return}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+var cnt=new Map();
+els.forEach(function(e){var p=e.parentNode;var n=cnt.get(p)||0;cnt.set(p,n+1);e.classList.add('fx');e.style.transitionDelay=(Math.min(n,7)*90)+'ms';io.observe(e)});
+setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)e.classList.add('in')})},300);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM&#43;Plex&#43;Sans&#43;Arabic:wght@300;400;500;600;700&amp;display=swap">
+<style id="rhpolish">
+html[lang=ar] body,html[lang=ar] body *:not(.bw):not(svg):not(svg *){font-family:'IBM Plex Sans Arabic','Readex Pro',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif!important;letter-spacing:0!important;word-spacing:0!important;font-synthesis:none}
+html[lang=ar] body{line-height:1.9;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .display{font-weight:700;line-height:1.45}
+html[lang=ar] h1{font-weight:700}
+html[lang=ar] p,html[lang=ar] li{line-height:2;font-weight:400}
+html[lang=ar] .chip,html[lang=ar] .gov .t,html[lang=ar] .gov .pop,html[lang=ar] .card .stay,html[lang=ar] .fact .k,html[lang=ar] .band span{font-size:14px;font-weight:500}
+html[lang=ar] footer,html[lang=ar] .src{font-size:14.5px;line-height:2.1}
+html[lang=ar] .btn,html[lang=ar] .cta-row a{font-weight:600}
+/* hero: calm still image, soft zoom, boy visible */
+header{overflow:hidden;background:#14301f}
+header .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:24% 38%;z-index:-2;transform-origin:28% 45%;animation:rhkb 48s ease-in-out infinite alternate;will-change:transform;backface-visibility:hidden}
+@keyframes rhkb{from{transform:scale(1)}to{transform:scale(1.045)}}
+header::after{background:linear-gradient(270deg,rgba(9,30,19,.82) 0%,rgba(9,30,19,.55) 38%,rgba(9,30,19,.08) 66%,rgba(9,30,19,0) 100%),linear-gradient(180deg,rgba(9,30,19,.35),rgba(9,30,19,0) 25%,rgba(9,30,19,0) 70%,rgba(9,30,19,.55))!important}
+html[dir=ltr] header::after{background:linear-gradient(90deg,rgba(9,30,19,.82) 0%,rgba(9,30,19,.55) 38%,rgba(9,30,19,.08) 66%,rgba(9,30,19,0) 100%),linear-gradient(180deg,rgba(9,30,19,.35),rgba(9,30,19,0) 25%,rgba(9,30,19,0) 70%,rgba(9,30,19,.55))!important}
+@media (min-width:821px){
+ header.rh-hero{align-items:flex-start;text-align:start;padding-inline:7vw}
+ html[dir=ltr] header.rh-hero{align-items:flex-end}
+ header.rh-hero>*:not(.hero-img):not(.rh-cue):not(.hero-arc){max-width:min(640px,50vw)}
+ header.rh-hero .cta-row{justify-content:flex-start}
+ header.rh-hero .band{max-width:min(900px,64vw)}
+ header.rh-hero .hero-arc{margin-inline:0 auto}
+}
+@media (max-width:820px){
+ header.rh-hero{justify-content:flex-end;padding:88px 5vw 64px;min-height:100svh}
+ header.rh-hero .hero-img{height:62svh;bottom:auto;object-position:21% 40%}
+ header.rh-hero::after{background:linear-gradient(180deg,rgba(9,30,19,.44) 0%,rgba(9,30,19,.08) 24%,rgba(9,30,19,.32) 44%,rgba(9,30,19,.72) 56%,#14301f 62svh,#14301f 100%)!important}
+ header.rh-hero .kick{margin-bottom:12px}
+ header.rh-hero h1{font-size:clamp(34px,10vw,52px);line-height:1.4}
+ header.rh-hero p.sub{font-size:15.5px;line-height:1.95;margin:10px auto 18px}
+ header.rh-hero .hero-arc{display:none}
+ header.rh-hero .band{margin-top:22px;flex-wrap:wrap}
+ header.rh-hero .band .c{padding:12px 18px;flex:1 1 40%}
+}
+
+/* h1 sizing and arc */
+@media (min-width:821px){header.rh-hero h1{font-size:clamp(38px,4.6vw,76px)!important;line-height:1.3}header.rh-hero .hero-arc{margin:0 0 16px!important}header.rh-hero p.sub{font-size:clamp(16px,1.25vw,20px)}}
+@media (max-width:820px){nav .btn{display:none!important}}
+/* floating chip: light, centered, calm */
+.rh-badge{inset-inline-end:auto!important;left:50%!important;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom))!important}
+.rh-badge button{animation:none!important;background:rgba(255,255,255,.86)!important;color:#14532d!important;border:1px solid rgba(20,99,63,.16)!important;box-shadow:0 8px 28px -10px rgba(10,40,25,.35)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:8px 18px!important;gap:9px!important}
+.rh-badge button:hover{transform:none!important;box-shadow:0 10px 30px -10px rgba(10,40,25,.45)!important}
+.rh-badge svg{width:34px!important;height:20px!important}
+.rh-badge .tx b{font-size:15px!important;font-weight:600}
+.rh-badge .tx i{display:none}
+.rh-badge .pulse{display:none!important}
+.rh-panel{inset-inline-end:auto!important;right:auto!important;left:max(14px,calc(50% - 176px))!important;bottom:calc(64px + env(safe-area-inset-bottom))!important}
+/* footer */
+footer.rh-foot{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:48px 5vw 110px;border-top:1px solid rgba(20,99,63,.14);background:transparent;color:#2f5a42;font-size:15px}
+footer.rh-foot .fbrand{margin:0}
+.rh-rights{font-size:17px;font-weight:500;color:#1d4a33;display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap}
+.rh-rights .cc{font-family:Inter,Arial,sans-serif!important;font-size:30px;line-height:1;font-weight:400;color:#14633f}
+.rh-cdlogo{width:112px;height:auto;display:block;margin:2px auto 0}
+.rh-by{font-size:15px;color:#4d7c5f}
+.rh-ct{display:flex;gap:14px;justify-content:center;margin-top:6px}
+.rh-ct a{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(20,99,63,.35);color:#14633f;display:inline-flex;align-items:center;justify-content:center;transition:background .3s,color .3s,transform .3s}
+.rh-ct a:hover{background:#14633f;color:#fff}
+.rh-ct svg{width:21px;height:21px;fill:currentColor}
+.band{flex-wrap:wrap}
+@media (min-width:821px){header.rh-hero .band{flex-wrap:nowrap;max-width:min(900px,64vw)}header.rh-hero .band .c{padding:26px 20px;flex:1 1 0;min-width:0}header.rh-hero .band b{font-size:clamp(26px,2.2vw,38px)}header.rh-hero .band span{font-size:13px;line-height:1.55;display:block}}
+.rh-badge button{white-space:nowrap}.rh-badge .tx{white-space:nowrap}
+.fbrand .bw{letter-spacing:0!important}
+html,body{overflow-x:clip}
+html[lang=ar] footer.rh-foot .fbrand .bw{font-family:'NT Panorama Naskh','IBM Plex Sans Arabic',serif!important;font-weight:400;font-synthesis:none;font-size:42px;color:#0b5c3f;line-height:1.3;letter-spacing:0}
+@media (min-width:821px){header.rh-hero h1{font-size:clamp(34px,3.9vw,62px)!important}}
+@media (max-width:820px){
+ header.rh-hero h1{font-size:clamp(27px,8.2vw,37px)!important;line-height:1.4}
+ header.rh-hero p.sub{font-size:14px!important;line-height:1.85;margin:8px auto 14px}
+ header.rh-hero .cta-row{flex-wrap:nowrap;gap:10px}
+ header.rh-hero .cta-row a{padding:11px 18px;font-size:15px}
+ header.rh-hero .band{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px;width:100%;background:transparent!important;box-shadow:none;overflow:visible;border-radius:0}
+ header.rh-hero .band .c{padding:20px 12px;background:#f3f7ea;border-radius:16px;box-shadow:0 2px 8px rgba(22,38,30,.06)}
+ header.rh-hero .band .c+.c{border-inline-start:none}
+ header.rh-hero .band b{font-size:23px;min-height:42px}
+ header.rh-hero .band span{font-size:12.5px;line-height:1.55;display:block}
+ header.rh-hero{padding-bottom:70px}
+ header.rh-hero h1{text-shadow:0 3px 26px rgba(0,0,0,.62)}
+ header.rh-hero p.sub{text-shadow:0 2px 14px rgba(0,0,0,.68)}
+ header.rh-hero .kick{text-shadow:0 1px 10px rgba(0,0,0,.5)}
+}
+.rh-cue{bottom:68px!important}
+header:not(.rh-hero) h1{font-size:clamp(34px,5.6vw,84px)!important;line-height:1.35}
+header:not(.rh-hero) .rh-cue{display:none}
+.rh-cue{display:none!important}
+@media (max-width:820px){nav .links a:not(.btn){display:none}header:not(.rh-hero) p.sub{font-size:15px!important}}
+header .qf{background:rgba(255,255,255,.9)!important;color:#1b3a2a!important}header .qf b{color:#14633f!important}
+/* motion: softer, no scale pops */
+.fx{transform:translateY(16px)!important;transition:opacity 1s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.22,.61,.36,1),box-shadow .5s!important}
+.fx.in{transform:none!important}
+.fx.in.card:hover,.fx.in.bk:hover,.fx.in.stay:hover{transform:translateY(-3px)!important}
+.fx:not(.in) .ph img{transform:scale(1.03)!important}
+.card:hover .ph img{transform:scale(1.03)!important}
+.rh-badge button{animation-duration:6s!important}
+@media (prefers-reduced-motion:reduce){header .hero-img{animation:none}}
+</style>
+<script>(function(){var h=document.querySelector('header');if(h&&h.querySelector('.hero-img'))h.classList.add('rh-hero')})();</script>
+<style id="rhfix">
+html[lang=ar] body .rh-badge .tx b{font-family:'NT Panorama Naskh','IBM Plex Sans Arabic',serif!important;font-weight:400!important;font-size:21px!important;letter-spacing:0!important;line-height:1.2;color:#0b5c3f}
+header{min-height:min(100svh,820px)!important}
+header.rh-hero{min-height:min(100svh,820px)!important}
+header .hero-img{animation:none!important;will-change:auto!important;backface-visibility:visible!important;transform:none!important;image-rendering:auto}
+header .band,header .kick,header .cta-row .s{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+header .band{background:#f3f7ea!important}
+header .kick{background:rgba(20,48,31,.78)!important}
+header .fx{opacity:1!important;transform:none!important;transition:none!important}
+@media (min-width:821px){header.rh-hero>*:not(.hero-img):not(.rh-cue):not(.hero-arc){max-width:min(520px,46vw)!important;margin-inline:0!important;align-self:flex-start!important;text-align:start!important}header.rh-hero .band{max-width:min(900px,64vw)!important}header.rh-hero .band b{font-size:clamp(26px,2.2vw,38px)!important;min-height:54px}header.rh-hero .band .c{padding:26px 20px!important;gap:10px}header.rh-hero .band span{font-size:13.5px!important;line-height:1.55}header.rh-hero h1{font-size:clamp(34px,4vw,58px)!important}header.rh-hero .hero-arc{align-self:flex-start!important;margin-inline:0!important}}
+html[dir=ltr] header.rh-hero>*:not(.hero-img):not(.rh-cue):not(.hero-arc){align-self:flex-end!important}
+@media (min-width:821px){header .hero-img{object-position:22% 36%!important}}
+/* scroll focus: items near the center of the screen are lit, others rest softly */
+.rh-focus .card,.rh-focus .vid,.rh-focus .spot,.rh-focus .fact,.rh-focus .rate,.rh-focus .listcard{transition:opacity .7s ease,transform .7s ease,filter .7s ease}
+.rh-focus .rh-dim{opacity:.38;transform:scale(.985)}
+.rh-focus .rh-lit{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rh-focus .rh-dim{opacity:1;transform:none}}
+</style>
+<script>
+(function(){
+try{
+var els=[].slice.call(document.querySelectorAll('.card,.vid,.spot,.fact,.rate,.listcard'));
+if(!els.length||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('rh-focus');
+els.forEach(function(e){e.classList.add('rh-dim')});
+var io=new IntersectionObserver(function(en){en.forEach(function(x){
+ if(x.isIntersecting){x.target.classList.add('rh-lit');x.target.classList.remove('rh-dim')}
+ else{x.target.classList.remove('rh-lit');x.target.classList.add('rh-dim')}})},{rootMargin:'-22% 0px -22% 0px',threshold:0});
+els.forEach(function(e){io.observe(e)});
+}catch(e){}
+})();
+</script>
+<script>
+(function(){var T={"ar": "السلام عليكم، هلا والله بفريق رحّال 👋 أودّ أن أزور أماكن في جازان وأحتاج مساعدتكم في كل شيء.", "en": "Hello Rahhal team 👋 I'd like to visit places in Jazan and I need your help with everything.", "fr": "Bonjour l'équipe Rahhal 👋 Je voudrais visiter des lieux à Jazan et j'ai besoin de votre aide pour tout."};
+function ap(){var l=(document.documentElement.getAttribute('lang')||'ar').slice(0,2);var t=T[l]||T.ar;
+[].forEach.call(document.querySelectorAll('a[href*="wa.me/966545424403?text="]:not(.hw)'),function(a){a.setAttribute('href','https://wa.me/966545424403?text='+encodeURIComponent(t))})}
+ap();try{new MutationObserver(ap).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});new MutationObserver(function(){ap()}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+document.addEventListener('click',ap,true)})();
+</script>
+<style>
+ 
+.rc{display:flex!important;grid-template-columns:none!important;gap:16px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;padding:6px 4px 14px;scroll-padding-inline:4px}
+.rc::-webkit-scrollbar{display:none}
+.rc>*{flex:0 0 min(84vw,380px)!important;max-width:none!important;scroll-snap-align:start;margin:0!important}
+.rcw{position:relative}
+.rcn{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:6px;font-family:'Readex Pro','IBM Plex Sans Arabic',sans-serif}
+.rcn button{width:44px;height:44px;border-radius:50%;border:0;background:#123f28;color:#fff;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(18,63,40,.25)}
+.rcn button:disabled{opacity:.3;cursor:default}
+.rcn span{min-width:56px;text-align:center;color:#4d7c5f;font-size:14px}
+.rcb{position:absolute;top:42%;z-index:4;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#123f28;font-size:22px;box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer;display:none}
+.rcb.p{inset-inline-start:6px}.rcb.n{inset-inline-end:6px}
+@media(min-width:900px){.rcb{display:block}.rcb:disabled{display:none}.rc>*{flex-basis:360px!important}}
+</style>
+<script>
+(function(){
+try{
+var set=[];
+function idx(c){var kids=[].slice.call(c.children),cr=c.getBoundingClientRect(),rtl=getComputedStyle(c).direction==='rtl',best=0,bd=1e9;
+ kids.forEach(function(k,i){var r=k.getBoundingClientRect(),d=Math.abs(rtl?r.right-cr.right:r.left-cr.left);if(d<bd){bd=d;best=i}});return best}
+function go(c,dir){var k=c.children,i=Math.max(0,Math.min(k.length-1,idx(c)+dir));k[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}
+function upd(o){var c=o.c,i=idx(c),n=c.children.length;o.cnt.textContent=(i+1)+' / '+n;
+ var rtl=getComputedStyle(c).direction==='rtl';var atS=i===0,atE=c.scrollWidth-c.clientWidth-Math.abs(c.scrollLeft)<4;
+ o.pb.forEach(function(b){b.disabled=atS});o.nb.forEach(function(b){b.disabled=atE})}
+function mkb(cls,txt,lab,fn){var b=document.createElement('button');b.type='button';b.className=cls||'';b.textContent=txt;b.setAttribute('aria-label',lab);b.addEventListener('click',fn);return b}
+function init(){
+ [].forEach.call(document.querySelectorAll('.cards,.spots,.stays'),function(c){
+  if(c.classList.contains('rc')||c.children.length<2)return;
+  var w=document.createElement('div');w.className='rcw';c.parentNode.insertBefore(w,c);w.appendChild(c);c.classList.add('rc');
+  var rtl=getComputedStyle(c).direction==='rtl';
+  var nav=document.createElement('div');nav.className='rcn';
+  var cnt=document.createElement('span');
+  var P=function(){go(c,-1)},N=function(){go(c,1)};
+  var pb=mkb('',rtl?'\u203A':'\u2039','prev',P),nb=mkb('',rtl?'\u2039':'\u203A','next',N);
+  nav.appendChild(pb);nav.appendChild(cnt);nav.appendChild(nb);
+  var pb2=mkb('rcb p',rtl?'\u203A':'\u2039','prev',P),nb2=mkb('rcb n',rtl?'\u2039':'\u203A','next',N);
+  w.appendChild(pb2);w.appendChild(nb2);w.appendChild(nav);
+  var o={c:c,cnt:cnt,pb:[pb,pb2],nb:[nb,nb2]};set.push(o);
+  var t=0;c.addEventListener('scroll',function(){if(t)return;t=requestAnimationFrame(function(){t=0;upd(o)})},{passive:true});
+  upd(o);setTimeout(function(){upd(o)},400);
+ })}
+init();setTimeout(init,500);addEventListener('resize',function(){set.forEach(upd)});
+}catch(e){}
+})();
+</script>
+<style>.card .ft .stay{background:none!important;box-shadow:none!important;border-radius:0!important;padding:0!important}.hb{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0 4px}.hb small{flex:1 0 100%;font-size:13px;color:#4d7c5f;font-family:'Readex Pro','IBM Plex Sans Arabic',sans-serif}.hb a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.15)}.hb a svg{width:23px;height:23px;fill:#fff}.hb a{display:flex!important;padding:0!important;font-size:0!important}.stay .hb small{color:rgba(255,255,255,.88)!important}.hb .hw{background:#25d366}.hb .hc{background:#123f28}</style>
+<script>
+(function(){var TM={ar:function(h,p){return p?'السلام عليكم، وصلت لكم عن طريق منصة رحّال وأرغب بالحجز في '+h+'. ممكن تفيدوني بالتوفر والأسعار؟':'السلام عليكم، وصلت لكم عن طريق منصة رحّال وأرغب بزيارة '+h+' وأحتاج مساعدتكم.'},en:function(h,p){return p?'Hello, I found you through the Rahhal platform and would like to book at '+h+'. Could you share availability and prices?':'Hello, I came through the Rahhal platform and would like to visit '+h+'. I need your help.'},fr:function(h,p){return p?"Bonjour, je vous ai trouvés via la plateforme Rahhal et je souhaite réserver à "+h+". Pouvez-vous m'indiquer les disponibilités et les tarifs ?":"Bonjour, je viens via la plateforme Rahhal et je souhaite visiter "+h+". J'ai besoin de votre aide."}};
+var LB={ar:'اضغط للتواصل مباشرة',en:'Tap to contact directly',fr:'Appuyez pour contacter'};
+var WA='<svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5-1.6A9.9 9.9 0 1 0 12.04 2zm5.8 14.1c-.25.7-1.4 1.3-1.95 1.35-.5.05-1.1.07-1.8-.11a12 12 0 0 1-5.3-3.9c-1.1-1.4-1.8-2.9-1.9-3.4-.1-.5.1-1.2.5-1.6.2-.2.4-.3.6-.3h.4c.15 0 .3 0 .45.35l.7 1.7c.05.15.1.3 0 .45l-.3.45-.35.4c-.1.1-.2.25-.1.45.45.8 1.3 1.6 2.1 2.1.7.45 1.2.6 1.5.7.2.1.35.05.5-.1l.7-.85c.15-.2.3-.15.5-.1l1.6.75c.2.1.35.15.4.25.05.1.05.55-.2 1.2z"/></svg>';
+var PH='<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>';
+function L(){return (document.documentElement.getAttribute('lang')||'ar').slice(0,2)}
+function fill(b){var l=L(),f=TM[l]||TM.ar,n=b.getAttribute('data-hw'),h=b.getAttribute('data-hn'),p=b.getAttribute('data-p')==='1';
+ b.innerHTML='<a class="hw" target="_blank" rel="noopener" aria-label="WhatsApp" href="https://wa.me/'+n+'?text='+encodeURIComponent(f(h,p))+'">'+WA+'</a><a class="hc" aria-label="Call" href="tel:+'+n+'">'+PH+'</a><small>'+(LB[l]||LB.ar)+'</small>';b.setAttribute('data-l',l)}
+function ap(){
+ [].forEach.call(document.querySelectorAll('.cards>.card,.rc>.card'),function(c){if(c.querySelector('.hb'))return;var h=c.querySelector('h3'),bd=c.querySelector('.bd')||c;if(!h)return;var d=document.createElement('div');d.className='hb';d.setAttribute('data-hw','966545424403');d.setAttribute('data-hn',h.textContent.trim());bd.appendChild(d)});
+ [].forEach.call(document.querySelectorAll('.hb[data-hw]'),function(b){if(b.getAttribute('data-l')!==L())fill(b)})}
+ap();try{new MutationObserver(function(){ap()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});new MutationObserver(function(){ap()}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+})();
+</script>
+<style>
+.rvp{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0f2417 center/cover no-repeat;cursor:pointer;display:block}
+.rvp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.35));pointer-events:none}
+.rvb{position:absolute;z-index:2;top:50%;left:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(18,63,40,.88);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.rvp video{position:absolute;inset:0;width:100%;height:100%;background:#000;z-index:3}
+.rvp.ld .rvb{animation:rvs 1s ease-in-out infinite alternate}
+@keyframes rvs{from{opacity:.55}to{opacity:1}}
+</style>
+<script>
+(function(){
+function mk(box,b64){
+ var bin=atob(b64),n=bin.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=bin.charCodeAt(i);
+ var v=document.createElement('video');v.controls=true;v.setAttribute('playsinline','');v.preload='auto';
+ v.poster=box.getAttribute('data-p')||'';v.src=URL.createObjectURL(new Blob([u],{type:'video/mp4'}));
+ box.appendChild(v);box.classList.remove('ld');var p=v.play();if(p&&p.catch)p.catch(function(){});
+}
+function play(box){
+ if(box.getAttribute('data-on'))return;box.setAttribute('data-on','1');box.classList.add('ld');var sv=document.createElement('video');sv.controls=true;sv.setAttribute('playsinline','');sv.preload='auto';sv.poster=box.getAttribute('data-p')||'';sv.src='rh-video-'+box.getAttribute('data-k')+'.mp4';box.appendChild(sv);box.classList.remove('ld');var sp=sv.play();if(sp&&sp.catch)sp.catch(function(){});return;
+ try{google.script.run.withSuccessHandler(function(t){try{mk(box,t)}catch(e){box.removeAttribute('data-on');box.classList.remove('ld')}}).withFailureHandler(function(){box.removeAttribute('data-on');box.classList.remove('ld')}).getVid(box.getAttribute('data-k'))}
+ catch(e){box.removeAttribute('data-on');box.classList.remove('ld')}
+}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.rvp');if(b&&!e.target.closest('video'))play(b)});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('rvp')){e.preventDefault();play(e.target)}});
+})();
+</script>
+<style id="rh-tight">
+section{padding:clamp(40px,6vw,84px) 5vw!important}
+.sec-head{margin-bottom:clamp(20px,3.2vw,40px)!important}
+.sec-head p{margin-top:6px!important;line-height:1.9!important}
+body::before{opacity:.32!important;filter:saturate(.75) brightness(1.08)!important}
+@media(max-width:700px){
+section{padding:34px 18px!important}
+.sec-head h2{font-size:clamp(26px,7.4vw,34px)!important;line-height:1.35!important}
+.sec-head p{font-size:15px!important}
+footer{padding-top:32px!important}
+}
+.govs{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))!important;gap:16px!important}
+a.gov{position:relative;overflow:hidden;aspect-ratio:4/5;min-height:0!important;padding:0!important;border:0!important;border-radius:22px!important;background:#183d2b!important;box-shadow:0 1px 2px rgba(15,30,22,.08),0 14px 32px rgba(15,30,22,.14)!important;display:block!important;transition:transform .35s ease,box-shadow .35s ease}
+a.gov .gp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+a.gov::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,18,.0) 38%,rgba(10,28,18,.55) 70%,rgba(10,28,18,.88) 100%);pointer-events:none}
+a.gov .gi{text-align:start;position:absolute;z-index:2;inset-inline:0;bottom:0;padding:16px 16px 15px}
+a.gov .t{display:inline-block;background:rgba(255,255,255,.16);color:#fff!important;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 10px;font-size:11px!important;margin-bottom:8px}
+a.gov h3{color:#fff!important;font-size:24px!important;margin:0 0 3px!important;line-height:1.25;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+a.gov .pop{color:rgba(255,255,255,.82)!important;font-size:12px!important;line-height:1.5!important}
+a.gov .arr{position:absolute!important;z-index:3;top:12px!important;inset-inline-start:12px!important;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.88);color:#123f28!important;display:flex;align-items:center;justify-content:center;font-size:16px!important}
+.sec-head .no{display:flex!important;align-items:center;gap:10px;margin-bottom:8px!important}
+.sec-head h2{display:block!important}
+.rcn span{direction:ltr;unicode-bidi:isolate}
+section:not([style]){background:rgba(250,252,246,.6)}
+.spot,.stays .stay,.rate,.fact,.card{border-radius:20px!important;border:1px solid rgba(22,38,30,.06)!important;box-shadow:0 1px 2px rgba(22,38,30,.04),0 10px 26px rgba(22,38,30,.08)!important}
+.rc .card .ph img,.spot .ph img{transition:transform .8s ease}
+.card .bd{padding:18px 18px 16px!important}
+.card h3{font-size:21px!important;line-height:1.35!important;margin-bottom:6px!important}
+.card .bd>p{font-size:14.5px!important;line-height:1.85!important;color:#3f4f45!important}
+.card .chip{font-size:12px!important;padding:3px 10px!important}
+.card .ft{padding-top:14px!important;margin-bottom:4px}.card .ft .stay{border:0!important;line-height:1.6}.card .hb{margin:14px 0 2px!important;position:relative;clear:both}
+footer{padding-bottom:70px!important;background:linear-gradient(180deg,rgba(250,252,246,0),rgba(236,242,230,.9))!important}
+@media(hover:hover){a.gov:hover{transform:translateY(-4px)}a.gov:hover .gp{transform:scale(1.05)}}
+@media(max-width:700px){.govs{grid-template-columns:1fr 1fr!important;gap:10px!important}a.gov{border-radius:18px!important;aspect-ratio:3/4}a.gov h3{font-size:19px!important}a.gov .gi{padding:12px}a.gov .pop{font-size:11px!important}}
+</style>
+<style>section[id],header[id],div[id=contact]{scroll-margin-top:76px}</style>
+<style id="rh-cta">
+.contact,.cta{background:rgba(255,255,255,.72)!important;color:#123f28!important;border:1px solid rgba(18,63,40,.1)!important;border-radius:22px!important;box-shadow:0 1px 2px rgba(22,38,30,.04),0 12px 32px rgba(22,38,30,.07)!important;padding:30px 24px!important;max-width:620px;margin:0 auto!important;position:relative}
+.cta{margin:0 auto 56px!important;width:calc(100% - 40px)}
+.contact::before,.cta::before{content:"";display:block;width:34px;height:3px;border-radius:3px;background:linear-gradient(90deg,#1d7a4c,#fbbf24);margin:0 auto 16px}
+.contact h2,.cta h2{font-size:clamp(21px,5.2vw,28px)!important;margin:0 0 8px!important;color:#123f28!important;line-height:1.5}
+.contact p,.cta p{font-size:14.5px!important;line-height:1.9!important;color:#46634f!important;margin:0 auto 18px!important;max-width:44ch}
+.contact .wa,.cta a{display:inline-flex!important;align-items:center;gap:8px;background:#123f28!important;color:#fff!important;font-size:15px!important;font-weight:600;padding:11px 24px!important;border-radius:99px!important;box-shadow:0 6px 16px rgba(18,63,40,.22)!important;text-decoration:none}
+.contact .wa svg,.cta a svg{background:#fff;border-radius:50%;padding:3px;width:26px!important;height:26px!important;margin:0!important;vertical-align:0!important}
+</style>
+<style id="rh-crcss">
+.rh-cr{text-align:center;margin:0 0 10px;position:relative;z-index:3}
+.rh-cr button{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#46634f;opacity:.7;border:1px solid rgba(18,63,40,.15);background:rgba(255,255,255,.6)}
+.rh-cr button:hover,.rh-cr button[aria-expanded=true]{opacity:1}
+.rh-crl{margin:10px auto 0;max-width:420px;background:rgba(255,255,255,.92);border:1px solid rgba(18,63,40,.1);border-radius:16px;padding:12px 18px;font-size:12px;line-height:1.9;color:#46634f;text-align:start;box-shadow:0 10px 28px rgba(22,38,30,.1)}
+.rh-crl[hidden]{display:none}
+.rh-crl b{display:block;font-size:12px;color:#123f28;margin-bottom:2px}
+.rh-crl ul{margin:0;padding:0;list-style:none}
+</style>
+<script>(function(){var b=document.querySelector('.rh-cr button');if(!b)return;
+var CRT={ar:'صور مرخّصة',en:'Photo credits',fr:'Crédits photo'};
+function crL(){var l=(document.documentElement.lang||'ar').slice(0,2),t=CRT[l]||CRT.ar;var p=document.querySelector('.rh-crl b');if(p)p.textContent=t;b.setAttribute('aria-label',t)}
+crL();new MutationObserver(crL).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+b.onclick=function(){var d=document.querySelector('.rh-crl'),o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o)}})()</script>
+<script>(function(){
+if(!(window.google&&google.script&&google.script.run)||!document.getElementById('dest'))return;
+var D=[];function L(){return(document.documentElement.lang||'ar').slice(0,2)}
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function render(){var l=L();document.querySelectorAll('.card.dyn').forEach(function(n){n.remove()});
+D.forEach(function(r){var box=document.querySelector('#'+(r.section=='gems'?'gems':'dest')+' .cards');if(!box)return;
+var nm=r['name_'+l]||r.name_ar,tx=r['text_'+l]||r.text_ar,gv=r['gov_'+l]||r.gov_ar||'';
+var a=document.createElement('article');a.className='card dyn';
+a.innerHTML='<div class="ph">'+(gv?'<span class="govtag">'+e(gv)+'</span>':'')+(r.img?'<img src="'+e(r.img)+'" alt="'+e(nm)+'" loading="lazy" onerror="this.remove()">':'')+'</div><div class="bd"><h3>'+e(nm)+'</h3><p>'+e(tx)+'</p></div>';box.appendChild(a)})}
+google.script.run.withSuccessHandler(function(d){D=d||[];render();new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}).getPlaces();
+})();</script>
+
+<style>
+.rh-sheet-bk{position:fixed;inset:0;z-index:12000;background:rgba(10,26,18,.45);backdrop-filter:blur(3px);display:flex;align-items:flex-end;justify-content:center}
+.rh-sheet{width:min(430px,94vw);margin-bottom:18px;background:rgba(255,255,255,.97);border:1px solid rgba(18,63,40,.12);border-radius:22px;padding:20px 22px;box-shadow:0 24px 60px rgba(10,26,18,.3);font-family:'Readex Pro',system-ui,sans-serif;color:#123f28;text-align:center}
+.rh-sheet h4{margin:0 0 4px;font-size:17px}
+.rh-sheet p{margin:0 0 14px;font-size:13px;color:#4d7c5f}
+.rh-sheet .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.rh-sheet a,.rh-sheet button{all:unset;cursor:pointer;font:600 14px/1 'Readex Pro',system-ui,sans-serif;padding:13px 22px;border-radius:999px;background:#14633f;color:#fff}
+.rh-sheet .alt{background:rgba(20,99,63,.12);color:#14633f}
+.rh-sheet .ok{margin-top:10px;font-size:12.5px;color:#14633f;min-height:1em}
+</style>
+<script>(function(){
+var TM2={ar:{open:'فتح في التطبيق',copy:'نسخ الرابط',copied:'تم النسخ',close:'إغلاق',note:'الصق الرابط في المتصفح'},en:{open:'Open in app',copy:'Copy link',copied:'Copied',close:'Close',note:'Paste the link in your browser'},fr:{open:"Ouvrir dans l'app",copy:'Copier le lien',copied:'Copié',close:'Fermer',note:'Collez le lien dans votre navigateur'}};
+function LL(){return(document.documentElement.lang||'ar').slice(0,2)}
+function deep(h){var m;
+ if(m=h.match(/wa\.me\/(\d+)(?:\?text=(.*))?/))return 'whatsapp://send?phone='+m[1]+(m[2]?'&text='+m[2]:'');
+ if(m=h.match(/t\.me\/([^/?#]+)/))return 'tg://resolve?domain='+m[1];
+ return null}
+function sheet(h){var t=TM2[LL()]||TM2.ar,d=deep(h);
+ var bk=document.createElement('div');bk.className='rh-sheet-bk';
+ var sh=document.createElement('div');sh.className='rh-sheet';
+ sh.innerHTML='<h4>Rahhal</h4><p>'+t.note+'</p><div class="row"></div><div class="ok"></div>';
+ var row=sh.querySelector('.row'),ok=sh.querySelector('.ok');
+ if(d){var ap=document.createElement('a');ap.href=d;ap.textContent=t.open;row.appendChild(ap)}
+ var cp=document.createElement('button');cp.textContent=t.copy;cp.onclick=function(){
+  function done(){ok.textContent=t.copied}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(h).then(done,done)}else{var i=document.createElement('textarea');i.value=h;document.body.appendChild(i);i.select();try{document.execCommand('copy')}catch(e){}i.remove();done()}};
+ row.appendChild(cp);
+ var cl=document.createElement('button');cl.className='alt';cl.textContent=t.close;cl.onclick=function(){bk.remove()};row.appendChild(cl);
+ bk.onclick=function(e){if(e.target===bk)bk.remove()};
+ bk.appendChild(sh);document.body.appendChild(bk)}
+var RH_INIT='index';
+try{history.replaceState({rh:RH_INIT,hh:''},'','')}catch(e){}
+function rhRender(t,h){document.open();document.write(t);document.close();setTimeout(function(){if(h){var e=document.getElementById(h);if(e)e.scrollIntoView();}else window.scrollTo(0,0);},300)}
+function rhGo(n,h,push){
+ if(!(window.google&&google.script&&google.script.run))return false;
+ google.script.run.withSuccessHandler(function(t){
+  if(push){try{history.pushState({rh:n,hh:h||''},'','')}catch(e){}}
+  rhRender(t,h)}).getPage(n);
+ return true}
+window.addEventListener('popstate',function(ev){var s=ev.state;if(s&&s.rh){rhGo(s.rh,s.hh||'',false)}else{rhGo(RH_INIT,'',false)}});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.href||'';
+ if(a.closest('.rh-sheet'))return;
+ var m=(a.getAttribute('href')||'').match(/^([a-z0-9-]+)\.html(?:#(.*))?$/i);
+ if(m){ev.preventDefault();ev.stopImmediatePropagation();
+   if(!rhGo(m[1],m[2]||'',true)){try{window.location.assign(a.href)}catch(e){}}
+   return}
+ if(!/^https:\/\/(wa\.me|t\.me|www\.tiktok\.com|www\.youtube\.com|tiktok\.com|youtube\.com|www\.snapchat\.com|snapchat\.com)\//.test(h))return;
+ ev.preventDefault();var w=null;try{w=window.open(h,'_blank')}catch(e){}
+ if(w){try{w.opener=null}catch(e){}}
+ if(!w)sheet(h);},true);
+})();</script>
+<script>(function(){
+var SNAP_URL='https://www.snapchat.com/add/rahhalexplore';
+function addSnap(){var t=document.querySelector('.rh-chan a[href*="tiktok.com"]');if(!t||document.querySelector('.rh-snap'))return;
+var a=document.createElement('a');a.className='rh-snap';a.setAttribute('aria-label','سناب شات رحّال');a.title='سناب شات رحّال';
+a.style.cssText='display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0f5a3c';
+if(SNAP_URL){a.href=SNAP_URL;a.target='_blank';a.rel='noopener';a.style.display='flex'}
+a.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" style="fill:#fff" aria-hidden="true"><path d="M12 2c2.9 0 5.2 2.4 5.2 5.3 0 .5 0 1 .1 1.5.3.2.8.4 1.2.3.4-.1.8-.2 1.1-.2.5 0 .8.3.8.7 0 .4-.3.7-.7.9-.4.2-.9.5-1.2.8-.1.2-.1.4 0 .6.4 1 1.4 2.4 2.9 3 .3.1.5.4.5.7 0 .4-.4.7-.9.8-.6.1-1.3.3-1.7.5-.1.3-.2.7-.3 1 0 .2-.2.4-.5.4-.1 0-.2 0-.4-.1-.5-.2-1.1-.3-1.6-.3-.3 0-.6.1-.9.2-.5.4-1.3 1.1-2.3 1.1s-1.8-.7-2.3-1.1c-.3-.2-.6-.2-.9-.2-.6 0-1.1.1-1.6.3-.1.1-.3.1-.4.1-.3 0-.5-.2-.5-.4-.1-.3-.2-.7-.3-1-.4-.2-1.1-.3-1.7-.5-.5-.1-.9-.4-.9-.8 0-.3.2-.6.5-.7 1.5-.6 2.5-2 2.9-3 .1-.2.1-.4 0-.6-.3-.3-.8-.6-1.2-.8-.4-.2-.7-.5-.7-.9 0-.4.3-.7.8-.7.4 0 .8.1 1.1.2.4.1.9-.1 1.2-.3.1-.5.1-1 .1-1.5C6.8 4.4 9.1 2 12 2z"/></svg>';
+t.parentNode.insertBefore(a,t.nextSibling)}
+addSnap();})();</script>
+<style>
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e8b73a!important;outline-offset:2px;border-radius:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+html.rh-nomotion *,html.rh-nomotion *::before,html.rh-nomotion *::after{animation-play-state:paused!important;transition:none!important}
+.rh-crl{font:11px/1.9 'Readex Pro',system-ui,sans-serif;color:#5c7a68;text-align:center;margin:8px auto 0;max-width:900px;padding:0 16px}
+.rh-crl b{color:#123f28}
+.rh-crl ul{margin:2px 0 0;padding:0;list-style:none}
+.rh-crl li{display:inline;margin-inline-end:8px}
+.rh-motion-btn{position:fixed;bottom:14px;left:14px;z-index:12000;all:unset;cursor:pointer;font:600 12px/1 'Readex Pro',system-ui,sans-serif;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.95);border:1px solid rgba(18,63,40,.15);color:#123f28;box-shadow:0 6px 18px rgba(10,26,18,.18)}
+.rh-srclink{display:block;text-align:center;margin:10px auto 4px;font:600 13px/1 'Readex Pro',system-ui,sans-serif}
+.rh-srclink a{color:#14633f;text-decoration:underline;text-underline-offset:4px}
+.rh-vt{max-width:640px;margin:8px auto;font:13px/1.9 'Readex Pro',system-ui,sans-serif;color:#33473c}
+.rh-vt summary{cursor:pointer;font-weight:600;color:#14633f}
+</style>
+<script>(function(){
+var TM3={ar:{motion:'إيقاف الحركة',motionOn:'تشغيل الحركة',photos:'الصور والخرائط:',src:'المصادر وحقوق الصور'},en:{motion:'Pause motion',motionOn:'Resume motion',photos:'Photos & maps:',src:'Sources & image rights'},fr:{motion:'Pause des animations',motionOn:'Relancer les animations',photos:'Photos et cartes :',src:'Sources et droits des images'}};
+function T3(){var l=(document.documentElement.lang||'ar').slice(0,2);return TM3[l]||TM3.ar}
+try{if(localStorage.getItem('rh-nomotion')==='1')document.documentElement.classList.add('rh-nomotion')}catch(e){}
+var mb=document.createElement('button');mb.type='button';mb.className='rh-motion-btn';
+function setMB(){var on=document.documentElement.classList.contains('rh-nomotion');mb.textContent=T3()[on?'motionOn':'motion'];mb.setAttribute('aria-pressed',on?'true':'false')}
+mb.onclick=function(){var h=document.documentElement;h.classList.toggle('rh-nomotion');try{localStorage.setItem('rh-nomotion',h.classList.contains('rh-nomotion')?'1':'0')}catch(e){}setMB()};
+setMB();document.body.appendChild(mb);
+document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var b=e.target.closest&&e.target.closest('.rvp');if(b){e.preventDefault();b.click()}});
+var crl=document.querySelector('.rh-crl');if(crl){crl.removeAttribute('hidden');var bb=crl.querySelector('b');if(bb)bb.textContent=T3().photos}
+var sl=document.createElement('div');sl.className='rh-srclink';sl.innerHTML='<a href="index.html#sources">'+T3().src+'</a>';
+var ft=document.querySelector('footer.rh-foot,footer');if(ft&&ft.parentNode){ft.parentNode.insertBefore(sl,ft.nextSibling)}else{document.body.appendChild(sl)}
+})();</script>
+<script>(function(){
+var VCL={ar:'زائر',en:'visitors',fr:'visiteurs'};
+function vLang(){return (document.documentElement.lang||'ar').slice(0,2)}
+function vLab(){var s=document.querySelector('.rh-vc .rh-vcl');if(s)s.textContent=VCL[vLang()]||VCL.ar}
+function vShow(n){
+ n=Number(n);if(!n||isNaN(n))return;
+ var band=document.querySelector('.band');if(!band)return;
+ var c=document.querySelector('.rh-vc');
+ if(!c){c=document.createElement('div');c.className='c rh-vc';var b=document.createElement('b');b.className='rh-vcn';var sp=document.createElement('span');sp.className='rh-vcl';c.appendChild(b);c.appendChild(sp);band.appendChild(c)}
+ c.querySelector('.rh-vcn').textContent=n.toLocaleString('en-US');vLab();
+}
+function vRun(){
+ if(!(window.google&&google.script&&google.script.run))return;
+ var counted=false;try{counted=sessionStorage.getItem('rh-vc')==='1'}catch(e){}
+ if(counted){google.script.run.withSuccessHandler(vShow).withFailureHandler(function(){}).getVisitors()}
+ else{google.script.run.withSuccessHandler(function(n){try{sessionStorage.setItem('rh-vc','1')}catch(e){}vShow(n)}).withFailureHandler(function(){}).bumpVisitors()}
+}
+vRun();
+try{new MutationObserver(vLab).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}catch(e){}
+})();</script>
+<style id="rh-mob-polish">
+@media (max-width:700px){
+nav{padding:10px 14px!important;flex-wrap:nowrap!important}
+nav .brand{gap:6px!important}
+nav .brand svg{width:30px!important;height:17px!important}
+nav .brand .bw{font-size:20px!important}
+.rh-lang{margin-inline:4px!important;padding:2px!important}
+.rh-lang button{min-width:30px!important;min-height:28px!important;padding:6px 7px!important}
+header.rh-hero .band b{font-size:clamp(20px,5.8vw,24px)!important;min-height:34px!important}
+header.rh-hero .band span{font-size:12.5px!important}
+.govs{gap:10px!important}
+a.gov{border-radius:12px!important}
+a.gov .gi{padding:11px 12px!important}
+a.gov h3{font-size:18px!important}
+a.gov .pop{font-size:11px!important}
+a.gov .arr{width:28px!important;height:28px!important;top:10px!important;inset-inline-start:10px!important;font-size:14px!important}
+.band .c{border-radius:14px!important;padding:18px 12px!important}
+.cards{gap:16px!important}
+.card{border-radius:14px!important}
+.card .ph{height:180px!important}
+.card .bd{padding:15px 16px 14px!important}
+.card h3{font-size:20px!important}
+.card .bd>p{font-size:14px!important;line-height:1.8!important}
+.spots{gap:14px!important}
+.spot,.stays .stay,.rate{border-radius:14px!important}
+.spot .ph{height:170px!important}
+.spot .bd{padding:15px 16px!important}
+.fact{border-radius:12px!important;padding:15px 16px!important}
+.src-card{border-radius:14px!important;padding:16px 18px!important}
+.contact,.cta{border-radius:16px!important;padding:22px 18px!important}
+.rh-pk{padding:40px 14px 8px!important}
+.rh-pk .box{border-radius:16px!important;padding:22px 16px 20px!important}
+.rh-pk .res{border-radius:12px!important;padding:13px 14px!important}
+.rh-gal .g-ph{border-radius:12px!important}
+.rh-gal .g-ph img{height:170px!important}
+.rh-gal .g-frame{border-radius:14px!important}
+}
+</style>
+<style id="rh-lockup">
+.brand .bw,.fbrand .bw{display:inline-flex;align-items:baseline;white-space:nowrap}
+.brand .bw .bx,.fbrand .bw .bx{font-family:Fraunces,Georgia,serif!important;font-weight:600;font-size:.52em;letter-spacing:.01em;color:inherit;margin-inline-start:.45em}
+.brand .bw .bx .bs,.fbrand .bw .bx .bs{font-weight:400;opacity:.45;font-size:1.15em;margin-inline-end:.3em}
+@media (max-width:700px){.brand .bw .bx{font-size:.5em;margin-inline-start:.4em}}
+</style>
+</body>
+
+<style id="rh-mob-fit">
+@media (max-width:700px){
+header.rh-hero .kick{padding:6px 16px!important;font-size:13.5px!important;margin-bottom:10px!important;gap:8px!important}
+header.rh-hero .cta-row a{font-size:16px!important;padding:12px 28px!important}
+header.rh-hero .band{gap:10px!important;margin-top:18px!important}
+header.rh-hero .band .c{padding:10px 8px!important;gap:4px!important;border-radius:12px!important}
+header.rh-hero .band b{min-height:0!important}
+header.rh-hero .band span{min-height:0!important;font-size:12px!important;line-height:1.45!important}
+section{padding:64px 5vw!important}
+.sec-head{margin-bottom:32px!important}
+.sec-head h2{font-size:clamp(28px,7.5vw,40px)!important}
+.sec-head p{font-size:16px!important;line-height:1.9!important}
+.card .bd{padding:13px 14px 12px!important}
+.card h3{font-size:18px!important}
+.card .bd>p{font-size:13.5px!important;line-height:1.75!important}
+.card .ph{height:160px!important}
+.chips{margin:12px 0 14px!important}
+.card .ft{padding-top:12px!important}
+.spot .bd{padding:12px 14px!important}
+.spot .ph{height:150px!important}
+.fact{padding:12px 14px!important}
+.src-card{padding:12px 14px!important}
+.contact,.cta{padding:18px 16px!important;border-radius:14px!important}
+a.gov{min-height:0!important}
+a.gov .gi{padding:9px 10px!important}
+.rh-pk .box{padding:18px 14px 16px!important}
+}
+</style>
+
+<style id="rh-brand-font">
+nav .brand .bw{font-family:'NT Panorama Naskh','IBM Plex Sans Arabic',serif!important;font-weight:400!important;font-synthesis:none!important;letter-spacing:0!important}
+.fbrand .bw{font-family:'NT Panorama Naskh','IBM Plex Sans Arabic',serif!important;font-weight:400!important;font-synthesis:none!important}
+</style>
+</body>
+</html>
+
+<link rel="stylesheet" href="rh-fix.css"><script src="rh-fix.js" defer></script>
