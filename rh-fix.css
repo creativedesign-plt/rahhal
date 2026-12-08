@@ -16,7 +16,7 @@
 .vids{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))!important}
 /* visitor counter: slim horizontal strip on mobile, not an oversized orphan card */
 @media (max-width:900px){
-  .band .c.rh-vc{flex-direction:row;justify-content:center;align-items:center;gap:10px;padding:12px 16px}
-  .band .c.rh-vc b{min-height:0;font-size:21px}
-  .band .c.rh-vc span{min-height:0;font-size:13px}
+  html body .band .c.rh-vc{flex-direction:row!important;justify-content:center;align-items:center;gap:10px!important;padding:12px 16px!important}
+  html body .band .c.rh-vc b{min-height:0!important;font-size:21px}
+  html body .band .c.rh-vc span{min-height:0!important;font-size:13px}
 }
