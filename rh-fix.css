@@ -8,12 +8,15 @@
 .rvp::after{background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.18))!important}
 .rh-vt{margin:10px 4px 0}
 @media (max-width:700px){
-  .rh-badge{inset-inline-end:12px!important;bottom:calc(12px + env(safe-area-inset-bottom))!important}
-  .rh-badge button{padding:7px 14px 11px!important;gap:8px!important;font-size:13px!important}
-  .rh-badge svg{width:30px!important;height:18px!important}
   body{padding-bottom:76px}
   .rh-motion-btn{bottom:18px!important}
   nav .brand .bw{font-size:22px!important}
   nav .brand svg{width:34px!important;height:20px!important}
 }
 .vids{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))!important}
+/* visitor counter: slim horizontal strip on mobile, not an oversized orphan card */
+@media (max-width:900px){
+  .band .c.rh-vc{flex-direction:row;justify-content:center;align-items:center;gap:10px;padding:12px 16px}
+  .band .c.rh-vc b{min-height:0;font-size:21px}
+  .band .c.rh-vc span{min-height:0;font-size:13px}
+}
