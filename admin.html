@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14301f">
+<title>لوحة رحّال — الإدارة</title>
+<script>(function(){if(!/\.github\.io$/.test(location.hostname))return;var m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'self'; script-src 'self' 'unsafe-inline' https://script.google.com https://script.googleusercontent.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'";document.head.appendChild(m)})()</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="rh-font.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'NT Panorama Naskh';src:url('rh-font.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Readex Pro',system-ui,sans-serif;background:radial-gradient(90% 60% at 50% 0%,rgba(251,191,36,.14),transparent 60%),#f6f9ee;color:#0f2417;min-height:100vh;padding:40px 5vw 60px}
+.wrap{max-width:980px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.brand{font-family:'NT Panorama Naskh',serif;font-size:34px;color:#14532d}
+.brand small{display:block;font-family:'Readex Pro';font-size:14px;color:#5c7a68;margin-top:2px}
+.back{color:#14532d;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.server{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:22px}
+.srv{display:flex;align-items:center;gap:14px;padding:20px 22px;border-radius:22px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#14532d,#16a34a);
+  box-shadow:0 18px 36px -20px rgba(20,83,45,.7);transition:transform .2s,box-shadow .2s}
+.srv:hover{transform:translateY(-3px);box-shadow:0 24px 40px -20px rgba(20,83,45,.8)}
+.srv.alt{background:#fff;color:#14532d;border:1px solid rgba(20,83,45,.15)}
+.srv i{font-style:normal;font-size:30px}
+.srv b{display:block;font-size:16.5px}
+.srv span{font-size:12.5px;opacity:.85}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:22px}
+.card{background:#fff;border:1px solid rgba(20,83,45,.1);border-radius:22px;padding:20px 22px;box-shadow:0 14px 30px -24px rgba(20,83,45,.5)}
+.card h2{font-size:13px;color:#5c7a68;font-weight:600}
+.card .n{font-size:38px;font-weight:700;color:#14532d;margin-top:6px;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:12px;margin-top:14px}
+.bar{display:grid;grid-template-columns:30px 90px 1fr 50px;gap:10px;align-items:center;font-size:14px}
+.bar em{font-style:normal;font-size:24px}
+.bar .t{height:12px;border-radius:99px;background:rgba(20,83,45,.08);overflow:hidden}
+.bar .t i{display:block;height:100%;width:0;background:linear-gradient(90deg,#16a34a,#4ade80);border-radius:inherit;transition:width 1s}
+.bar b{text-align:end;color:#14532d}
+.note{background:#fffbeb;border:1px solid rgba(251,191,36,.5);border-radius:18px;padding:16px 18px;font-size:14px;line-height:1.9;color:#5b4a14}
+.note code{background:rgba(0,0,0,.06);padding:1px 6px;border-radius:6px;direction:ltr;display:inline-block}
+:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">لوحة رحّال<small>الإحصائيات وآراء الزوار</small></div>
+  <a class="back" href="./">العودة إلى المنصة ←</a>
+</header>
+
+<section class="server" aria-label="الخادم">
+  <a class="srv" href="https://script.google.com/home" target="_blank" rel="noopener"><i aria-hidden="true">🖥️</i><div><b>الدخول إلى الخادم</b><span>Google Apps Script — يتطلب تسجيل دخولك بحساب Google</span></div></a>
+  <a class="srv alt" href="https://docs.google.com/spreadsheets/u/0/" target="_blank" rel="noopener"><i aria-hidden="true">📊</i><div><b>جدول آراء الزوار</b><span>ملف «رحّال — آراء الزوار» · اعتمد الرسائل لتظهر في المنصة</span></div></a>
+</section>
+
+<section class="cards" aria-label="الأرقام">
+  <div class="card"><h2>الزوار</h2><div class="n" id="visits">—</div></div>
+  <div class="card"><h2>التقييمات</h2><div class="n" id="votes">—</div></div>
+  <div class="card"><h2>نسبة الرضا</h2><div class="n" id="happy">—</div></div>
+</section>
+
+<section class="card" aria-labelledby="moods-h">
+  <h2 id="moods-h">مشاعر الزوار في كل الصفحات</h2>
+  <div class="bars" id="bars"></div>
+</section>
+
+<p class="note" id="setup" hidden style="margin-top:22px">خادم الآراء لم يُربط بعد. بعد نشر <code>server/feedback.gs</code> ضع رابط النشر في <code>rh-config.js</code> فتظهر التقييمات هنا وفي كل صفحات المنصة.</p>
+</div>
+
+<script src="rh-config.js"></script>
+<script>
+(function(){
+var FB=((window.RH_CONFIG||{}).feedbackUrl||'').trim();
+var VC='https://script.google.com/macros/s/AKfycbyWG4nhiIzzcBdxTbSqIWN_k8WmJ1lWFuuy3QxJqYZuJCYegR5KWvlk5Ni-sZSFvLrOGg/exec';
+function jsonp(url,done){var cb='rhad'+Date.now()+Math.floor(Math.random()*1e4),s=document.createElement('script');
+ window[cb]=function(r){done(r);try{delete window[cb]}catch(e){}s.remove()};s.onerror=function(){done(null)};
+ s.src=url+(url.indexOf('?')<0?'?':'&')+'cb='+cb;document.head.appendChild(s)}
+jsonp(VC+'?p=vcget',function(n){n=Number(n);if(n)document.getElementById('visits').textContent=n.toLocaleString('en-US')});
+var M=[['love','😍','مستمتع'],['ok','🙂','راضٍ'],['meh','😕','غير راضٍ']];
+function paint(c){var n=(c.love||0)+(c.ok||0)+(c.meh||0),box=document.getElementById('bars');box.textContent='';
+ document.getElementById('votes').textContent=n.toLocaleString('en-US');
+ document.getElementById('happy').textContent=n?Math.round(((c.love||0)+(c.ok||0))*100/n)+'%':'—';
+ M.forEach(function(m){var p=n?Math.round((c[m[0]]||0)*100/n):0,row=document.createElement('div');row.className='bar';
+  var e=document.createElement('em');e.textContent=m[1];var l=document.createElement('span');l.textContent=m[2];
+  var t=document.createElement('span');t.className='t';var i=document.createElement('i');t.appendChild(i);
+  var b=document.createElement('b');b.textContent=p+'%';row.append(e,l,t,b);box.appendChild(row);
+  requestAnimationFrame(function(){requestAnimationFrame(function(){i.style.width=p+'%'})})})}
+if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(FB)){document.getElementById('setup').hidden=false;paint({});return}
+jsonp(FB+'?a=stats&page=index',function(r){if(r&&r.ok)paint(r.total||r.counts||{});else document.getElementById('setup').hidden=false});
+})();
+</script>
+</body>
+</html>

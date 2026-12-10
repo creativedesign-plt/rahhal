@@ -50,3 +50,5 @@ html body .rh-crl li{display:block;margin:0;padding:7px 12px;border-radius:12px;
 html body .rh-crl li bdi{display:inline-block;margin-inline-start:4px;padding:1px 8px;border-radius:99px;background:rgba(22,163,74,.12);color:#0f5a3c;font-size:11px;font-weight:600;direction:ltr}
 html body .rh-crl .rh-crmore{display:block;margin-top:14px;text-align:center;font-weight:600;color:#14633f;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:640px){html body .rh-crl{margin:10px 14px 0;padding:16px 14px 12px}html body .rh-crl ul{grid-template-columns:1fr}}
+.rh-admin{display:block;width:fit-content;margin:14px auto 0;font:600 12px/1 'Readex Pro',system-ui,sans-serif;color:#5c7a68!important;opacity:.75;padding:8px 14px;border-radius:99px;border:1px solid rgba(18,63,40,.15)}
+.rh-admin:hover{opacity:1;color:#14532d!important}

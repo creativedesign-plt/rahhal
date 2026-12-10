@@ -75,3 +75,11 @@ function go(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+
+/* Admin dashboard entry (server, statistics) — discreet link in the footer. */
+(function(){
+function go(){var f=document.querySelector('footer');if(!f||f.querySelector('.rh-admin'))return;
+ var a=document.createElement('a');a.className='rh-admin';a.href='admin.html';a.rel='nofollow';
+ a.textContent='🔐 لوحة الإدارة';a.setAttribute('aria-label','لوحة الإدارة والخادم');f.appendChild(a)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();

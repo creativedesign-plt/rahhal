@@ -1,11 +1,11 @@
 /* Rahhal service worker.
    Pages: network first, so edits pushed to GitHub show at once; the saved copy
    is used only when there is no connection.
-   Site files (styles, scripts, font, icons): served from the saved copy and
-   refreshed in the background.
+   Site files (styles, scripts, font, icons): also network first, so a change
+   shows on the next visit; saved copies keep the site usable offline.
    Videos and photos from other sites are left to the browser. */
-var CACHE = 'rahhal-v2';
-var CORE = ['./', 'index.html', 'rh-fix.css', 'rh-fix.js', 'rh-font.woff2',
+var CACHE = 'rahhal-v3';
+var CORE = ['./', 'index.html', 'rh-fix.css', 'rh-fix.js', 'rh-feedback.css', 'rh-feedback.js', 'rh-config.js', 'rh-font.woff2',
             'manifest.webmanifest', 'favicon.png', 'icon-192.png', 'icon-512.png', 'cd-logo.png'];
 
 self.addEventListener('install', function (e) {
@@ -35,11 +35,9 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  e.respondWith(caches.match(req).then(function (hit) {
-    var net = fetch(req).then(function (res) {
-      if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
-      return res;
-    }).catch(function () { return hit; });
-    return hit || net;
-  }));
+  // network first for everything, saved copy only when offline
+  e.respondWith(fetch(req).then(function (res) {
+    if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+    return res;
+  }).catch(function () { return caches.match(req); }));
 });
