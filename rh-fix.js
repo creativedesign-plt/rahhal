@@ -46,3 +46,32 @@ if(document.body)go();else document.addEventListener('DOMContentLoaded',go);
 if('serviceWorker' in navigator&&/^https:|^http:\/\/localhost/.test(location.href)){
  window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 }
+
+/* Sources & image rights button: labelled, closed by default, opens a tidy panel. */
+(function(){
+var T={ar:{btn:'المصادر وحقوق الصور',Photos:'الصور',Maps:'الخرائط',Videos:'الفيديو',more:'كل المصادر ومراجع المعلومات ←'},
+       en:{btn:'Sources & image rights',Photos:'Photos',Maps:'Maps',Videos:'Videos',more:'All sources and references →'},
+       fr:{btn:'Sources et droits des images',Photos:'Photos',Maps:'Cartes',Videos:'Vidéos',more:'Toutes les sources →'}};
+function t(){var l=(document.documentElement.lang||'ar').slice(0,2);return T[l]||T.ar}
+function go(){
+ var box=document.querySelector('.rh-cr'),b=box&&box.querySelector('button'),p=box&&box.querySelector('.rh-crl');
+ if(!b||!p)return;
+ p.hidden=true;b.setAttribute('aria-expanded','false');
+ if(!p.id)p.id='rh-crl';b.setAttribute('aria-controls',p.id);
+ var lab=document.createElement('span');lab.className='rh-crt';b.appendChild(lab);
+ var car=document.createElement('span');car.className='rh-crc';car.setAttribute('aria-hidden','true');car.textContent='▾';b.appendChild(car);
+ var heads=[].slice.call(p.querySelectorAll('b'));heads.forEach(function(h){h.setAttribute('data-k',/Map/i.test(h.textContent)?'Maps':/Vid/i.test(h.textContent)?'Videos':'Photos')});
+ [].forEach.call(p.querySelectorAll('li'),function(li){var n=li.querySelector('bdi');n=n&&n.previousSibling;if(n&&n.nodeType===3)n.nodeValue=n.nodeValue.replace(/\s*·\s*$/,' ')});
+ var more=document.createElement('a');more.className='rh-crmore';
+ var onIndex=!!document.getElementById('sources');more.href=onIndex?'#sources':'index.html#sources';p.appendChild(more);
+ function paint(){var x=t();lab.textContent=x.btn;b.setAttribute('aria-label',x.btn);more.textContent=x.more;heads.forEach(function(h){h.textContent=x[h.getAttribute('data-k')]})}
+ paint();try{new MutationObserver(function(){setTimeout(paint,0)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}catch(e){}
+ function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');paint()}
+ b.onclick=function(e){e.stopPropagation();set(p.hidden)};
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false);b.focus()}});
+ document.addEventListener('click',function(e){if(!p.hidden&&!box.contains(e.target))set(false)});
+ more.addEventListener('click',function(){var d=document.querySelector('#sources details');if(d)d.open=true});
+ if(location.hash==='#sources'){var d=document.querySelector('#sources details');if(d)d.open=true}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();

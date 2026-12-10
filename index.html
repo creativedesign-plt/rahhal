@@ -542,7 +542,7 @@ new MutationObserver(show).observe(document.documentElement,{attributes:true,att
 </section>
 
 <div class="lahaf-strip"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="rh-cr"><button type="button" aria-label="Photo credits" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button><div class="rh-crl" hidden><b>Photos</b><ul><li>Abdalrahman Mohrat · <bdi>CC BY 2.0</bdi></li><li>Abuwissam1 · <bdi>CC BY-SA 4.0</bdi></li><li>Ahmadalfaifi771 · <bdi>CC0</bdi></li><li>Bandar Yuosef · <bdi>CC BY 2.0</bdi></li><li>Dall2611 · <bdi>CC BY-SA 4.0</bdi></li><li>Haassun 1 · <bdi>CC BY-SA 4.0</bdi></li><li>Heritage Commission · <bdi>CC BY-SA 4.0</bdi></li><li>Khalid Samad · <bdi>CC BY-SA 3.0</bdi></li><li>MOHAMMED0707 · <bdi>CC BY-SA 4.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 3.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0</bdi></li><li>Saif Arash · <bdi>CC BY 4.0</bdi></li><li>Saudi Press Agency · <bdi>CC BY-SA 4.0</bdi></li><li>Saudi Press Agency (SPA) · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0 · Al-Rifai House</bdi></li><li>بندر يحي جابر المالكي · <bdi>CC BY-SA 4.0</bdi></li><li>ريان شوك · <bdi>CC BY-SA 4.0</bdi></li><li>وكالة الأنباء السعودية · <bdi>CC BY-SA 4.0</bdi></li><li>ياسر دغريري · <bdi>CC0</bdi></li><li>AAFSouth · <bdi>CC BY-SA 4.0</bdi></li><li>Clemens Schmillen · <bdi>CC BY-SA 4.0</bdi></li><li>ابو لين · <bdi>CC BY-SA 4.0</bdi></li><li>عامر محمد الهاجري القحطاني · <bdi>CC BY-SA 4.0</bdi></li></ul><b>Maps</b><ul><li>© OpenStreetMap contributors · <bdi>ODbL</bdi></li><li>Terrain: SRTM · GMTED · ETOPO1 · <bdi>AWS Terrain Tiles / Open Data</bdi></li></ul></div></div>
+<div class="rh-cr"><button type="button" aria-label="Photo credits" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button><div class="rh-crl" hidden><b>Photos</b><ul><li>Abdalrahman Mohrat · <bdi>CC BY 2.0</bdi></li><li>Abuwissam1 · <bdi>CC BY-SA 4.0</bdi></li><li>Ahmadalfaifi771 · <bdi>CC0</bdi></li><li>Bandar Yuosef · <bdi>CC BY 2.0</bdi></li><li>Dall2611 · <bdi>CC BY-SA 4.0</bdi></li><li>Haassun 1 · <bdi>CC BY-SA 4.0</bdi></li><li>Heritage Commission · <bdi>CC BY-SA 4.0</bdi></li><li>Khalid Samad · <bdi>CC BY-SA 3.0</bdi></li><li>MOHAMMED0707 · <bdi>CC BY-SA 4.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 3.0</bdi></li><li>MrJoker07 · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0</bdi></li><li>Saif Arash · <bdi>CC BY 4.0</bdi></li><li>Saudi Press Agency (SPA) · <bdi>CC BY-SA 4.0</bdi></li><li>Richard Mortel · <bdi>CC BY 2.0 · Al-Rifai House</bdi></li><li>بندر يحي جابر المالكي · <bdi>CC BY-SA 4.0</bdi></li><li>ريان شوك · <bdi>CC BY-SA 4.0</bdi></li><li>وكالة الأنباء السعودية · <bdi>CC BY-SA 4.0</bdi></li><li>ياسر دغريري · <bdi>CC0</bdi></li><li>AAFSouth · <bdi>CC BY-SA 4.0</bdi></li><li>Clemens Schmillen · <bdi>CC BY-SA 4.0</bdi></li><li>ابو لين · <bdi>CC BY-SA 4.0</bdi></li><li>عامر محمد الهاجري القحطاني · <bdi>CC BY-SA 4.0</bdi></li></ul><b>Maps</b><ul><li>© OpenStreetMap contributors · <bdi>ODbL</bdi></li><li>Terrain: SRTM · GMTED · ETOPO1 · <bdi>AWS Terrain Tiles / Open Data</bdi></li></ul></div></div>
 
 <section class="sec" id="sources">
 <style>
@@ -561,12 +561,17 @@ new MutationObserver(show).observe(document.documentElement,{attributes:true,att
 .src-list li{padding:7px 2px;border-bottom:1px solid rgba(18,63,40,.07)}
 .src-list li:last-child{border-bottom:none}
 .src-list li b{color:#0f5a3c;font-weight:600}
+.src-info{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.src-info li{display:flex;flex-direction:column;gap:2px;padding:9px 14px;border-radius:12px;background:rgba(15,90,60,.05)}
+.src-info a,.src-info b{color:#0f5a3c;font-weight:600;font-size:14px}
+.src-info a{text-decoration:underline;text-underline-offset:3px}
+.src-info span{font-size:12.5px;color:#5c7a68}
 @media (max-width:640px){#sources{padding:0 16px;margin:48px auto}.src-grid{grid-template-columns:1fr;gap:14px}.src-card{padding:20px 18px}.src-card p{font-size:14.5px}}
 </style>
 <span style="font-size:13px;font-weight:600;color:#0f5a3c">التوثيق</span>
 <h2 style="margin:4px 0 0;font-size:30px;color:#123f28">المصادر وحقوق الصور</h2>
 <div class="src-grid">
-<div class="src-card"><h3>مصادر المعلومات</h3><p>الهيئة العامة للإحصاء (تعداد السكان 2022) · سعوديبيديا · وكالة الأنباء السعودية (SPA) · أمانة منطقة جازان · ويكيبيديا · صحيفة الوطن · المواقع الرسمية للمحافظات</p></div>
+<div class="src-card"><h3>مصادر المعلومات</h3><p>كل رقم ومعلومة في رحّال مأخوذة من مصادر موثّقة:</p><ul class="src-info"><li><a href="https://www.stats.gov.sa" target="_blank" rel="noopener">الهيئة العامة للإحصاء</a><span>أعداد السكان من تعداد 2022</span></li><li><a href="https://saudipedia.com" target="_blank" rel="noopener">سعوديبيديا</a><span>الموسوعة الوطنية السعودية</span></li><li><a href="https://www.spa.gov.sa" target="_blank" rel="noopener">وكالة الأنباء السعودية (واس)</a><span>الأخبار والصور الرسمية</span></li><li><b>أمانة منطقة جازان</b><span>المشاريع والوجهات البلدية</span></li><li><a href="https://ar.wikipedia.org" target="_blank" rel="noopener">ويكيبيديا العربية</a><span>التاريخ والجغرافيا</span></li><li><a href="https://www.alwatan.com.sa" target="_blank" rel="noopener">صحيفة الوطن</a><span>تقارير صحفية عن المنطقة</span></li><li><b>المواقع الرسمية للمحافظات</b><span>معلومات كل محافظة</span></li></ul></div>
 <div class="src-card"><h3>حقوق الصور</h3><p>كل الصور الفوتوغرافية على المنصة من Wikimedia Commons برخص مفتوحة، وإليك كل صورة مع مالكها ورخصتها:</p>
 <details class="src-acc"><summary>عرض قائمة الصور كاملة · 54 صورة</summary><ul class="src-list">
 <li><b>farasan3.jpg</b> — CC BY 2.0 · Bandar Yuosef</li>
@@ -1171,7 +1176,7 @@ function setMB(){var on=document.documentElement.classList.contains('rh-nomotion
 mb.onclick=function(){var h=document.documentElement;h.classList.toggle('rh-nomotion');try{localStorage.setItem('rh-nomotion',h.classList.contains('rh-nomotion')?'1':'0')}catch(e){}setMB()};
 setMB();document.body.appendChild(mb);
 document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var b=e.target.closest&&e.target.closest('.rvp');if(b){e.preventDefault();b.click()}});
-var crl=document.querySelector('.rh-crl');if(crl){crl.removeAttribute('hidden');var bb=crl.querySelector('b');if(bb)bb.textContent=T3().photos}
+var crl=document.querySelector('.rh-crl');if(crl){var bb=crl.querySelector('b');if(bb)bb.textContent=T3().photos}
 var sl=document.createElement('div');sl.className='rh-srclink';sl.innerHTML='<a href="index.html#sources">'+T3().src+'</a>';
 var ft=document.querySelector('footer.rh-foot,footer');if(ft&&ft.parentNode){ft.parentNode.insertBefore(sl,ft.nextSibling)}else{document.body.appendChild(sl)}
 })();</script>

@@ -28,3 +28,25 @@ main:focus{outline:none}
   padding:12px 22px;border-radius:99px;font-weight:700;transition:top .2s}
 .rh-skip:focus{top:16px}
 img{image-rendering:auto}
+/* Sources & image rights: one clear button, a tidy panel that opens on demand */
+html body .rh-cr{text-align:center;margin:18px auto 12px;position:relative;z-index:3}
+html body .rh-cr>button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:9px;width:auto;height:auto;
+  padding:10px 20px;border-radius:99px;background:rgba(255,255,255,.92);border:1px solid rgba(18,63,40,.18);color:#123f28;opacity:1;
+  font:600 13.5px/1.2 'Readex Pro',system-ui,sans-serif;box-shadow:0 6px 20px -10px rgba(18,63,40,.35);transition:background .2s,box-shadow .2s,transform .2s}
+html body .rh-cr>button:hover{background:#fff;box-shadow:0 10px 26px -10px rgba(18,63,40,.45);transform:translateY(-1px)}
+html body .rh-cr>button svg{flex:none;color:var(--leaf,#16a34a)}
+html body .rh-cr>button .rh-crc{display:inline-block;transition:transform .25s;font-size:11px;opacity:.7}
+html body .rh-cr>button[aria-expanded=true] .rh-crc{transform:rotate(180deg)}
+html body .rh-crl{max-width:820px;margin:12px auto 0;padding:20px 22px 16px;text-align:start;background:rgba(255,255,255,.96);
+  border:1px solid rgba(18,63,40,.12);border-radius:20px;box-shadow:0 18px 40px -20px rgba(18,63,40,.4);
+  font:13px/1.8 'Readex Pro',system-ui,sans-serif;color:#33473c;animation:rhCrIn .25s ease-out}
+html body .rh-crl[hidden]{display:none}
+@keyframes rhCrIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+html body .rh-crl b{display:flex;align-items:center;gap:8px;margin:12px 0 8px;font-size:13.5px;color:#123f28}
+html body .rh-crl b:first-child{margin-top:0}
+html body .rh-crl b::after{content:'';flex:1;height:1px;background:rgba(18,63,40,.12)}
+html body .rh-crl ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;margin:0;padding:0;list-style:none}
+html body .rh-crl li{display:block;margin:0;padding:7px 12px;border-radius:12px;background:rgba(15,90,60,.05);font-size:12.5px;line-height:1.6}
+html body .rh-crl li bdi{display:inline-block;margin-inline-start:4px;padding:1px 8px;border-radius:99px;background:rgba(22,163,74,.12);color:#0f5a3c;font-size:11px;font-weight:600;direction:ltr}
+html body .rh-crl .rh-crmore{display:block;margin-top:14px;text-align:center;font-weight:600;color:#14633f;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:640px){html body .rh-crl{margin:10px 14px 0;padding:16px 14px 12px}html body .rh-crl ul{grid-template-columns:1fr}}
