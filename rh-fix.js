@@ -22,3 +22,27 @@ function run(){
 function go(){if(!document.querySelector('.band'))return;run();try{new MutationObserver(lab).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+
+/* Sharper photos: Drive images built by scripts (gems, search results) get a
+   responsive srcset before they load, like the static ones in the HTML. */
+(function(){
+var RE=/^(https:\/\/lh3\.googleusercontent\.com\/d\/[A-Za-z0-9_-]+)=w\d+-rw$/;
+function up(img){
+ if(img.hasAttribute('srcset'))return;
+ var m=RE.exec(img.getAttribute('src')||'');if(!m)return;
+ img.setAttribute('srcset',[480,800,1200,1600].map(function(w){return m[1]+'=w'+w+'-rw '+w+'w'}).join(', '));
+ img.setAttribute('sizes','(max-width: 700px) 100vw, 50vw');
+}
+function scan(root){if(root.tagName==='IMG')up(root);if(root.querySelectorAll)root.querySelectorAll('img').forEach(up)}
+/* tell the browser each photo's real on-screen width, so it never picks a smaller file than needed */
+function fit(){document.querySelectorAll('img[srcset*="lh3.googleusercontent"]').forEach(function(i){var w=Math.ceil(i.getBoundingClientRect().width);if(w>0&&i.sizes!==w+'px')i.sizes=w+'px'})}
+var ft;function fitSoon(){clearTimeout(ft);ft=setTimeout(fit,150)}
+window.addEventListener('load',fit);window.addEventListener('resize',fitSoon);
+function go(){scan(document.body);try{new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(scan)});fitSoon()}).observe(document.body,{childList:true,subtree:true})}catch(e){}}
+if(document.body)go();else document.addEventListener('DOMContentLoaded',go);
+})();
+
+/* Installable app + fast repeat visits (only over https / localhost). */
+if('serviceWorker' in navigator&&/^https:|^http:\/\/localhost/.test(location.href)){
+ window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+}
