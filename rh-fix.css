@@ -50,7 +50,7 @@ html body .rh-crl li{display:block;margin:0;padding:7px 12px;border-radius:12px;
 html body .rh-crl li bdi{display:inline-block;margin-inline-start:4px;padding:1px 8px;border-radius:99px;background:rgba(22,163,74,.12);color:#0f5a3c;font-size:11px;font-weight:600;direction:ltr}
 html body .rh-crl .rh-crmore{display:block;margin-top:14px;text-align:center;font-weight:600;color:#14633f;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:640px){html body .rh-crl{margin:10px 14px 0;padding:16px 14px 12px}html body .rh-crl ul{grid-template-columns:1fr}}
-.rh-admin{display:block;width:fit-content;margin:14px auto 0;font:600 12px/1 'Readex Pro',system-ui,sans-serif;color:#5c7a68!important;opacity:.75;padding:8px 14px;border-radius:99px;border:1px solid rgba(18,63,40,.15)}
+/* admin link removed */.rh-admin{display:none!important;width:fit-content;margin:14px auto 0;font:600 12px/1 'Readex Pro',system-ui,sans-serif;color:#5c7a68!important;opacity:.75;padding:8px 14px;border-radius:99px;border:1px solid rgba(18,63,40,.15)}
 .rh-admin:hover{opacity:1;color:#14532d!important}
 
 /* Hero stats band — one clean definition (glass pill, white figures).
@@ -78,3 +78,27 @@ html body header.rh-hero .band .c.rh-vc b{color:#fbbf24!important}
   html body header.rh-hero .band b{font-size:clamp(18px,5.4vw,24px)!important}
   html body header.rh-hero .band span{font-size:11.5px!important}
 }
+
+/* ===== 2026-12-11 ===== */
+/* Language switch: EN | AR | FR always, Arabic in the middle */
+html body .rh-lang{direction:ltr!important}
+/* Hero light stays on the boy in every language (dark side behind the text only) */
+html[dir=ltr] body header.rh-hero::after,html[dir=ltr] header::after{background:linear-gradient(270deg,rgba(9,30,19,.82) 0%,rgba(9,30,19,.55) 38%,rgba(9,30,19,.08) 66%,rgba(9,30,19,0) 100%),linear-gradient(180deg,rgba(9,30,19,.35),rgba(9,30,19,0) 25%,rgba(9,30,19,0) 70%,rgba(9,30,19,.55))!important}
+/* Sources: one tidy row with a side arrow, content folded */
+html body .rh-srcbtn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;
+  padding:16px 22px;border-radius:20px;background:rgba(255,255,255,.88);border:1px solid rgba(18,63,40,.12);box-shadow:0 10px 28px -18px rgba(18,63,40,.45);transition:box-shadow .2s,transform .2s}
+html body .rh-srcbtn:hover{box-shadow:0 14px 32px -16px rgba(18,63,40,.5);transform:translateY(-1px)}
+html body .rh-srcbtn h2{margin:0!important}
+html body .rh-srcarr{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(22,163,74,.12);color:#14532d;transition:transform .3s,background .2s}
+html body .rh-srcarr::before{content:'';width:10px;height:10px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+html body .rh-srcarr{transform:rotate(90deg)}
+html[dir=ltr] body .rh-srcarr{transform:rotate(-90deg)}
+html body .rh-srcbtn[aria-expanded=true] .rh-srcarr{transform:rotate(0);background:rgba(22,163,74,.2)}
+html body #sources .src-grid[hidden]{display:none!important}
+html body .rh-cr>button .rh-crc{font-size:16px;line-height:1}
+html body .rh-cr>button[aria-expanded=true] .rh-crc{transform:rotate(-90deg)}
+html[dir=ltr] body .rh-cr>button .rh-crc{transform:scaleX(-1)}
+html[dir=ltr] body .rh-cr>button[aria-expanded=true] .rh-crc{transform:rotate(90deg)}
+/* Arabic body text in Lateef (headlines stay NT Panorama Naskh). Same family name so every existing rule picks it up for Arabic letters only. */
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:100 500;font-display:swap;size-adjust:124%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF;src:url(rh-lateef-400.woff2) format('woff2')}
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:600 900;font-display:swap;size-adjust:124%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF;src:url(rh-lateef-700.woff2) format('woff2')}

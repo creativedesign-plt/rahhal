@@ -59,7 +59,7 @@ function go(){
  p.hidden=true;b.setAttribute('aria-expanded','false');
  if(!p.id)p.id='rh-crl';b.setAttribute('aria-controls',p.id);
  var lab=document.createElement('span');lab.className='rh-crt';b.appendChild(lab);
- var car=document.createElement('span');car.className='rh-crc';car.setAttribute('aria-hidden','true');car.textContent='▾';b.appendChild(car);
+ var car=document.createElement('span');car.className='rh-crc';car.setAttribute('aria-hidden','true');car.textContent='‹';b.appendChild(car);
  var heads=[].slice.call(p.querySelectorAll('b'));heads.forEach(function(h){h.setAttribute('data-k',/Map/i.test(h.textContent)?'Maps':/Vid/i.test(h.textContent)?'Videos':'Photos')});
  [].forEach.call(p.querySelectorAll('li'),function(li){var n=li.querySelector('bdi');n=n&&n.previousSibling;if(n&&n.nodeType===3)n.nodeValue=n.nodeValue.replace(/\s*·\s*$/,' ')});
  var more=document.createElement('a');more.className='rh-crmore';
@@ -76,10 +76,27 @@ function go(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
 
-/* Admin dashboard entry (server, statistics) — discreet link in the footer. */
+
+
+/* Collapsible "Sources" section with a side arrow (closed by default). */
 (function(){
-function go(){var f=document.querySelector('footer');if(!f||f.querySelector('.rh-admin'))return;
- var a=document.createElement('a');a.className='rh-admin';a.href='admin.html';a.rel='nofollow';
- a.textContent='🔐 لوحة الإدارة';a.setAttribute('aria-label','لوحة الإدارة والخادم');f.appendChild(a)}
+function go(){var s=document.getElementById('sources');if(!s||s.dataset.fold)return;s.dataset.fold=1;
+ var h=s.querySelector('h2'),g=s.querySelector('.src-grid');if(!h||!g)return;
+ var b=document.createElement('button');b.type='button';b.className='rh-srcbtn';b.setAttribute('aria-expanded','false');
+ h.parentNode.insertBefore(b,h);b.appendChild(h);var ar=document.createElement('span');ar.className='rh-srcarr';ar.setAttribute('aria-hidden','true');b.appendChild(ar);
+ g.hidden=true;function set(o){g.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')}
+ b.onclick=function(){set(g.hidden)};
+ if(location.hash==='#sources')set(true);
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="#sources"]');if(a)set(true)});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+
+/* Instant navigation: prefetch inner pages on hover/touch and when their links come into view. */
+(function(){
+var done={};function pf(u){if(!u||done[u])return;done[u]=1;var l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.appendChild(l)}
+function ok(a){if(!a||!a.href)return null;try{var u=new URL(a.href,location.href);if(u.origin!==location.origin||!/\.html$/.test(u.pathname)||u.pathname===location.pathname)return null;return u.href.split('#')[0]}catch(e){return null}}
+['mouseover','touchstart','focusin'].forEach(function(t){document.addEventListener(t,function(e){var a=e.target.closest&&e.target.closest('a');var u=ok(a);if(u)pf(u)},{passive:true,capture:true})});
+function vis(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var u=ok(x.target);if(u)pf(u);io.unobserve(x.target)}})},{rootMargin:'200px'});
+ [].forEach.call(document.querySelectorAll('a[href$=".html"],a[href*=".html#"]'),function(a){io.observe(a)})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vis);else vis();
 })();
